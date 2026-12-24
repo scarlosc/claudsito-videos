@@ -1,0 +1,18 @@
+# (id, quien, texto, pausa despues)
+G=[('n1','narrador','Esta es la historia de Claudsito: un tamal que hizo una promesa que no debía hacer.',.35),
+('t1','tia','Mijo, me regresas mi tóper, ¿verdad?',.25),
+('c1','claudsito','¡Claro, tía! Mañana mismo.',.5),
+('n2','narrador','Eso fue hace tres semanas.',.6),
+('n3','narrador','Y no era cualquier tóper. Llevaba treinta años en la familia. Sobrevivió a dos mudanzas, a un temblor, y al mole de la abuela.',.45),
+('n4','narrador','Esta mañana, Claudsito por fin abrió el cajón de los tópers. Y encontró cuarenta y siete tapas.',.35),
+('n5','narrador','Y ningún tóper.',.45),
+('c2','claudsito','No, no, no, no, no.',.4),
+('n6','narrador','Y en ese preciso momento, sonó el teléfono. Era ella.',.9),
+('t2','tia','Mijo, voy para tu casa. Ve sacando mi tóper.',.25),
+('c3','claudsito','¿Hoy? Digo… ¡qué gusto, tía!',.6),
+('n7','narrador','Le quedan diez minutos, y solo dos opciones.',.45),
+('n8','narrador','Opción A: confesar la verdad, y enfrentar la chancla.',.45),
+('n9','narrador','Opción B: comprar uno igualito, y rezar para que la tía no se dé cuenta.',.45),
+('n10','narrador','Tú decides. Comenta A, o comenta B. Lo que gane, pasa en el próximo capítulo.',.7),
+('t3','tia','¡Mijo! ¡Ya llegué!',.6),
+('c4','claudsito','¡Comenten rápido, por favor!',1.6)]
