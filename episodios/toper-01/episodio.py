@@ -3,8 +3,9 @@ import sys,os,math; D=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[
 from claudsito import *
 import sonido as s, voces, pickle
 from guion import G
-CACHE='/tmp/voz_toper01.pkl'
-if not os.path.exists(CACHE): pickle.dump({i:voces.di(q,x) for i,q,x,_ in G},open(CACHE,'wb'))
+NARR='narrador1'
+CACHE=f'/tmp/voz_toper01_{NARR}.pkl'
+if not os.path.exists(CACHE): pickle.dump({i:voces.di(NARR if q=='narrador' else q,x) for i,q,x,_ in G},open(CACHE,'wb'))
 V=pickle.load(open(CACHE,'rb')); I={}; F={}; t_=.3
 for i,q,x,p in G: I[i]=t_; F[i]=t_+len(V[i])/44100; t_=F[i]+p
 FIN=math.ceil(t_*30)/30

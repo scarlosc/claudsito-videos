@@ -12,11 +12,17 @@ Personajes: Claudsito, la tía Concha (concha rosa con lentes), el tío (jarrito
 
 ## Taller
 - `motor/claudsito.py`: personajes, globos, textos, barra, `hoja()` (cuadros de revisión) y `video()` (render).
-- `motor/sonido.py`: instrumentos y mezcla. `motor/voces.py`: narrador y personajes (Kokoro; instrucciones de descarga adentro).
+- `motor/sonido.py`: instrumentos y mezcla. `motor/voces.py`: narrador y personajes (Supertonic 3; instrucciones de descarga adentro).
 - Ejemplos: `episodios/2026-12-25` (gag) y `episodios/toper-01` (serie con narrador y voto A/B).
-- Preparación: `pip install --break-system-packages cairocffi kokoro-onnx soundfile opencv-python-headless scipy`; copiar `motor/fuentes/*.ttf` a `~/.fonts` y correr `fc-cache -f`; variable `KOKORO` = carpeta del modelo.
+- Preparación: `pip install --break-system-packages cairocffi sherpa-onnx opencv-python-headless scipy`; copiar `motor/fuentes/*.ttf` a `~/.fonts` y correr `fc-cache -f`; descargar el modelo de voz como dice `motor/voces.py`.
 - Siempre: hoja de cuadros, revisarla, corregir textos encimados y luego un solo render.
 - Los videos van en la raíz del repo; enlace: `https://raw.githubusercontent.com/scarlosc/claudsito-videos/main/ARCHIVO.mp4`
+
+## Prueba de narradores
+El dueño pidió probar las 4 voces en videos distintos. Dentro de una misma serie no se cambia de narrador.
+- narrador1: El tóper perdido
+- narrador2, narrador3, narrador4: las siguientes historias narradas, en ese orden
+Anotar aquí qué voz usa cada historia. Cuando las cuatro tengan videos con al menos 3 días publicados, comparar retención y compartidos, y proponer una al dueño. Si ninguna funciona, él grabará la narración: darle el guion por líneas.
 
 ## Calendario de ideas
 - 26 dic: El recalentado, día 2 (la comida ya habla)

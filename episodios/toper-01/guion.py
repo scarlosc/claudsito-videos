@@ -15,4 +15,4 @@ G=[('n1','narrador','Esta es la historia de Claudsito: un tamal que hizo una pro
 ('n9','narrador','Opción B: comprar uno igualito, y rezar para que la tía no se dé cuenta.',.45),
 ('n10','narrador','Tú decides. Comenta A, o comenta B. Lo que gane, pasa en el próximo capítulo.',.7),
 ('t3','tia','¡Mijo! ¡Ya llegué!',.6),
-('c4','claudsito','¡Comenten rápido, por favor!',1.6)]
+('c4','claudsito','¡Comenten rápido, por favor!',3.0)]
