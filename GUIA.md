@@ -32,7 +32,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Fondos nuevos cuando la historia lo pida (escuela, tienda, camión, cocina): agregarlos a FONDOS. No repetir siempre la sala.
 - Historias propias. No copiar guiones, personajes, dibujos ni la voz de otras cuentas.
 - Cada dilema se entiende solo; no depende de votos anteriores. Un capítulo 2 solo si el dueño dice qué opción ganó.
-- Voz: `dilema` en `motor/voces.py` (la 3, a ritmo rápido). Los personajes tienen voz propia. Si las métricas flojean, probar narrador1, 2 y 4, o la grabación del dueño.
+- Voz: `dilema` en `motor/voces.py` (la 2: grave, cercana y con entonación). El dueño pidió que suene lo menos robótica posible: `guion_voz` graba 8 tomas por línea y elige la más viva; en la mezcla usar siempre `m.habla` (voz seca, sin eco), nunca `m.e` para voces. Si el dueño manda una grabación suya o de un servicio de voz, esa tiene prioridad.
 - Personajes: además de los de siempre, Bolillo (perro-pan) y la abuela molcajete.
 
 - Más ejemplos con esta estética: `episodios/recalentado-1b` y `episodios/toper-01b`. Para episodios nuevos usar `guion_voz`, `montar` y `correr` de `motor/cine.py`.

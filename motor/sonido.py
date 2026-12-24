@@ -26,10 +26,11 @@ def acord(m,d):
         F0=f(m)*de; y=y+sum(np.sin(2*np.pi*k*F0*t)*g for k,g in((1,1),(2,.7),(3,.55),(4,.3),(5,.28),(6,.12),(7,.12)))
     return y*.5*np.minimum(1,t*70)*np.clip((d+.04-t)*30,0,1)
 class Mezcla:
-    def __init__(s,dur): s.dur=dur; n=int((dur+4)*S); s.mus=np.zeros(n); s.fx=np.zeros(n); s.duck=[]
+    def __init__(s,dur): s.dur=dur; n=int((dur+4)*S); s.mus=np.zeros(n); s.fx=np.zeros(n); s.vo=np.zeros(n); s.duck=[]
     def _a(s,b,t,x,g): i=int(t*S); n=min(len(x),len(b)-i); b[i:i+n]+=x[:n]*g
     def m(s,t,x,g=1): s._a(s.mus,t,x,g)
     def e(s,t,x,g=1): s._a(s.fx,t,x,g)
+    def habla(s,t,x,g=1): s._a(s.vo,t,x,g); s.duck.append((max(0,t-.05),t+len(x)/S+.05))   # voz seca, sin eco, baja la musica
     def melodia(s,t0,q,seq,ins,g):
         t=t0
         for m,d in seq:
@@ -68,9 +69,9 @@ class Mezcla:
     def guarda(s,out):
         env=np.ones(len(s.mus))
         for a,b in s.duck: env[int(a*S):int(b*S)]=.5
-        k=np.hanning(4410); mus=s.mus*np.convolve(env,k/k.sum(),'same')
+        k=np.hanning(4410); env=np.convolve(env,k/k.sum(),'same'); mus=s.mus*env; fxd=s.fx*(env**.6 if s.vo.any() else 1)
         ir=rn.standard_normal((int(.9*S),2))*np.exp(-np.arange(int(.9*S))/S*7)[:,None]; ir/=np.sqrt((ir**2).sum(0))
-        o=np.stack([mus+s.fx+.16*fftconvolve(mus+.5*s.fx,ir[:,c])[:len(mus)] for c in(0,1)],1)[:int(s.dur*S)]
+        o=np.stack([mus+fxd+s.vo+.16*fftconvolve(mus+.5*fxd,ir[:,c])[:len(mus)] for c in(0,1)],1)[:int(s.dur*S)]
         o=np.tanh(o/np.percentile(np.abs(o),99.9)*.92)*.86; o[-int(.25*S):]*=np.linspace(1,0,int(.25*S))[:,None]
         wavfile.write(out,S,(o*32767).astype(np.int16))
         for a in range(0,int(s.dur),4): x=o[a*S:(a+4)*S]; print(a,'rms dB',round(20*np.log10(np.sqrt((x**2).mean())+1e-9),1))

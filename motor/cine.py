@@ -349,9 +349,9 @@ def montar(PL,FIN,SUB):
     def frame(c,t):
         k=max(i for i in range(len(PL)) if CT[i]<=t+1e-4); u=t-CT[k]; c.save(); PL[k][1](c,t,u,u/(CT[k+1]-CT[k])); c.restore(); subtitulo(c,t,SUB)
     return CT,frame
-def guion_voz(G,cache,ini=.12,narr='dilema'):
+def guion_voz(G,cache,ini=.12,narr='dilema',revisa=None):
     import voces,pickle,os
-    if not os.path.exists(cache): pickle.dump({i:voces.di(narr if q=='narrador' else q,x) for i,q,x,_ in G},open(cache,'wb'))
+    if not os.path.exists(cache): pickle.dump({i:voces.calida(voces.toma(narr if q=='narrador' else q,x,8 if q=='narrador' else 5,revisa)) for i,q,x,_ in G},open(cache,'wb'))
     V=pickle.load(open(cache,'rb')); I={}; F={}; t=ini
     for i,q,x,p in G: I[i]=t; F[i]=t+len(V[i])/44100; t=F[i]+p
     return V,I,F,math.ceil(t*30)/30

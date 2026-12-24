@@ -3,7 +3,7 @@ import sys,os,math; D=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[
 from cine import *
 import sonido as s
 from guion import G
-V,I,F,FIN=guion_voz(G,'/tmp/voz_top1b.pkl'); SUB=trozos_sub(G,I,F,14)
+V,I,F,FIN=guion_voz(G,'/tmp/voz_top1c.pkl'); SUB=trozos_sub(G,I,F,14)
 def at(i,f): return I[i]+(F[i]-I[i])*f
 def habla(t,i): return .35+.65*abs(math.sin(t*15)) if I[i]<=t<F[i] else 0
 def tia(c,x,y,k,**a): c.save(); c.translate(x,y); c.scale(k,k); concha(c,0,0,**a); c.restore()
@@ -95,7 +95,7 @@ TOC=[I['v2']-.42,I['v2']-.2]
 PL=[(0,k1,''),(at('a1',.56),k2,''),(I['a2']-.06,k3,'w'),(I['a3']-.06,k4,'w'),(at('a3',.54),k5,''),(I['b1']-.12,k6,'w'),(I['b2']-.06,k7,''),(I['c1']-.14,k8,'w'),(I['c2']-.14,k9,''),(I['d1']-.18,k10,'w'),(at('d1',.62),k11,''),(I['v1']-.1,k12,'w'),(I['e1']-.12,k13,'w'),(I['f1']-.1,k14,'w'),(I['f2']-.1,k15,'w'),(TOC[0]-.05,k16,''),(I['g1']-.12,k17,'')]
 CT,frame=montar(PL,FIN,SUB)
 def audio(out):
-    m=s.Mezcla(FIN); [m.e(I[i],V[i],1.05) for i in I]; [m.woosh(CT[k]) for k,x in enumerate(PL) if x[2]=='w']
+    m=s.Mezcla(FIN); [m.habla(I[i],V[i],1.1) for i in I]; [m.woosh(CT[k]) for k,x in enumerate(PL) if x[2]=='w']
     m.golpe(0,1.1); m.metales(0,(50,53,56),.6,.06); m.e(CT[0]+.1,s.sl(900,300,.6),.08); m.cristal(CT[1],(72,76,79),.09); m.cristal(CT[2],(72,76,79,84,88),.11)
     for k in range(5): m.e(CT[3]+.1+k*.24,s.noise(.08,500,'low',35),.9)
     m.e(CT[4]+.2,s.sl(400,140,.5),.12); m.e(CT[4]+.3,s.noise(.5,[200,900],'band',5),.5); m.pizz(CT[5],CT[6],(60,64,67,64),.10,.2); m.cristal(CT[5],(79,84),.08)
