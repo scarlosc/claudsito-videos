@@ -1,0 +1,16 @@
+# Dilema 1, parte 2: gano la B (confesar)
+G=[('a1','narrador','Ganó la B.',.12),
+('a2','narrador','Le confiesas a tu abuela que tú rompiste el jarrón.',.2),
+('c1','claudsito','Abuela… fui yo.',.55),
+('a3','narrador','Ella no grita. Y eso da más miedo.',.25),
+('b1','narrador','Abre la puerta, y Bolillo entra corriendo.',.2),
+('b2','narrador','Luego saca una caja, y adentro hay otro jarrón. Idéntico.',.25),
+('v1','abuela','El de mi boda, lo rompí yo. Hace veinte años.',.3),
+('b3','narrador','Y tu abuelo nunca se enteró.',.3),
+('d1','narrador','Justo ahí, entra tu abuelo.',.15),
+('v2','abuelo','¿Quién rompió qué?',.3),
+('d2','narrador','Tu abuela te mira. Quiere que la cubras.',.25),
+('e1','narrador','Entonces, ¿qué haces?',.2),
+('f1','narrador','A: te echas la culpa, y le guardas el secreto.',.22),
+('f2','narrador','B: dices toda la verdad, y que arda la casa.',.25),
+('g1','narrador','Tú decides. ¡Comenta A, o comenta B!',1.2)]

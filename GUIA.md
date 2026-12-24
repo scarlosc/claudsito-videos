@@ -33,7 +33,8 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Historias propias. No copiar guiones, personajes, dibujos ni la voz de otras cuentas.
 - Cada dilema se entiende solo; no depende de votos anteriores. Un capítulo 2 solo si el dueño dice qué opción ganó.
 - Voz: `dilema` en `motor/voces.py` (la 2: grave, cercana y con entonación). El dueño pidió que suene lo menos robótica posible: `guion_voz` graba 8 tomas por línea y elige la más viva; en la mezcla usar siempre `m.habla` (voz seca, sin eco), nunca `m.e` para voces. Si el dueño manda una grabación suya o de un servicio de voz, esa tiene prioridad.
-- Personajes: además de los de siempre, Bolillo (perro-pan) y la abuela molcajete.
+- Personajes: además de los de siempre, Bolillo (perro-pan), la abuela molcajete y el abuelo tejolote (sombrero y bigote).
+- Cuando hay ganadora real, la parte 2 abre con "Ganó la A/B" en grande, resume el problema en una frase y trae un giro nuevo. Ejemplo: `episodios/dilema-jarron-2`. En la historia del jarrón, el original de la boda lo rompió la abuela hace 20 años y el abuelo no sabe.
 
 - Más ejemplos con esta estética: `episodios/recalentado-1b` y `episodios/toper-01b`. Para episodios nuevos usar `guion_voz`, `montar` y `correr` de `motor/cine.py`.
 - Fondos listos: sala, patio, puerta, boda, ficha, cocina, comedor, refri_in, tienda, calle, entrada. Utilería lista: refri, toper, toper_tia, bote, romeritos, telefono, chancla, reloj, jarron, mesa, insignia. Remates listos: duda, opcion, remate.

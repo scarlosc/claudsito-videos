@@ -10,6 +10,7 @@ DIR=os.environ.get('VOZ') or next((p for p in(f'/home/claude/voz/{_N}',os.path.e
 PERS={'narrador1':(8,1.0,1),'narrador2':(5,1.0,1),'narrador3':(1,1.0,1),'narrador4':(2,1.0,1),
       'dilema':(5,1.03,1),   # voz 2: grave y expresiva, para los dilemas A/B en segunda persona
       'abuela':(4,1.0,1.0),
+      'abuelo':(9,.95,.86),
       'primo':(9,.98,1.28),
       'claudsito':(7,1.0,1.3),'tia':(3,1.0,1.06),'tio':(9,.98,.94)}
 def di(quien,texto):

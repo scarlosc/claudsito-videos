@@ -360,3 +360,25 @@ def correr(argv,PL,CT,FIN,frame,audio,wav):
     if argv[1]=='hoja':
         ts=[CT[k]+(CT[k+1]-CT[k])*float(argv[3]) for k in range(len(PL))] if len(argv)==4 else [float(x) for x in argv[3:]]; hoja(frame,ts,argv[2],6)
     else: audio(wav); video(frame,CT,wav,argv[1])
+# ================= abuelo tejolote
+def abuelo(c,x,y,k=1,look=(0,0),mo='flat',mop=1,cejas=None,ojo='open',hl=(-50,60),hr=(50,60),rot=0,joven=False,sombrero=True,step=0):
+    "Abuelo tejolote (la mano del molcajete), con sombrero y bigote"
+    c.save(); c.translate(x,y); c.scale(k,k); c.rotate(rot); G='#8f8a9c'
+    for q in(-1,1): l=max(0,step*q)*30; line(c,[(q*52,-80),(q*56,-40-l),(q*54,-8-l)],16); el(c,q*68,-9-l,38,19); fs(c,'#5a3418',10)
+    b=lambda:(c.move_to(0,-52),c.curve_to(150,-52,172,-150,140,-250),c.curve_to(120,-320,112,-370,96,-420),c.line_to(-96,-420),c.curve_to(-112,-370,-120,-320,-140,-250),c.curve_to(-172,-150,-150,-52,0,-52),c.close_path())
+    b(); fs(c,G,0); c.save(); b(); c.clip(); r=random.Random(11)
+    for _ in range(70): el(c,r.uniform(-160,160),r.uniform(-420,-55),r.uniform(3,7),r.uniform(3,6)); c.set_source_rgba(*rgb(r.choice(['#645f72','#bdb8c8']),.75)); c.fill()
+    c.restore(); vol(c,b,0,-220,215,.32,.46,'#1d1430'); b(); fs(c,None,12)
+    for q in(-1,1): c.move_to(0,-128); c.line_to(q*62,-160); c.line_to(q*62,-96); c.close_path(); fs(c,ROJO,9)
+    el(c,0,-128,15,15); fs(c,ROJO,8)
+    eyes(c,0,-318,50,ojo,look,1.1); H='#f6f3fa' if not joven else '#4a2a1c'
+    d={'enojo':(-14,12),'pena':(10,-14),'alza':(-20,-20),None:(0,0)}[cejas]
+    for q in(-1,1): line(c,[(q*86,-372+d[0]),(q*26,-372+d[1])],30); line(c,[(q*86,-372+d[0]),(q*26,-372+d[1])],15,H)
+    mouth(c,0,-206,mo,mop)
+    m=lambda:(c.move_to(0,-262),c.curve_to(40,-288,96,-262,128,-226),c.curve_to(92,-222,40,-214,0,-236),c.curve_to(-40,-214,-92,-222,-128,-226),c.curve_to(-96,-262,-40,-288,0,-262),c.close_path()); m(); fs(c,H,10)
+    el(c,0,-272,26,20); fs(c,'#a39eb0',9)
+    if sombrero:
+        el(c,0,-418,230,46); fs(c,'#e3bd6a',12); w=lambda:(c.move_to(-108,-424),c.curve_to(-104,-540,-40,-560,0,-536),c.curve_to(40,-560,104,-540,108,-424),c.curve_to(60,-404,-60,-404,-108,-424),c.close_path()); w(); fs(c,'#e3bd6a',0); vol(c,w,0,-480,125,.3,.35); w(); fs(c,None,12); c.move_to(-107,-436); c.curve_to(-60,-414,60,-414,107,-436); c.set_line_width(26); c.set_source_rgba(*rgb('#7a2436')); c.stroke()
+    for q,hd in((-1,hl),(1,hr)):
+        a=(q*146,-205); e=(a[0]+hd[0],a[1]+hd[1]); limb(c,a,((a[0]+e[0])/2+q*26,(a[1]+e[1])/2+18),e); el(c,*e,22,22); fs(c,G,10)
+    c.restore()

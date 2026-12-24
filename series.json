@@ -15,12 +15,19 @@
    "video": "Dilema_el_jarron_de_la_abuela.mp4",
    "A": "Te callas",
    "B": "Confiesas",
-   "ganadora": null
+   "ganadora": "B (la reportó el dueño el 24 de diciembre)"
   },
   {
    "video": "El_recalentado_dia_1_voz2.mp4",
    "A": "Sacas a tu primo del refri",
    "B": "Cierras la puerta",
+   "ganadora": null
+  },
+  {
+   "video": "Dilema_el_jarron_parte_2.mp4",
+   "continua": "Dilema_el_jarron_de_la_abuela.mp4",
+   "A": "Te echas la culpa y guardas el secreto de la abuela",
+   "B": "Dices toda la verdad",
    "ganadora": null
   }
  ]
