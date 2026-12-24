@@ -1,6 +1,8 @@
 import cairocffi as C, numpy as np, math, random, subprocess, sys, os, cv2
 W,H,FPS=1080,1920,30
 INK='#2b1622'
+SOMBRA=True   # volumen en los personajes
+POST=None     # funcion(imagen,t) opcional al final de cada cuadro
 def rgb(h,a=1): return (int(h[1:3],16)/255,int(h[3:5],16)/255,int(h[5:7],16)/255,a)
 def cl(x,a=0,b=1): return max(a,min(b,x))
 def ss(x): x=cl(x); return x*x*(3-2*x)
@@ -61,6 +63,11 @@ def eyes(c,x,y,d,kind,look=(0,0),s=1):
             c.set_line_width(10); c.set_source_rgba(*rgb(INK)); c.new_sub_path(); c.arc(ex,y-6,22*s,.25,math.pi-.25); c.stroke()
         elif kind=='happy':
             c.set_line_width(11); c.set_source_rgba(*rgb(INK)); c.new_sub_path(); c.arc(ex,y+10,22*s,math.pi+.2,-.2); c.stroke()
+        elif kind=='apretados':
+            c.move_to(ex+k*22,y-22); c.line_to(ex-k*18,y); c.line_to(ex+k*22,y+22); c.set_line_width(12); c.set_source_rgba(*rgb(INK)); c.stroke()
+        elif kind=='brillo':
+            r=40*s; el(c,ex,y,r,r*1.12); fs(c,'#ffffff',8); el(c,ex+look[0]*5,y+3+look[1]*5,r*.76,r*.86); fs(c,'#3a1c12',0)
+            el(c,ex-r*.24,y-r*.3,r*.27,r*.3); fs(c,'#ffffff',0); el(c,ex+r*.26,y+r*.3,r*.14,r*.15); fs(c,'#ffffff',0)
         elif kind=='one' and k<0:
             line(c,[(ex-22,y),(ex+22,y)],10)
         else:
@@ -78,12 +85,22 @@ def mouth(c,x,y,kind,o=1):
     elif kind=='open':
         c.move_to(x-42,y-10); c.line_to(x+42,y-10); c.curve_to(x+42,y+52*o,x-42,y+52*o,x-42,y-10); c.close_path(); fs(c,'#8c2233',9)
         c.save(); c.move_to(x-42,y-10); c.line_to(x+42,y-10); c.curve_to(x+42,y+52*o,x-42,y+52*o,x-42,y-10); c.clip(); el(c,x,y+34*o,24,14); fs(c,'#ff7f8a',0); c.restore()
+    elif kind=='dientes':
+        rr(c,x-44,y-16,88,42,18); fs(c,'#ffffff',9); line(c,[(x-40,y+5),(x+40,y+5)],6)
+        for q in(-20,0,20): line(c,[(x+q,y-12),(x+q,y+22)],6)
+    elif kind=='onda':
+        c.move_to(x-36,y+4); c.curve_to(x-26,y-16,x-16,y-16,x-10,y+2); c.curve_to(x-4,y+18,x+6,y+18,x+12,y+2); c.curve_to(x+18,y-14,x+28,y-14,x+36,y+4); c.set_line_width(10); c.set_source_rgba(*rgb(INK)); c.stroke()
+def cejas_(c,x,y,d,kind,s=1):
+    "enojo, pena, alza"
+    for k in(-1,1):
+        a,b={'enojo':(-16,14),'pena':(12,-16),'alza':(-14,-14)}[kind]   # exterior, interior
+        line(c,[(x+k*(d+30*s),y+a*s),(x+k*(d-24*s),y+b*s)],13*s)
 def limb(c,a,b,d): line(c,[a,b,d],15); 
 def santa(c,x,y,s=1,sw=0):
     c.save(); c.translate(x,y); c.scale(s,s)
     c.move_to(-95,0); c.curve_to(-70,-120,0,-170,80,-150); c.curve_to(120+sw,-140,150+sw,-90,150+sw,-50); c.curve_to(120,-90,90,-80,95,0); c.close_path(); fs(c,'#e0243f',10)
     el(c,150+sw,-38,28,28); fs(c,'#ffffff',9); rr(c,-118,-24,236,54,27); fs(c,'#ffffff',10); c.restore()
-def tamal(c,x,y,h=380,w=300,sq=0,rot=0,eye='open',look=(0,0),mo='smile',mop=1,hl=(-60,60),hr=(60,60),legs=60,beard=0,hat=False,shades=False,step=0,wig=0,fork=False):
+def tamal(c,x,y,h=380,w=300,sq=0,rot=0,eye='open',look=(0,0),mo='smile',mop=1,hl=(-60,60),hr=(60,60),legs=60,beard=0,hat=False,shades=False,step=0,wig=0,fork=False,cejas=None,ojos=1):
     "x,y feet; hands are offsets from the shoulder"
     c.save(); c.translate(x,y); c.rotate(rot); 
     if legs:
@@ -104,10 +121,17 @@ def tamal(c,x,y,h=380,w=300,sq=0,rot=0,eye='open',look=(0,0),mo='smile',mop=1,hl
     c.save(); body(); c.clip()
     for k in(-.42,-.3,-.17,.17,.3,.42): line(c,[(k*w*.9,10),(k*w*1.12,-h*.5),(k*w*.3,n)],6,'#d2b45c')
     c.move_to(w*.6,20); c.line_to(-w*.35,20); c.curve_to(0,-h*.1,w*.25,-h*.2,w*.6,-h*.42); c.close_path(); fs(c,'#dcc06c',8,'#b8963f')
-    c.restore(); body(); fs(c,None,12)
+    c.restore()
+    if SOMBRA:
+        c.save(); body(); c.clip()
+        g=C.LinearGradient(-w*.55,0,w*.55,0); g.add_color_stop_rgba(0,1,1,.9,.35); g.add_color_stop_rgba(.35,1,1,.9,0); g.add_color_stop_rgba(.6,.35,.16,.05,0); g.add_color_stop_rgba(1,.35,.16,.05,.42); c.set_source(g); c.paint()
+        g=C.LinearGradient(0,-h*.55,0,0); g.add_color_stop_rgba(0,.35,.16,.05,0); g.add_color_stop_rgba(1,.35,.16,.05,.34); c.set_source(g); c.paint(); c.restore()
+    body(); fs(c,None,12)
     rr(c,-.17*w,n-13,.34*w,34,15); fs(c,'#e0243f',9)
     fy=-(h-190)
     el(c,0,fy,w*.375,102); fs(c,'#fff1cc',9)
+    if SOMBRA:
+        c.save(); el(c,0,fy,w*.375-4,98); c.clip(); g=C.RadialGradient(-w*.12,fy-40,20,0,fy,w*.42); g.add_color_stop_rgba(0,1,1,1,.55); g.add_color_stop_rgba(.55,1,.9,.7,0); g.add_color_stop_rgba(1,.75,.4,.12,.38); c.set_source(g); c.paint(); c.restore()
     for k in(-1,1): el(c,k*80,fy+34,19,13); fs(c,'#ff9f8f',0)
     if beard>0:
         c.save(); c.translate(0,fy+38); b=back(beard); c.scale(.6+.4*b,b)
@@ -117,7 +141,9 @@ def tamal(c,x,y,h=380,w=300,sq=0,rot=0,eye='open',look=(0,0),mo='smile',mop=1,hl
     if shades:
         line(c,[(-108,fy-22),(108,fy-22)],11)
         for k in(-1,1): rr(c,k*48-42,fy-38,84,56,24); fs(c,INK,6); line(c,[(k*48-22,fy-20),(k*48-6,fy-28)],7,'#ffffff')
-    else: eyes(c,0,fy-14,45,eye,look)
+    else:
+        eyes(c,0,fy-14,45,eye,look,ojos)
+        if cejas: cejas_(c,0,fy-66,45,cejas)
     mouth(c,0,fy+42,mo,mop)
     if hat: santa(c,0,n-4,1.0,wig*10)
     for k,hd in((-1,hl),(1,hr)):
@@ -223,7 +249,8 @@ def lienzo(w=W,h=H):
     s=C.ImageSurface(C.FORMAT_RGB24,w,h); c=C.Context(s); c.set_line_join(C.LINE_JOIN_ROUND); c.set_line_cap(C.LINE_CAP_ROUND); return s,c
 def shot(frame,t):
     s,c=lienzo(); frame(c,t); s.flush()
-    return cv2.cvtColor(np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4),cv2.COLOR_BGRA2RGB)
+    im=cv2.cvtColor(np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4),cv2.COLOR_BGRA2RGB)
+    return POST(im,t) if POST else im
 def hoja(frame,ts,out,cols=5):
     "hoja de contacto para revisar cuadros"
     ims=[cv2.resize(shot(frame,t),(432,768),interpolation=cv2.INTER_AREA) for t in ts]

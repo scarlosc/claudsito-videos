@@ -1,0 +1,15 @@
+# Dilema 1: el jarron de la abuela. Segunda persona, ritmo rapido.
+G=[('a1','narrador','Rompiste el jarrón favorito de tu abuela.',.12),
+('a2','narrador','Cincuenta años tenía. Era de su boda.',.18),
+('a3','narrador','Nadie te vio.',.35),
+('a4','narrador','Bueno… casi nadie.',.4),
+('b1','narrador','Y justo ahí, entra tu abuela.',.2),
+('b2','narrador','Ve los pedazos. Y ve a Bolillo, parado encima.',.2),
+('v1','abuela','¡Bolillo! ¡Hoy duermes afuera!',.25),
+('c1','narrador','Afuera está helando. Y Bolillo solo te mira a ti.',.3),
+('d1','narrador','Si hablas, te quedas sin celular, y sin cenar.',.18),
+('d2','narrador','Si te callas, él paga por ti.',.3),
+('e1','narrador','Entonces, ¿qué haces?',.25),
+('f1','narrador','A: te callas, y mañana le compras croquetas.',.22),
+('f2','narrador','B: dices la verdad, y que pase lo que tenga que pasar.',.25),
+('g1','narrador','Tú decides. ¡Comenta A, o comenta B!',1.3)]

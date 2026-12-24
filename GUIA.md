@@ -18,11 +18,27 @@ Personajes: Claudsito, la tía Concha (concha rosa con lentes), el tío (jarrito
 - Siempre: hoja de cuadros, revisarla, corregir textos encimados y luego un solo render.
 - Los videos van en la raíz del repo; enlace: `https://raw.githubusercontent.com/scarlosc/claudsito-videos/main/ARCHIVO.mp4`
 
-## Prueba de narradores
-El dueño pidió probar las 4 voces en videos distintos. Dentro de una misma serie no se cambia de narrador.
-- narrador1: El tóper perdido
-- narrador2, narrador3, narrador4: las siguientes historias narradas, en ese orden
-Anotar aquí qué voz usa cada historia. Cuando las cuatro tengan videos con al menos 3 días publicados, comparar retención y compartidos, y proponer una al dueño. Si ninguna funciona, él grabará la narración: darle el guion por líneas.
+## Formato principal: DILEMA A/B (elegido por el dueño el 24 de diciembre)
+Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
+- 25 a 35 segundos. El narrador le habla al espectador de tú ("Rompiste el jarrón de tu abuela").
+- El problema se ve en el primer segundo. Un plano nuevo cada 1 a 2 segundos: 15 a 20 planos.
+- Estructura: metida de pata, por qué importa, un inocente paga, qué pierdes si hablas, qué pasa si callas, "¿qué haces?", A, B, "comenta A o B".
+- Las dos opciones deben costar algo. Si una es obvia, cambiar el guion.
+- Primeros planos con cejas y ojos exagerados, fondos con textura (`fondo`), luz y viñeta, cámara en movimiento (`cam`), barridos entre planos (`barrido`).
+- Subtítulos de 1 a 3 palabras en y=1430. Nunca tapar caras: revisar la hoja de cuadros.
+- A naranja, B turquesa, pantalla dividida al final.
+- Fondos nuevos cuando la historia lo pida (escuela, tienda, camión, cocina): agregarlos a FONDOS. No repetir siempre la sala.
+- Historias propias. No copiar guiones, personajes, dibujos ni la voz de otras cuentas.
+- Cada dilema se entiende solo; no depende de votos anteriores. Un capítulo 2 solo si el dueño dice qué opción ganó.
+- Voz: `dilema` en `motor/voces.py` (la 3, a ritmo rápido). Los personajes tienen voz propia. Si las métricas flojean, probar narrador1, 2 y 4, o la grabación del dueño.
+- Personajes: además de los de siempre, Bolillo (perro-pan) y la abuela molcajete.
+
+## Ideas de dilemas
+- Encuentras 500 pesos en el suéter que te prestó tu primo, y él los anda buscando
+- Tu mejor amigo te pregunta si su canción está buena, y mañana la canta frente a todos
+- El tío te vende una serie de luces que tú sabes que truena
+- La tía Concha manda al chat familiar una foto tuya horrible, y todos te piden otra
+- Te dan cambio de más en la tiendita de la señora que siempre te fía
 
 ## Calendario de ideas
 - 26 dic: El recalentado, día 2 (la comida ya habla)

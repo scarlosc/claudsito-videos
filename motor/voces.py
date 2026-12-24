@@ -8,6 +8,8 @@ _N='sherpa-onnx-supertonic-3-tts-int8-2026-05-11'
 DIR=os.environ.get('VOZ') or next((p for p in(f'/home/claude/voz/{_N}',os.path.expanduser(f'~/voz/{_N}')) if os.path.isdir(p)),''); _t=None
 # hablante, velocidad, tono (>1 mas agudo)
 PERS={'narrador1':(8,1.0,1),'narrador2':(5,1.0,1),'narrador3':(1,1.0,1),'narrador4':(2,1.0,1),
+      'dilema':(1,1.06,1),   # voz 3 a ritmo rapido, para los dilemas A/B en segunda persona
+      'abuela':(4,1.0,1.0),
       'claudsito':(7,1.0,1.3),'tia':(3,1.0,1.06),'tio':(9,.98,.94)}
 def di(quien,texto):
     "devuelve audio a 44100 Hz, sin silencios en los extremos"
