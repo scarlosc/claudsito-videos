@@ -35,6 +35,10 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Voz: `dilema` en `motor/voces.py` (la 3, a ritmo rápido). Los personajes tienen voz propia. Si las métricas flojean, probar narrador1, 2 y 4, o la grabación del dueño.
 - Personajes: además de los de siempre, Bolillo (perro-pan) y la abuela molcajete.
 
+- Más ejemplos con esta estética: `episodios/recalentado-1b` y `episodios/toper-01b`. Para episodios nuevos usar `guion_voz`, `montar` y `correr` de `motor/cine.py`.
+- Fondos listos: sala, patio, puerta, boda, ficha, cocina, comedor, refri_in, tienda, calle, entrada. Utilería lista: refri, toper, toper_tia, bote, romeritos, telefono, chancla, reloj, jarron, mesa, insignia. Remates listos: duda, opcion, remate.
+- No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
+
 ## Ideas de dilemas
 - Encuentras 500 pesos en el suéter que te prestó tu primo, y él los anda buscando
 - Tu mejor amigo te pregunta si su canción está buena, y mañana la canta frente a todos

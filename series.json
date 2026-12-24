@@ -3,7 +3,7 @@
   "capitulos": [
    {
     "n": 1,
-    "video": "El_toper_perdido_cap_1_voz1.mp4",
+    "video": "El_toper_perdido_cap_1_nuevo.mp4",
     "A": "Confesar la verdad y enfrentar la chancla",
     "B": "Comprar un tóper igual y fingir",
     "ganadora": null
@@ -15,6 +15,12 @@
    "video": "Dilema_el_jarron_de_la_abuela.mp4",
    "A": "Te callas",
    "B": "Confiesas",
+   "ganadora": null
+  },
+  {
+   "video": "El_recalentado_dia_1_nuevo.mp4",
+   "A": "Sacas a tu primo del refri",
+   "B": "Cierras la puerta",
    "ganadora": null
   }
  ]

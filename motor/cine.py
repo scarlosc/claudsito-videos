@@ -197,3 +197,166 @@ def barrido(cortes,n=4):
                 k=1-abs(d+.5)/n; w=int(20+190*k); sh=int(-d/n*420*(1 if d<0 else 1)); M=np.float32([[1,0,sh if d<0 else sh+0],[0,1,0]]); im=cv2.warpAffine(im,M,(W,H),borderMode=cv2.BORDER_REFLECT); return cv2.blur(im,(w|1,1))
         return im
     return f
+# ================= segunda tanda: cocina, comedor, tienda, calle, utileria y remates A/B
+NA,TU='#ff7a2f','#19b5a5'
+def tem(t,a=1): return a*math.sin(t*61)+a*.6*math.sin(t*97)
+def caja(c,x,y,w,h,r,col,lw=11,claro=.22,osc=.25):
+    p=lambda: rr(c,x,y,w,h,r); p(); fs(c,col,0); c.save(); p(); c.clip(); lin(c,x,y,x+w,y+h,((0,'#ffffff',claro),(.45,'#ffffff',0),(.6,'#2a0d20',0),(1,'#2a0d20',osc))); c.paint(); c.restore(); p(); fs(c,None,lw)
+PT=['#ff7a4d','#7be05a','#ff8bd0','#3cc8ff','#ffc93c','#a77bff']
+def toper(c,x,y,w,h,col,lid='#fff8ec'): caja(c,x-w/2,y-h,w,h,16,col,9); caja(c,x-w/2-9,y-h-16,w+18,28,12,lid,8,.1,.12)
+def toper_tia(c,x,y,k=1,rot=0,tapa=True):
+    "el toper sagrado: rojo con flor blanca. x,y = base"
+    c.save(); c.translate(x,y); c.rotate(rot); c.scale(k,k); caja(c,-115,-118,230,118,26,'#ff4f33',11)
+    for i in range(5): a=i*2*math.pi/5; el(c,21*math.cos(a),-56+21*math.sin(a),14,14); fs(c,'#ffffff',0)
+    el(c,0,-56,11,11); fs(c,'#ffc93c',0)
+    if tapa: caja(c,-128,-146,256,40,16,'#ffe9c4',10)
+    c.restore()
+def silueta_toper(c,x,y,k,t):
+    c.save(); c.translate(x,y); c.scale(k,k); c.set_dash([30,24],t*60); rr(c,-128,-150,256,150,26); c.set_line_width(15); c.set_source_rgba(1,1,1,.95); c.stroke(); c.set_dash([]); text(c,'?',0,-28,130,'#ffffff',INK,18); c.restore()
+def tapa(c,x,y,r,col,k=1): c.save(); c.translate(x,y); c.rotate(r); caja(c,-78*k,-19*k,156*k,38*k,15*k,col,8,.3,.2); c.restore()
+def topers_fila(c,x0,x1,y,sem,alto=1):
+    r=random.Random(sem); x=x0
+    while x<x1-90:
+        w=r.uniform(105,165); h=r.uniform(58,86)*alto; toper(c,x+w/2,y,w-16,h,r.choice(PT)); 
+        if r.random()<.75: toper(c,x+w/2,y-h-18,w-34,h*.7,r.choice(PT))
+        x+=w+14
+def refri(c,x,y,op=0,k=1,primo=None,t=0):
+    "refri retro; x centro, y base; op 0..1"
+    c.save(); c.translate(x,y); c.scale(k,k); w,h=470,1010; V='#7fd0c2'
+    if op>.02:
+        rr(c,-w/2,-h,w,h,60); fs(c,V,14); rr(c,-w/2+30,-h+34,w-60,h-74,30); lin(c,0,-h,0,0,((0,'#fffdf0',1),(1,'#cfeeff',1))); c.fill_preserve(); c.set_line_width(11); c.set_source_rgba(*rgb(INK)); c.stroke()
+        for j,yy in enumerate((-745,-505,-262)): line(c,[(-w/2+34,yy+6),(w/2-34,yy+6)],9,'#8fb4c8')
+        c.save(); rr(c,-w/2+34,-h+38,w-68,h-82,26); c.clip()
+        for j,yy in enumerate((-745,-505,-262,-44)):
+            if primo and j==1: primo(c,0,yy); continue
+            topers_fila(c,-w/2+40,w/2+30,yy,20+j)
+        c.restore()
+        if op>.5: caja(c,w/2-8,-h+8,210*(2*op-1),h-20,34,'#a9e4d8',13)
+    if op<.5:
+        dw=w*(1-2*op); caja(c,w/2-dw,-h,dw,h,min(60,dw/2),V,14,.4,.3)
+        if op<.25: line(c,[(w/2-dw+8,-h+300),(w/2-8,-h+300)],10); caja(c,w/2-dw+34,-h+350,28,190,14,'#f4f7fb',9); caja(c,w/2-dw+34,-h+150,28,100,14,'#f4f7fb',9); caja(c,20,-h+390,100,90,8,'#ffc93c',7); caja(c,-60,-h+520,84,104,8,'#ff8bd0',7)
+    c.restore()
+def bote(c,x,y,k,op,tipo='helado'):
+    "bote de helado (frijoles) o lata de galletas (hilos). op 0..1 tapa"
+    c.save(); c.translate(x,y); c.scale(k,k)
+    if op>.05:
+        if tipo=='helado':
+            el(c,0,-262,165,50); fs(c,'#4a1f14',11); r=random.Random(2)
+            for i in range(26): a=r.uniform(0,6.28); d=r.uniform(0,1)**.5; el(c,140*d*math.cos(a),-268+34*d*math.sin(a),19,13); fs(c,r.choice(['#8a4632','#74352a','#a05a40']),6)
+        else:
+            for i,q in enumerate(('#e0243f','#3cc8ff','#ffc93c','#7be05a')):
+                X=-118+i*78; Y=-330-(i%2)*30; caja(c,X-30,Y,60,150,8,q,9); 
+                for j in range(4): line(c,[(X-26,Y+34+j*24),(X+26,Y+24+j*24)],4)
+                el(c,X,Y,32,11); fs(c,'#e9c48c',8)
+            line(c,[(150,-200),(186,-380)],9,'#e6edf5'); el(c,187,-384,9,9); fs(c,'#ff3d7f',6)
+    if tipo=='helado':
+        p=lambda:(c.move_to(-178,-265),c.line_to(-140,0),c.line_to(140,0),c.line_to(178,-265),c.close_path()); p(); fs(c,'#ffd3e6',0); vol(c,p,0,-130,190,.3,.25); p(); fs(c,None,13); text(c,'HELADO',0,-108,80,ROJO,INK,13)
+        for q in(-90,0,90): el(c,q,-52,17,17); fs(c,('#ff8bd0','#ffc93c','#7be05a')[(q+90)//90],7)
+    else: caja(c,-190,-215,380,215,28,'#2456b8',13); text(c,'GALLETAS',0,-86,74,'#ffc93c',INK,13)
+    c.save(); c.translate(150*op,-(270 if tipo=='helado' else 220)-300*op); c.rotate(.55*op); caja(c,-196,-34,392,52,22,'#ff8fc0' if tipo=='helado' else '#4a80e6',12); c.restore(); c.restore()
+ROJO='#e0243f'
+def romeritos(c,x,y,n=1,k=1,t=0):
+    c.save(); c.translate(x,y); c.scale(k,k); el(c,0,0,225,48); fs(c,'#ffffff',12); el(c,0,-4,175,30); fs(c,'#dfe6f2',0); r=random.Random(3)
+    for j in range(n):
+        w=172*(1-j/(n+3)); yy=-20-j*50; q=lambda: el(c,0,yy,w,42); q(); fs(c,'#3f7a35',0); vol(c,q,0,yy,w,.25,.4,'#0d2a08'); q(); fs(c,None,10)
+        for i in range(6): el(c,-w*.7+i*w*.28,yy-14+(i*7)%19,17,11); fs(c,('#f08d49','#f7e6bb')[i%2],6)
+    for q in range(3): 
+        if n<4: line(c,[(-60+q*60,-75-n*30),(-48+q*60+10*math.sin(t*5+q),-105-n*30),(-60+q*60,-138-n*30)],8,'#ffffff')
+    c.restore()
+def mesa(c,y=1530,col=ROJO,borde='#ffffff'):
+    c.rectangle(-400,y,1900,900); fs(c,col,12)
+    for i in range(16): c.move_to(-400+i*120,y); c.line_to(-340+i*120,y+66); c.line_to(-280+i*120,y); c.close_path(); fs(c,borde,8)
+def telefono(c,x,y,k,rot,cara):
+    c.save(); c.translate(x,y); c.rotate(rot); c.scale(k,k); caja(c,-200,-350,400,700,60,INK,12,.15,.1); rr(c,-170,-312,340,624,36); lin(c,0,-312,0,312,((0,'#ff9ccb',1),(1,'#c2387f',1))); c.fill(); c.save(); rr(c,-170,-312,340,624,36); c.clip(); c.translate(0,130); c.scale(.8,.8); cara(c); c.restore()
+    text(c,'TÍA CONCHA',0,-215,60,'#ffffff',INK,12)
+    for q,cc in((-85,ROJO),(85,'#1fae5d')): el(c,q,225,50,50); fs(c,cc,9); line(c,[(q-20,232),(q,216),(q+20,232)],13,'#ffffff')
+    c.restore()
+def chancla(c,x,y,r=0,k=1):
+    c.save(); c.translate(x,y); c.rotate(r); c.scale(k,k); p=lambda:(c.move_to(0,-130),c.curve_to(75,-135,75,-30,48,30),c.curve_to(62,125,-62,125,-48,30),c.curve_to(-75,-30,-75,-135,0,-130),c.close_path()); p(); fs(c,'#3cc8ff',0); vol(c,p,0,0,130,.35,.3,'#06224a'); p(); fs(c,None,12)
+    line(c,[(0,-85),(-56,-10)],18,'#ff3d7f'); line(c,[(0,-85),(56,-10)],18,'#ff3d7f'); c.restore()
+def reloj(c,x,y,k,u,seg0=600):
+    c.save(); c.translate(x,y); c.scale(k,k); p=lambda: el(c,0,0,330,330); p(); fs(c,'#fff8e8',0); vol(c,p,0,0,330,.3,.25); p(); fs(c,None,20)
+    c.move_to(0,0); c.arc(0,0,288,-math.pi/2,-math.pi/2+2*math.pi*max(.02,1-u*.07)); c.close_path(); fs(c,ROJO,0); el(c,0,0,212,212); fs(c,'#ffffff',12); z=max(0,seg0-int(u*4)); text(c,f'{z//60}:{z%60:02d}',0,50,142,INK); c.restore()
+# --- fondos
+def _azulejo(q,x,y,s_):
+    rr(q,x,y,s_,s_,4); fs(q,'#f4f1e6',5,'#b9c6d8'); 
+    for a in range(4): el(q,x+s_/2+s_*.2*math.cos(a*math.pi/2),y+s_/2+s_*.2*math.sin(a*math.pi/2),s_*.13,s_*.13); fs(q,'#2c66b8',0)
+    el(q,x+s_/2,y+s_/2,s_*.09,s_*.09); fs(q,'#ffb52e',0)
+def _cocina(q):
+    lin(q,0,BY,0,1100,((0,'#a8452b',1),(1,'#dd7a45',1))); q.paint()
+    for i in range(3):
+        x=BX+40+i*560; caja(q,x,BY+260,480,560,12,'#7a3b20',14); caja(q,x+28,BY+290,200,500,8,'#94502c',9); caja(q,x+252,BY+290,200,500,8,'#94502c',9); el(q,x+212,BY+560,12,12); fs(q,'#ffc93c',6); el(q,x+268,BY+560,12,12); fs(q,'#ffc93c',6)
+    for j in range(5):
+        for i in range(17): _azulejo(q,BX+i*96,650+j*96,96)
+    q.rectangle(BX,1130,BW,40); fs(q,'#e8d9bd',12); 
+    for i in range(6): caja(q,BX+i*280,1170,280,330,6,'#7a3b20',12); caja(q,BX+i*280+30,1200,220,270,8,'#94502c',8); el(q,BX+i*280+226,1330,12,12); fs(q,'#ffc93c',6)
+    q.rectangle(BX,1500,BW,BH); fs(q,'#e9dcc0',0)
+    for j in range(8):
+        y0=1500+(j*j*9+j*70); y1=1500+((j+1)**2*9+(j+1)*70)
+        for i in range(-10,12):
+            if (i+j)%2: k0=1+(y0-1500)/900; k1=1+(y1-1500)/900; q.move_to(540+i*130*k0,y0); q.line_to(540+(i+1)*130*k0,y0); q.line_to(540+(i+1)*130*k1,y1); q.line_to(540+i*130*k1,y1); q.close_path(); fs(q,'#2f7f86',0)
+    line(q,[(BX,1500),(BX+BW,1500)],13)
+def _comedor(q):
+    lin(q,0,BY,0,1300,((0,'#8f2f5a',1),(1,'#d9587c',1))); q.paint()
+    for j in range(26):
+        for i in range(15): el(q,BX+40+i*110+(55 if j%2 else 0),BY+30+j*74,8,8); q.set_source_rgba(1,.85,.6,.22); q.fill()
+    rr(q,330,520,420,420,210); fs(q,'#6b3a1d',16); rr(q,362,552,356,356,178); lin(q,0,552,0,908,((0,'#8fd3ff',1),(1,'#fff0c2',1))); q.fill_preserve(); q.set_line_width(10); q.set_source_rgba(*rgb(INK)); q.stroke(); line(q,[(540,552),(540,908)],12,'#6b3a1d'); line(q,[(362,730),(718,730)],12,'#6b3a1d')
+    q.save(); q.translate(0,-40); picado(q,300,0); q.restore(); q.save(); q.translate(-1080,-40); picado(q,300,0); q.restore(); q.save(); q.translate(1080,-40); picado(q,300,0); q.restore()
+    q.rectangle(BX,1300,BW,BH); lin(q,0,1300,0,2100,((0,'#7a4424',1),(1,'#4e2814',1))); q.fill(); line(q,[(BX,1300),(BX+BW,1300)],13)
+def _refri_in(q):
+    lin(q,0,BY,0,2200,((0,'#e9fbff',1),(1,'#8fc4de',1))); q.paint(); r=random.Random(1)
+    q.rectangle(BX,BY,BW,BH); g=C.RadialGradient(540,700,200,540,900,1300); g.add_color_stop_rgba(0,1,1,1,.6); g.add_color_stop_rgba(1,.1,.3,.5,.45); q.set_source(g); q.fill()
+    for k in(-1,1): 
+        for j in range(12): line(q,[(540+k*620,BY+j*240),(540+k*430,BY+140+j*220)],10,'#a9cfe2')
+def _tienda(q):
+    lin(q,0,BY,0,1500,((0,'#e8f0d8',1),(1,'#b9d6a8',1))); q.paint(); r=random.Random(7)
+    for j in range(8):
+        y=60+j*230; q.rectangle(BX,y,BW,34); fs(q,'#9a5a2c',12); q.rectangle(BX,y+34,BW,196); q.set_source_rgba(.2,.12,.1,.25); q.fill(); x=BX+10
+        while x<BX+BW:
+            w=r.uniform(60,110); h=r.uniform(100,165); caja(q,x,y+230-h,w,h,r.choice([8,30]),r.choice(PT+['#e0243f','#2456b8','#ffffff']),8); caja(q,x+10,y+230-h*.7,w-20,h*.3,6,'#fff8ec',5); x+=w+10
+    caja(q,140,-60,800,150,20,'#e0243f',14); text(q,'LA TIENDITA',540,48,110,'#ffe07a',INK,18)
+def _calle(q):
+    lin(q,0,BY,0,1300,((0,'#ff8a5c',1),(.6,'#ffc27a',1),(1,'#ffe3a6',1))); q.paint(); luz(q,820,520,520,'#fff4c8',.8); el(q,820,520,90,90); fs(q,'#fff6d0',0); r=random.Random(4)
+    for i,col in enumerate(('#e0607e','#3aa6a0','#f2a93b','#6d6fd1','#d9584a')):
+        x=BX+i*330; h=r.uniform(560,820); caja(q,x,1420-h,325,h,6,col,13); 
+        for a in range(2):
+            for b in range(2): caja(q,x+44+a*140,1420-h+70+b*210,96,130,8,'#fff0b8',10)
+    for k in range(3): q.move_to(BX,430+k*70); q.curve_to(300,560+k*70,800,560+k*70,BX+BW,410+k*70); q.set_line_width(6); q.set_source_rgba(*rgb(INK)); q.stroke()
+    q.rectangle(BX,1420,BW,BH); lin(q,0,1420,0,2200,((0,'#8a7f9c',1),(1,'#5c5272',1))); q.fill(); line(q,[(BX,1420),(BX+BW,1420)],13)
+    for i in range(8): line(q,[(BX+i*240,1720),(BX+i*240+130,1720)],22,'#ffe3a6')
+def _entrada(q):
+    _sala(q); q.rectangle(BX,BY,BW,BH); q.set_source_rgba(*rgb('#1a0f33',.35)); q.fill(); rr(q,180,240,720,1230,14); fs(q,'#5a3418',18)
+FONDOS.update({'cocina':_cocina,'comedor':_comedor,'refri_in':_refri_in,'tienda':_tienda,'calle':_calle,'entrada':_entrada})
+# --- remates
+def duda(c,t,u,p):
+    cam(c,1.85+.25*p,540,1190)
+    for k,col,col2 in((0,'#d9541a','#ff8a3d'),(1,'#0f7f76','#23c4b2')): c.rectangle(-300+840*k,-300,840,2700); lin(c,0,600,0,1700,((0,col,1),(1,col2,1))); c.fill()
+    l=math.copysign(1,math.sin(u*11)); tamal(c,540,1570,h=480,w=350,legs=0,eye='wide',ojos=1.15,look=(.9*l,0),mo='dientes',cejas='pena',hl=(10,60),hr=(-10,60),rot=.015*tem(t,1))
+    c.save(); c.rectangle(-300,-300,840,2700); c.clip(); tinte(c,'#ffb27a',.45); c.restore(); c.save(); c.rectangle(540,-300,840,2700); c.clip(); tinte(c,'#8df0e2',.45); c.restore()
+    for k,(x,y) in enumerate(((405,1050),(680,1040),(420,1160))): gota(c,x,y+((t*140+k*50)%110),.9)
+def opcion(c,t,u,p,L,rot,f,cx=540):
+    col,vi=((NA,'#2a0c02'),(TU,'#022422'))[L=='B']; c.save(); cam(c,1.0+.08*p,cx,1100); f(c,t); c.restore(); vineta(c,vi,.55); rr(c,14,14,1052,1892,50); c.set_line_width(28); c.set_source_rgba(*rgb(col)); c.stroke(); insignia(c,540,430,L,col,1.15*back(rg(u,0,.25))+.01,rot)
+def remate(c,t,u,fa,fb,ra,rb,cxa=540,cxb=540,k=.66):
+    for q,(f,cx) in enumerate(((fa,cxa),(fb,cxb))): c.save(); c.rectangle(540*q,0,540,H); c.clip(); c.translate(270+540*q,1120); c.scale(k,k); c.translate(-cx,-1180); f(c,t); c.restore()
+    line(c,[(540,-20),(540,1940)],18,'#ffffff'); vineta(c,'#08040f',.45); b=u*7
+    insignia(c,270,560,'A',NA,.95+.12*max(0,math.sin(b)),ra); insignia(c,810,560,'B',TU,.95+.12*max(0,-math.sin(b)),rb)
+    kk=max(.01,back(rg(u,.1,.35))); c.save(); c.translate(540,300); c.scale(kk,kk); rr(c,-440,-72,880,144,72); fs(c,'#ffffff',14); c.select_font_face('Lilita One'); c.set_font_size(96); x=-352
+    for z,col in(('COMENTA ',INK),('A',NA),(' O ',INK),('B',TU)): c.move_to(x,34); c.text_path(z); c.set_source_rgba(*rgb(col)); c.fill(); x+=c.text_extents(z)[4]
+    c.restore()
+def montar(PL,FIN,SUB):
+    "PL=[(t0,plano,'w' si entra con barrido)]; devuelve (CT, frame)"
+    CT=[round(a*30)/30 for a,_,_ in PL]+[FIN]; K.POST=barrido([CT[k] for k,x in enumerate(PL) if x[2]=='w'])
+    def frame(c,t):
+        k=max(i for i in range(len(PL)) if CT[i]<=t+1e-4); u=t-CT[k]; c.save(); PL[k][1](c,t,u,u/(CT[k+1]-CT[k])); c.restore(); subtitulo(c,t,SUB)
+    return CT,frame
+def guion_voz(G,cache,ini=.12,narr='dilema'):
+    import voces,pickle,os
+    if not os.path.exists(cache): pickle.dump({i:voces.di(narr if q=='narrador' else q,x) for i,q,x,_ in G},open(cache,'wb'))
+    V=pickle.load(open(cache,'rb')); I={}; F={}; t=ini
+    for i,q,x,p in G: I[i]=t; F[i]=t+len(V[i])/44100; t=F[i]+p
+    return V,I,F,math.ceil(t*30)/30
+def correr(argv,PL,CT,FIN,frame,audio,wav):
+    print('dur',FIN,[round(x,2) for x in CT])
+    if argv[1]=='hoja':
+        ts=[CT[k]+(CT[k+1]-CT[k])*float(argv[3]) for k in range(len(PL))] if len(argv)==4 else [float(x) for x in argv[3:]]; hoja(frame,ts,argv[2],6)
+    else: audio(wav); video(frame,CT,wav,argv[1])

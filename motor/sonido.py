@@ -50,6 +50,20 @@ class Mezcla:
         for i in range(n):
             t=T(.085); x=saw(p*rn.uniform(.88,1.18)*(1+up*i/n),t,22); a=rn.choice([600,750,450,350]); b=rn.choice([1100,1700,2100])
             y=filt(x,[a*.8,a*1.25],'band')+.7*filt(x,[b*.85,b*1.15],'band'); s.e(t0+i*.095,y*np.sin(np.pi*t/.085)**.5,g)
+    def woosh(s,x,g=.2): z=noise(.34,[500,5000],'band',0)*np.sin(np.pi*T(.34)/.34)**2; s.e(max(0,x-.17),z,g)
+    def golpe(s,x,g=1): s.e(x,kick(),.7*g); s.e(x,noise(.5,260,'low',7),1.1*g)
+    def metales(s,x,ns,d=.6,g=.08): [s.e(x,brass(n,d),g) for n in ns]
+    def pizz(s,a,b,seq,g=.09,paso=.2):
+        x=a; j=0
+        while x<b-.05:
+            s.m(x,mar(seq[j%len(seq)],.25),g)
+            if j%2==0: s.m(x,tuba(seq[j%len(seq)]-24,.15),g*.9)
+            x+=paso; j+=1
+    def latido(s,a,b,paso=.5):
+        x=a
+        while x<b-.1: s.e(x,kick(),.55); s.e(x+.16,kick(),.35); x+=paso
+    def cristal(s,x,ns=(84,88,91,96),g=.10): [s.e(x+k*.06,box(n,.9),g) for k,n in enumerate(ns)]
+    def risa(s,x): [s.e(x+j*.28,brass(n,d),.10) for j,(n,d) in enumerate(((58,.26),(57,.26),(56,.26),(55,.7)))]
     def corte(s,e): x=noise(.4,[500,4000],'band',0)*np.sin(np.pi*T(.4)/.4)**2; s.e(e-.2,x,.22)
     def guarda(s,out):
         env=np.ones(len(s.mus))

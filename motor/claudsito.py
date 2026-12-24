@@ -154,7 +154,7 @@ def tamal(c,x,y,h=380,w=300,sq=0,rot=0,eye='open',look=(0,0),mo='smile',mop=1,hl
             line(c,[(d[0]-18,d[1]-87),(d[0]+18,d[1]-87)],9,'#6f7d8c')
         limb(c,a,m,d); el(c,d[0],d[1],19,19); fs(c,'#fff1cc',9)
     c.restore()
-def concha(c,x,y,sq=0,rot=0,mo='open',mop=1,hl=(-50,40),hr=(70,-60),step=0,look=(.6,-.3),hat=False):
+def concha(c,x,y,sq=0,rot=0,mo='open',mop=1,hl=(-50,40),hr=(70,-60),step=0,look=(.6,-.3),hat=False,cejas=None):
     c.save(); c.translate(x,y); c.rotate(rot)
     for k in(-1,1):
         l=max(0,step*k)*34; line(c,[(k*60,-80),(k*66,-40-l),(k*62,-8-l)],15); el(c,k*74,-8-l,34,17); fs(c,'#7a2bbf',9)
@@ -166,8 +166,12 @@ def concha(c,x,y,sq=0,rot=0,mo='open',mop=1,hl=(-50,40),hr=(70,-60),step=0,look=
     for i in range(6): c.curve_to(160-i*53-8,-20,160-i*53-45,-20,160-(i+1)*53.3,-60)
     c.close_path(); fs(c,'#ff8fc0',8,'#d65594'); c.restore()
     for k in(-2,-1,0,1,2): line(c,[(0,-262),(k*52,-200),(k*66,-90)],8,'#d65594')
-    c.restore(); dome(); fs(c,None,12)
+    c.restore()
+    if SOMBRA:
+        c.save(); dome(); c.clip(); g=C.RadialGradient(-70,-230,10,0,-130,235); g.add_color_stop_rgba(0,1,1,1,.38); g.add_color_stop_rgba(.45,1,1,1,0); g.add_color_stop_rgba(.6,.3,.05,.1,0); g.add_color_stop_rgba(1,.3,.05,.1,.42); c.set_source(g); c.paint(); c.restore()
+    dome(); fs(c,None,12)
     el(c,0,-130,112,74); fs(c,'#f2bd7c',0)
+    if cejas: cejas_(c,0,-206,50,cejas)
     for k in(-1,1):
         el(c,k*50,-150,43,40); fs(c,'#ffffff',10,'#7a2bbf'); el(c,k*50+look[0]*16,-150+look[1]*14,14,15); fs(c,INK,0)
         line(c,[(k*176,-70),(k*180,-44)],7); el(c,k*181,-26,17,20); fs(c,'#ffc93c',8)

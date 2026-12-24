@@ -1,0 +1,15 @@
+# El toper perdido, capitulo 1 (estetica dilema)
+G=[('a1','narrador','Perdiste el tóper favorito de tu tía.',.15),
+('a2','narrador','Treinta años en la familia.',.12),
+('a3','narrador','Sobrevivió a dos mudanzas, y al mole de la abuela.',.25),
+('b1','narrador','Prometiste regresarlo al día siguiente.',.12),
+('b2','narrador','Eso fue hace tres semanas.',.3),
+('c1','narrador','Abres el cajón: cuarenta y siete tapas.',.35),
+('c2','narrador','Y ningún tóper.',.4),
+('d1','narrador','Suena el teléfono. Es ella.',.2),
+('v1','tia','Mijo, voy para tu casa. Ve sacando mi tóper.',.25),
+('e1','narrador','Tienes diez minutos, y dos opciones.',.2),
+('f1','narrador','A: le dices la verdad, y te cae la chancla.',.22),
+('f2','narrador','B: compras uno igualito, y rezas para que no se dé cuenta.',.45),
+('v2','tia','¡Mijo! ¡Ya llegué!',.25),
+('g1','narrador','¡Rápido! ¡Comenta A, o comenta B!',1.2)]
