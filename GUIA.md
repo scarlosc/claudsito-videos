@@ -20,6 +20,8 @@ Personajes: Claudsito, la tía Concha (concha rosa con lentes), el tío (jarrito
 
 ## Formato principal: DILEMA A/B (elegido por el dueño el 24 de diciembre)
 Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
+- TODOS los videos nuevos usan esta estética, incluidos gags y capítulos de serie.
+- Claudsito es siempre el protagonista: el "tú" de la historia es él y sale en la mayoría de los planos. Los demás personajes giran a su alrededor.
 - 25 a 35 segundos. El narrador le habla al espectador de tú ("Rompiste el jarrón de tu abuela").
 - El problema se ve en el primer segundo. Un plano nuevo cada 1 a 2 segundos: 15 a 20 planos.
 - Estructura: metida de pata, por qué importa, un inocente paga, qué pierdes si hablas, qué pasa si callas, "¿qué haces?", A, B, "comenta A o B".
