@@ -47,8 +47,8 @@ Muestras: `episodios/filosofia-olla` (guardada, sin publicar) y `episodios/filos
 - Una sola idea por video. Nada de frases motivacionales ni citas dudosas. Los datos históricos se verifican.
 - Rótulo de la serie al inicio y al final.
 
-## Estilo 3D de suspenso: LA SILLA SEIS (muestra pendiente de aprobacion)
-El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra: `episodios/misterio-rosca`. No pasa a la tarea diaria hasta que el dueño lo apruebe.
+## Estilo 3D de suspenso: LA SILLA SEIS (parte 1 aprobada)
+El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra: `episodios/misterio-rosca`. El dueño aprobó la parte 1 el 25 de diciembre (sale el 27, 18:00). La parte 2 espera la opción ganadora real; falta que diga cada cuánto quiere este estilo.
 - Receta: cuento original en segunda persona, con gancho visual en el primer segundo, una pista nueva cada 2 a 4 segundos, un respiro de humor, un secreto familiar de fondo, A/B sin respuesta obvia y corte en el peor momento. Nunca copiar la historia, los personajes ni la voz de la referencia.
 - Dura 65 a 80 segundos, voz `filosofo`, latidos, reloj y silencios antes de cada revelación.
 - Taller: `motor3d/base3d.py` (Blender por código), `personajes3d.py` (Claudsito, abuela, abuelo, Conchita, Bolillo; `yeso=True` da el muñeco), `casa3d.py` (comedor, puerta, rosca), `montaje3d.py` (cámara, gestos y textos). Blender se instala con `python3 -m venv /opt/b3d && /opt/b3d/bin/pip install bpy==5.3.1 numpy`.
@@ -72,7 +72,7 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 ## Calendario de ideas
 - 25 dic: completo (12:00 El jarrón, parte 2, 18:00 El recalentado, día 1)
 - 26 dic: completo (12:00 El tóper perdido, cap. 1, 18:00 El botón de Nochebuena). Pendiente de fecha: El recalentado, día 2 (la comida ya habla)
-- 27 dic: El tóper perdido, cap. 2 (según votos)
+- 27 dic: 18:00 ocupado (La silla seis, parte 1). Falta el de las 12:00: El tóper perdido, cap. 2 solo si el dueño ya dijo qué opción ganó; si no, un dilema nuevo
 - 28 dic: Día de los Inocentes: el tío jura que ya arregló la luz
 - 29 dic: Propósitos de año nuevo contra la realidad
 - 30 dic: El tóper perdido, cap. 3
