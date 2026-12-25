@@ -70,7 +70,8 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - Te dan cambio de más en la tiendita de la señora que siempre te fía
 
 ## Calendario de ideas
-- 26 dic: completo (12:00 El botón de Nochebuena, 18:00 El jarrón, parte 2). Pendiente de fecha: El recalentado, día 2 (la comida ya habla)
+- 25 dic: completo (12:00 El jarrón, parte 2, 18:00 El recalentado, día 1)
+- 26 dic: completo (12:00 El tóper perdido, cap. 1, 18:00 El botón de Nochebuena). Pendiente de fecha: El recalentado, día 2 (la comida ya habla)
 - 27 dic: El tóper perdido, cap. 2 (según votos)
 - 28 dic: Día de los Inocentes: el tío jura que ya arregló la luz
 - 29 dic: Propósitos de año nuevo contra la realidad
