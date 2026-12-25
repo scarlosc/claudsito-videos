@@ -47,6 +47,15 @@ Muestras: `episodios/filosofia-olla` (guardada, sin publicar) y `episodios/filos
 - Una sola idea por video. Nada de frases motivacionales ni citas dudosas. Los datos históricos se verifican.
 - Rótulo de la serie al inicio y al final.
 
+## Estilo 3D de suspenso: LA SILLA SEIS (muestra pendiente de aprobacion)
+El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra: `episodios/misterio-rosca`. No pasa a la tarea diaria hasta que el dueño lo apruebe.
+- Receta: cuento original en segunda persona, con gancho visual en el primer segundo, una pista nueva cada 2 a 4 segundos, un respiro de humor, un secreto familiar de fondo, A/B sin respuesta obvia y corte en el peor momento. Nunca copiar la historia, los personajes ni la voz de la referencia.
+- Dura 65 a 80 segundos, voz `filosofo`, latidos, reloj y silencios antes de cada revelación.
+- Taller: `motor3d/base3d.py` (Blender por código), `personajes3d.py` (Claudsito, abuela, abuelo, Conchita, Bolillo; `yeso=True` da el muñeco), `casa3d.py` (comedor, puerta, rosca), `montaje3d.py` (cámara, gestos y textos). Blender se instala con `python3 -m venv /opt/b3d && /opt/b3d/bin/pip install bpy==5.3.1 numpy`.
+- Pasos: 1) guion y voces; 2) `planos3d.py chico` y revisar todos los planos en una hoja; 3) `planos3d.py final` en segundo plano (unos 90 segundos por plano, más los parches de ojos y boca); 4) `episodio.py hoja` y corregir; 5) `episodio.py SALIDA.mp4`.
+- Los subtítulos tapan de y=1385 a y=1475: subir la imagen con `y` en `saca()` para que no cubran bocas.
+- Bastan 24 a 28 planos por video. Reusar personajes y casa; lo nuevo son poses, luces y uno o dos objetos.
+
 ## Para crecer
 - Cada historia debe dar ganas de mandársela a alguien concreto (el primo, la tía, el que nunca regresa los tópers). Si no se te ocurre a quién se la mandarías, cambia la idea.
 - El texto de la publicación cierra con el voto A/B y, cuando quede natural, con una invitación a mandarlo a esa persona. Una sola invitación, sin rogar.

@@ -33,10 +33,10 @@ def mano3(t,k=1): return k*2.2*ruido1(t*.8),k*2.6*ruido1(t*.7,2)
 def e01(t,u,p): x,y=mano3(t); return polvo(luzviva(pl('S01').saca('',1.0+.05*p,x-20,y+20,d=.05*p,px=10*(p-.5)),1.12+.03*ruido1(t*3)),t,20)
 def e02(t,u,p): x,y=mano3(t); return polvo(luzviva(pl('S27').saca('',1.0+.07*eo(u/2.2),x,y,d=.08*p),1.08+.03*ruido1(t*3)),t,14)
 def e03(t,u,p): k='der' if u<.85 else parp(u,(1.25,)); x,y=mano3(t); return polvo(pl('S02').saca(k,1.0+.06*eo(u/1.6),x+20*(1-eo(u/.9)),y,d=.04*p),t,18)
-def e04(t,u,p): x,y=mano3(t); return polvo(niebla(luzviva(pl('S03').saca('',1.0+.06*p,x,y+30*p,d=.09*p),1.05+(.05*ruido1(t*5) if u>.3 else 0)),t,90),t,16,(120,190,255),.7)
-def e05(t,u,p): x,y=mano3(t); k='c2' if 1.0<u<1.13 or 2.6<u<2.72 else ''; return polvo(niebla(pl('S04').saca(k,1.0+.05*p,x+14*(p-.5),y,d=.05*p,px=-16*(p-.5)),t,70),t,16,(120,190,255),.7)
+def e04(t,u,p): x,y=mano3(t); return polvo(niebla(luzviva(pl('S03').saca('',1.0+.06*p,x,y+88,d=.05*p),1.25+(.05*ruido1(t*5) if u>.3 else 0)),t,90),t,16,(120,190,255),.7)
+def e05(t,u,p): x,y=mano3(t); k='c2' if 1.0<u<1.13 or 2.6<u<2.72 else ''; return polvo(niebla(pl('S04').saca(k,1.0+.05*p,x+14*(p-.5),y+80,d=.05*p,px=-16*(p-.5)),t,70),t,16,(120,190,255),.7)
 def e06(t,u,p): x,y=mano3(t); return pl('S05').saca('',1.0+.07*p,x,y,d=.06*p,px=12*(p-.5))
-def e07(t,u,p): x,y=mano3(t); k='c2' if .95<u<1.08 else ''; return polvo(luzviva(pl('S06').saca(k,1.0+.05*p,x,y+34,d=.10*p),1.12+.025*ruido1(t*4)),t,34)
+def e07(t,u,p): x,y=mano3(t); k='c2' if .95<u<1.08 else ''; return polvo(luzviva(pl('S06').saca(k,1.0+.06*p,x,y+34,d=.05*p),1.12+.025*ruido1(t*4)),t,34)
 def med(n,s_=1):
     def f(t,u,p): x,y=mano3(t); return polvo(luzviva(pl(n).saca(parp(u,(.9,2.7)) if n in('S07','S08') else ('c2' if .55<u<.68 else ''),1.0+.05*p,x,y,d=.05*p,px=s_*18*(p-.5)),1.0+.02*ruido1(t*4)),t,18)
     return f
@@ -57,20 +57,20 @@ def e15b(t,u,p): x,y=mano3(t); return polvo(luzviva(pl('S14').saca('',1.28+.10*p
 def e16(t,u,p): x,y=mano3(t); k='c2' if 1.4<u<1.53 or 2.9<u<3.02 else ''; return polvo(pl('S16').saca(k,1.05+.05*p,x+12*p,y+125,d=.07*p,px=14*(p-.5)),t,20)
 def e17(t,u,p):
     b=P_('e2',1,.55)-CUT('e17'); q=ss(rg(u,b-.25,b+.35)); x,y=mano3(t); return polvo(luzviva(pl('S17').saca('',1.02+.03*p+.42*q,x-12*q,y+lin_(200,-235,ss(rg(u,0,b-.2))) if u<b-.25 else y+lin_(-235,-330,q),d=.03*p),1.12),t,12)
-def e18(t,u,p): x,y=mano3(t); return polvo(pl('S18').saca(parp(u,(1.1,),.30),1.0+.07*p,x,y+10,d=.06*p),t,16)
+def e18(t,u,p): x,y=mano3(t); return polvo(pl('S18').saca(parp(u,(1.1,),.30),1.01+.06*p,x,y+98,d=.06*p),t,16)
 _env=np.array([np.sqrt(np.mean(V['f2'][k:k+1470]**2)) for k in range(0,len(V['f2'])-1470,1470)]); _env/=_env.max()
 def e19(t,u,p):
-    x,y=mano3(t); n=int((t-I['f2'])*30); v=_env[n] if 0<=n<len(_env) else 0; k='c2' if 0<=u<.0 else ('h1' if v>.42 else 'h2' if v>.14 else '') if t<F['f2'] else ('h3' if t>F['f2']+.18 else ''); return polvo(pl('S19').saca(k,1.02+.10*p,x,y+6,d=.08*p),t,16)
+    x,y=mano3(t); n=int((t-I['f2'])*30); v=_env[n] if 0<=n<len(_env) else 0; k='c2' if 0<=u<.0 else ('h1' if v>.42 else 'h2' if v>.14 else '') if t<F['f2'] else ('h3' if t>F['f2']+.18 else ''); return polvo(pl('S19').saca(k,1.03+.08*p,x,y+104,d=.06*p),t,16)
 TOC=[0,0,0]
 def e20(t,u,p):
     g=0;x,y=mano3(t)
     for q in TOC:
         w=t-q
         if 0<=w<.35: x+=16*math.sin(w*75)*math.exp(-w*14); y+=10*math.sin(w*60+1)*math.exp(-w*14); g+=.22*math.exp(-w*16)
-    return polvo(luzviva(pl('S20').saca('',1.0+.09*p,x,y+30*p,d=.12*p),1.22+g+.02*ruido1(t*4)),t,26,(150,190,230))
+    return polvo(luzviva(pl('S20').saca('',1.02+.10*p,x,y+30*p,d=.05*p),1.32+g+.02*ruido1(t*4)),t,26,(150,190,230))
 def e21(t,u,p):
     b=1.25; k=''
-    if u>b: k=('m1','','m2','m1','m3','m2')[int((u-b)*9)%6] if (u-b)%1.0<.62 else 'm1'
+    if u>b: w=u-b; k='m1' if w<.42 else 'm2' if w<.62 else ('m3','m2')[int((w-.62)*7)%2]
     x,y=mano3(t); return polvo(pl('S21').saca(k,1.0+.10*p,x,y+20*p,d=.10*p),t,18)
 def e22(t,u,p): x,y=mano3(t); k=('i','i2','','d2','d','d2','','i2')[int(u*24)%8]; return polvo(pl('S22').saca(k,1.02+.05*p,x+10,y+40,d=.07*p),t,20)
 def e23(t,u,p): x,y=mano3(t); k='' if u<.42 else 'der'; return pl('S23').saca(k,1.02+.05*p,x,y,d=.04*p)
@@ -131,7 +131,7 @@ def audio(out):
     def toc(x,g=1): z=T(.22); m.e(x,(np.sin(2*np.pi*118*z)*np.exp(-z*30)+.7*np.sin(2*np.pi*236*z)*np.exp(-z*46)),.95*g); m.e(x,N(.12,[250,1600],'band',42),1.4*g)
     [toc(x,1) for x in TOC]; m.e(TOC[2]+.1,N(1.0,220,'low',2.5),.25)
     for j in range(7): m.e(CT[22]+1.25+j*.17+.03*(j%3),N(.07,[900,3800],'band',26),.30)
-    m.e(CT[22]+1.25,s.sl(70,120,1.2,'saw'),.05)
+    m.e(CT[22]+1.25,s.sl(180,520,.12),.30); m.e(CT[22]+1.67,s.sl(260,760,.12),.30); choque(CT[22]+1.27,.45)
     for j in range(int((CT[25]-CT[24])/.166)): m.e(CT[24]+j*.166,N(.07,240,'low',40),.9)
     [m.e(CT[24]+.15+j*.16,s.box(n,.9),.06) for j,n in enumerate((69,73,76))]
     d=1.3; z=T(d); m.e(CT[26]+.1,s.filt(s.saw(1,0*z) if 0 else np.sign(np.sin(2*np.pi*np.cumsum(34+22*z+9*np.sin(2*np.pi*3.3*z))/s.S)),[500,2600],'band')*np.sin(np.pi*z/d)**.6,.07)

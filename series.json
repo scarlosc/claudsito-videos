@@ -44,5 +44,17 @@
    "B": "Ahora me toca a mí",
    "ganadora": null
   }
- ]
+ ],
+ "la_silla_seis": {
+  "capitulos": [
+   {
+    "n": 1,
+    "video": "La_silla_seis_parte_1.mp4",
+    "A": "Abres la puerta",
+    "B": "Partes la última rebanada",
+    "ganadora": null,
+    "pistas": "Seis sillas; Ramiro, nombre tachado junto a la raya de estatura; la abuela dice 'se acordó de nosotros'; Bolillo mueve la cola; el sexto es un tamal más alto con una maleta"
+   }
+  ]
+ }
 }

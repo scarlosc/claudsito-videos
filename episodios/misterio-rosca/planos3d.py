@@ -100,8 +100,9 @@ def S20(v): # la puerta
 @plano_
 def S21(v): # algo se mueve adentro
     cuarto(marcas=False); mesa(None,True,True,6); luces(60,60,.05); q={'':0,'m1':1,'m2':2,'m3':3}[v]; bloque(None,(0,.12,.79),(1.02,.92,.025),E('madera'),.012); g=rebanada(None,(-.02,-.05+.0,.80+(0,.004,.012,.006)[q]),.62+(0,.05,-.04,.07)[q],1.0); g.rotation_euler[1]=(0,.05,-.07,.04)[q]
-    if q: tubo(g,[(-.13,-.055,.205),(-.06,-.02,.217),(.0,-.045,.216),(.06,-.01,.217),(.13,-.04,.205)],(0,.006,.013,.02)[q],E('sombra'))
-    f=todos(c=dict(look=(0,-.9),mo='O',ce='alza')); familia('c',c=f['c']); luz('SPOT',(-.3,-1.0,2.0),'#ffdba6',34,.06,(0,-.3,.85),.40,.5); camara((.10,-1.75,1.28),(.0,.05,.98),48,(0,-.10,.9),2.0); return {k:((0,-.05,.90),.27,.17) for k in('m1','m2','m3')}
+    if q: # una manita empuja desde adentro
+        h=(0,.215,.250,.275)[q]; a=(0,-.02,.0,.035)[q]; bola(g,(-.02+a,-.02,h),.036,P('yeso')); tubo(g,[(-.03,-.0,.13),(-.03+a*.4,-.01,.19),(-.02+a,-.02,h)],.016,P('yeso')); [bola(g,(-.03+.055*math.cos(b),-.012+.045*math.sin(b),.199-.006*abs(math.cos(b))),.013+.004*(k%3),P('pan'),(1.2,1,.7),(b,.4,b),seg=12) for k,b in enumerate([.3+i_*.9 for i_ in range(7)])]; q>1 and [bola(g,(.10+.03*k,-.10+.04*k,.17),.009,P('miga'),seg=10) for k in range(2)]
+    f=todos(c=dict(look=(0,-.9),mo='O',ce='alza')); familia('c',c=f['c']); luz('SPOT',(-.3,-1.0,2.0),'#ffdba6',34,.06,(0,-.3,.85),.40,.5); camara((.10,-1.75,1.28),(.0,.05,.98),48,(0,-.10,.9),2.0); return {k:((0,-.05,.935),.28,.21) for k in('m1','m2','m3')}
 @plano_
 def S22(v): # Bolillo mueve la cola
     cuarto(tacha=True); luces(110,50,.07); g=bolillo((DX-.35,1.55,0),2.45,1.15,look=(.2,.5),mo='smile',ce='alza',cab=(-.12,0,-.75),cola={'i':-1,'d':1,'i2':-.5,'d2':.5}.get(v,0)); luz('AREA',(.2,.2,1.6),'#ffc78a',62,.5,(DX-.3,1.5,.5)); luz('AREA',(DX,3.62,.03),'#ffd9a0',14,.5,(DX,2.2,.0)); camara((.45,-.75,.62),(DX-.42,1.8,.66),40,(DX-.4,1.5,.6),3); return {k:((DX-.35-.42*math.sin(2.45)*1.15,1.55+.42*math.cos(2.45)*1.15*1.0,.42),.24,.33) for k in('i','d','i2','d2')}
