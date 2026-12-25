@@ -41,7 +41,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
 ## Formato en prueba: PENSAMIENTOS DE TAMAL (historias que hacen pensar)
-Muestra: `episodios/filosofia-olla`. No producirlo en la tarea diaria hasta que el dueño apruebe la muestra.
+Muestras: `episodios/filosofia-olla` (guardada, sin publicar) y `episodios/filosofia-navidad` (aprobada por el dueño y publicada el 24 de diciembre; usarla como referencia de tono y ritmo). Aún no entra en la tarea diaria: falta que el dueño diga cada cuánto.
 - 55 a 65 segundos, voz `filosofo`, música suave, planos de 2 a 4 segundos con silencios.
 - Receta: un objeto cotidiano mexicano, dos o tres chistes, una idea filosófica real contada en una frase, el giro hacia la vida del que mira, una imagen que emocione y una pregunta A/B sin respuesta correcta.
 - Una sola idea por video. Nada de frases motivacionales ni citas dudosas. Los datos históricos se verifican.
