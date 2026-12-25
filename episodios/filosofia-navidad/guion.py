@@ -1,0 +1,18 @@
+# Pensamientos de tamal 2: las navidades de antes
+G=[('a1','narrador','De niño, la Navidad duraba un siglo.',.3),
+('a2','narrador','Contabas los días. Y el árbol llegaba hasta el cielo.',.5),
+('b1','narrador','Ahora dura veinte minutos. Y el árbol te llega al ombligo.',.5),
+('b2','narrador','Antes pedías una bicicleta. Ahora, que no te suba el recibo de la luz.',.5),
+('b3','narrador','Antes odiabas la mesa de los niños.',.3),
+('b4','narrador','Hoy darías lo que fuera por volver a sentarte ahí.',.8),
+('c1','narrador','Un griego, Heráclito, decía que nadie entra dos veces al mismo río.',.35),
+('c2','narrador','Y nadie vuelve a la misma Navidad.',.9),
+('d1','narrador','Pero hay algo que de niño no viste.',.5),
+('d2','narrador','Tu abuela seguía despierta. Tres de la mañana. Cocinando. Envolviendo. Contando las monedas.',.5),
+('d3','narrador','Cansadísima. Y sonriendo, para que tú no lo notaras.',.9),
+('e1','narrador','La Navidad no era mágica.',.5),
+('e2','narrador','Alguien la hacía mágica para ti.',1.2),
+('f1','narrador','Ahora mismo, una niña mira tu árbol chiquito. Y para ella, llega hasta el cielo.',.8),
+('f2','narrador','La magia no se fue. Te la pasaron a ti.',1.3),
+('g1','narrador','Entonces dime. Opción A: antes era mejor.',.35),
+('g2','narrador','Opción B: ahora me toca a mí.',2.8)]

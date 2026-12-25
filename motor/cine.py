@@ -429,3 +429,30 @@ def _griego(q):
         q.rectangle(BX,y-20,BW,130); fs(q,'#2a1410',0)
         for i in range(15): x=BX+i*110; line(q,[(x+8,y+90),(x+8,y),(x+88,y),(x+88,y+66),(x+38,y+66),(x+38,y+34),(x+62,y+34)],13,'#e58a4c')
 FONDOS.update({'cielo':_cielo,'cuarto':_cuarto,'griego':_griego})
+# ================= navidad: arbol, regalo, vela, y animacion con transparencia
+def capa(c,al,f):
+    "dibuja f() con transparencia al"
+    if al<=.01: return
+    if al>=.99: f(); return
+    c.save(); c.push_group(); f(); g=c.pop_group(); c.set_source(g); c.paint_with_alpha(al); c.restore()
+def estrella(c,x,y,k,rot=0,col='#ffd23c',br=1):
+    luz(c,x,y,190*k,'#fff0a8',.55*br,'suma'); c.save(); c.translate(x,y); c.rotate(rot); c.scale(k,k); p=lambda:([c.line_to((64 if i%2==0 else 28)*math.cos(-math.pi/2+i*math.pi/5),(64 if i%2==0 else 28)*math.sin(-math.pi/2+i*math.pi/5)) for i in range(10)],c.close_path()); p(); fs(c,col,0); vol(c,p,0,0,64,.5,.25); p(); fs(c,None,10); c.restore()
+def arbol(c,x,y,k=1,t=0,luces=1,est=True,pisos=4,triste=False):
+    "arbol de navidad; y = base del tronco. luces 0..1"
+    c.save(); c.translate(x,y); c.scale(k,k); caja(c,-44,-90,88,90,8,'#7a4526',12); H=200*pisos+110
+    for i in range(pisos):
+        w=330-i*(230/pisos); y0=-80-i*200; p=lambda:(c.move_to(-w,y0),c.curve_to(-w*.5,y0+34,-w*.2,y0-16,0,y0+22),c.curve_to(w*.2,y0-16,w*.5,y0+34,w,y0),c.curve_to(w*.55,y0-90,w*.3,y0-190,0,y0-300),c.curve_to(-w*.3,y0-190,-w*.55,y0-90,-w,y0),c.close_path()); p(); fs(c,'#1f8f55',0); vol(c,p,0,y0-110,w,.22,.45,'#04211a'); p(); fs(c,None,12)
+        if not triste: c.move_to(-w*.72,y0-52); c.curve_to(-w*.3,y0+4,w*.3,y0+4,w*.72,y0-70); c.set_line_width(13); c.set_source_rgba(*rgb('#ffd98a')); c.stroke()
+        n=6-i if not triste else 1
+        for j in range(max(1,n)):
+            u=(j+.5)/max(1,n)*2-1; X=u*w*.62; Y=y0-70+26*math.cos(u*2)-(j%2)*50; col=('#ff4f5e','#ffd23c','#5fd0ff','#ff8bd0')[(i+j)%4]; on=luces*(.55+.45*math.sin(t*3+i*1.7+j*2.1))
+            if on>.05: g=C.RadialGradient(X,Y,0,X,Y,74); g.add_color_stop_rgba(0,*rgb(col,.75*on)); g.add_color_stop_rgba(1,*rgb(col,0)); c.save(); c.set_operator(C.OPERATOR_ADD); c.set_source(g); c.arc(X,Y,74,0,7); c.fill(); c.restore()
+            el(c,X,Y,21,21); fs(c,col if luces>.05 else '#6d7a86',8); el(c,X-6,Y-7,6,5); c.set_source_rgba(1,1,1,.8); c.fill()
+    if est: estrella(c,0,-H-140+110-20,1.0,.06*math.sin(t*2),br=max(.15,luces))
+    c.restore()
+def regalo(c,x,y,w,h,col,lazo,k=1,rot=0):
+    c.save(); c.translate(x,y); c.rotate(rot); c.scale(k,k); caja(c,-w/2,-h,w,h,10,col,11); caja(c,-17,-h,34,h,2,lazo,7,.1,.1); c.move_to(0,-h); c.curve_to(-70,-h-70,-90,-h-6,0,-h); c.curve_to(70,-h-70,90,-h-6,0,-h); c.close_path(); fs(c,lazo,9); c.restore()
+def conchita(c,x,y,k=.55,**a): c.save(); c.translate(x,y); c.scale(k,k); concha(c,0,0,**a); c.restore()
+def _nochebuena(q):
+    _sala(q); q.rectangle(BX,BY,BW,BH); q.set_source_rgba(*rgb('#1a0f40',.38)); q.fill(); luz(q,300,1500,700,'#ff9d4a',.22,'suma')
+FONDOS['nochebuena']=_nochebuena
