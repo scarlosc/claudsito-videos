@@ -61,7 +61,7 @@ Muestras: `episodios/filosofia-olla` (guardada, sin publicar) y `episodios/filos
 - Te dan cambio de más en la tiendita de la señora que siempre te fía
 
 ## Calendario de ideas
-- 26 dic: El recalentado, día 2 (la comida ya habla)
+- 26 dic: completo (12:00 El botón de Nochebuena, 18:00 El jarrón, parte 2). Pendiente de fecha: El recalentado, día 2 (la comida ya habla)
 - 27 dic: El tóper perdido, cap. 2 (según votos)
 - 28 dic: Día de los Inocentes: el tío jura que ya arregló la luz
 - 29 dic: Propósitos de año nuevo contra la realidad
