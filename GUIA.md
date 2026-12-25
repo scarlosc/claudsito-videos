@@ -40,6 +40,12 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Fondos listos: sala, patio, puerta, boda, ficha, cocina, comedor, refri_in, tienda, calle, entrada. Utilería lista: refri, toper, toper_tia, bote, romeritos, telefono, chancla, reloj, jarron, mesa, insignia. Remates listos: duda, opcion, remate.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
+## Para crecer
+- Cada historia debe dar ganas de mandársela a alguien concreto (el primo, la tía, el que nunca regresa los tópers). Si no se te ocurre a quién se la mandarías, cambia la idea.
+- El texto de la publicación cierra con el voto A/B y, cuando quede natural, con una invitación a mandarlo a esa persona. Una sola invitación, sin rogar.
+- El conflicto se entiende sin sonido en los primeros 2 segundos.
+- Medir sobre todo: tiempo promedio de reproducción, compartidos por alcance y seguidores ganados por video. Repetir el tema y el gancho de los mejores, no el chiste.
+
 ## Ideas de dilemas
 - Encuentras 500 pesos en el suéter que te prestó tu primo, y él los anda buscando
 - Tu mejor amigo te pregunta si su canción está buena, y mañana la canta frente a todos
