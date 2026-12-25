@@ -9,6 +9,7 @@ DIR=os.environ.get('VOZ') or next((p for p in(f'/home/claude/voz/{_N}',os.path.e
 # hablante, velocidad, tono (>1 mas agudo)
 PERS={'narrador1':(8,1.0,1),'narrador2':(5,1.0,1),'narrador3':(1,1.0,1),'narrador4':(2,1.0,1),
       'dilema':(5,1.03,1),   # voz 2: grave y expresiva, para los dilemas A/B en segunda persona
+      'filosofo':(5,.95,1),   # la misma voz 2, mas pausada, para los videos que hacen pensar
       'abuela':(4,1.0,1.0),
       'abuelo':(9,.95,.86),
       'primo':(9,.98,1.28),

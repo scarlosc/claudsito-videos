@@ -382,3 +382,50 @@ def abuelo(c,x,y,k=1,look=(0,0),mo='flat',mop=1,cejas=None,ojo='open',hl=(-50,60
     for q,hd in((-1,hl),(1,hr)):
         a=(q*146,-205); e=(a[0]+hd[0],a[1]+hd[1]); limb(c,a,((a[0]+e[0])/2+q*26,(a[1]+e[1])/2+18),e); el(c,*e,22,22); fs(c,G,10)
     c.restore()
+# ================= pensamientos de tamal: olla de peltre, cielo, cuarto, griego
+def olla(c,x,y,k=1,rot=0,asas=None,tapa=None,cuerpo=None,sep=0,tapa_op=0,vapor=0,t=0,partes='actw'):
+    "olla de peltre. None = pieza original azul; un color = pieza cambiada. sep separa las piezas"
+    c.save(); c.translate(x,y); c.rotate(rot); c.scale(k,k); O='#2f5fb8'
+    def pel(path,col,x0,y0,r):
+        path(); fs(c,col or O,0); c.save(); path(); c.clip()
+        if not col:
+            q=random.Random(6)
+            for _ in range(150): el(c,q.uniform(-230,230),q.uniform(-420,10),q.uniform(1.5,4.5),q.uniform(1.5,4)); c.set_source_rgba(1,1,1,.8); c.fill()
+        c.restore(); vol(c,path,x0,y0,r,.36,.4,'#0a1238'); path(); fs(c,None,13)
+    if vapor:
+        for j in range(3): q=(t*.5+j/3)%1; r=20+42*q; el(c,-80+j*80+18*math.sin(q*6+j),-330-250*q,r,r); c.set_source_rgba(1,1,1,.4*math.sin(q*math.pi)); c.fill()
+    if 'a' in partes:
+        for i,q in enumerate((-1,1)):
+            col=(asas or (None,None))[i]; c.save(); c.translate(q*(205+sep),-185); p=lambda:(c.new_sub_path(),c.arc(0,0,46,-math.pi/2 if q>0 else math.pi/2,math.pi/2 if q>0 else 1.5*math.pi)); p(); c.set_line_width(42); c.set_source_rgba(*rgb(INK)); c.stroke(); p(); c.set_line_width(20); c.set_source_rgba(*rgb(col or O)); c.stroke(); c.restore()
+    if 'c' in partes: 
+        b=lambda:(c.move_to(-205,-265),c.line_to(-196,-50),c.curve_to(-192,0,-150,6,-110,6),c.line_to(110,6),c.curve_to(150,6,192,0,196,-50),c.line_to(205,-265),c.close_path()); pel(b,cuerpo,0,-130,215); caja(c,-216,-284,432,34,15,'#f4f1e6' if not cuerpo else '#dfe6ee',10,.1,.15)
+    if 't' in partes:
+        c.save(); c.translate(0,-284-sep*1.1-tapa_op); d=lambda:(c.move_to(-205,0),c.curve_to(-180,-86,180,-86,205,0),c.close_path()); pel(d,tapa,0,-30,205); el(c,0,-78,28,22); fs(c,'#1d2b52' if not tapa else '#ffffff',10); c.restore()
+    c.restore()
+def nino(c,x,y,k=1,**a): c.save(); c.translate(x,y); c.scale(k,k); tamal(c,0,0,**{**dict(h=262,w=232,legs=34),**a}); c.restore()
+def casco(c,x,y,k=1):
+    c.save(); c.translate(x,y); c.scale(k,k); el(c,0,0,150,146); c.set_source_rgba(.75,.9,1,.24); c.fill_preserve(); c.set_line_width(26); c.set_source_rgba(*rgb(INK)); c.stroke_preserve(); c.set_line_width(12); c.set_source_rgba(1,1,1,1); c.stroke(); c.new_sub_path(); c.arc(0,0,118,-2.6,-1.9); c.set_line_width(14); c.set_source_rgba(1,1,1,.85); c.stroke()
+    for q in(-1,1): caja(c,q*158-20,-34,40,68,14,ROJO,10)
+    c.restore()
+def _cielo(q):
+    lin(q,0,BY,0,1420,((0,'#0d0830',1),(.55,'#2c1f6e',1),(.85,'#8a3f86',1),(1,'#e8866a',1))); q.paint(); r=random.Random(21)
+    for _ in range(46): u=r.uniform(-.2,1.2); luz(q,BX+u*BW,900-u*1000+r.uniform(-130,130),r.uniform(80,230),r.choice(['#8f8cff','#ff9ad5','#c9d8ff']),r.uniform(.03,.09),'suma')
+    for _ in range(330): z=r.uniform(1.3,4.6); el(q,r.uniform(BX,BX+BW),r.uniform(BY,1180),z,z); q.set_source_rgba(1,1,1,r.uniform(.35,1)); q.fill()
+    for y,col,a,s_ in((1330,'#3b2358',60,3),(1420,'#25153f',44,8)):
+        q.move_to(BX,BY+BH); q.line_to(BX,y)
+        for i in range(17): q.line_to(BX+i*100,y+a*math.sin(i*.9+s_))
+        q.line_to(BX+BW,BY+BH); q.close_path(); fs(q,col,0)
+    caja(q,800,1230,190,170,6,'#1b0f30',0); q.move_to(780,1236); q.line_to(895,1150); q.line_to(1010,1236); q.close_path(); fs(q,'#1b0f30',0); luz(q,895,1310,240,'#ffc860',.5,'suma'); caja(q,868,1282,54,58,6,'#ffd27a',6)
+    lin(q,0,1460,0,2100,((0,'#25153f',1),(1,'#140a26',1))); q.rectangle(BX,1460,BW,BH); q.fill()
+def _cuarto(q):
+    lin(q,0,BY,0,1400,((0,'#141b4d',1),(1,'#2f3f8f',1))); q.paint(); r=random.Random(5)
+    for _ in range(26):
+        x,y=r.uniform(BX,BX+BW),r.uniform(BY,980); q.save(); q.translate(x,y); q.rotate(r.uniform(0,1)); [q.line_to((16 if i%2==0 else 7)*math.cos(i*math.pi/5),(16 if i%2==0 else 7)*math.sin(i*math.pi/5)) for i in range(10)]; q.close_path(); q.set_source_rgba(1,.95,.6,.5); q.fill(); q.restore()
+    rr(q,640,380,330,400,16); fs(q,'#5a4a9a',14); rr(q,666,406,278,348,8); lin(q,0,406,0,754,((0,'#0b1138',1),(1,'#3a56a8',1))); q.fill(); el(q,850,500,46,46); fs(q,'#fff3c4',0); line(q,[(805,406),(805,754)],12,'#5a4a9a')
+    q.rectangle(BX,1420,BW,BH); lin(q,0,1420,0,2100,((0,'#2b2360',1),(1,'#17123a',1))); q.fill(); line(q,[(BX,1420),(BX+BW,1420)],12)
+def _griego(q):
+    lin(q,0,BY,0,2200,((0,'#e58a4c',1),(1,'#c4602c',1))); q.paint()
+    for y in(330,1640):
+        q.rectangle(BX,y-20,BW,130); fs(q,'#2a1410',0)
+        for i in range(15): x=BX+i*110; line(q,[(x+8,y+90),(x+8,y),(x+88,y),(x+88,y+66),(x+38,y+66),(x+38,y+34),(x+62,y+34)],13,'#e58a4c')
+FONDOS.update({'cielo':_cielo,'cuarto':_cuarto,'griego':_griego})

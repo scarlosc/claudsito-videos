@@ -25,6 +25,11 @@ def acord(m,d):
     for de in(.997,1.004):
         F0=f(m)*de; y=y+sum(np.sin(2*np.pi*k*F0*t)*g for k,g in((1,1),(2,.7),(3,.55),(4,.3),(5,.28),(6,.12),(7,.12)))
     return y*.5*np.minimum(1,t*70)*np.clip((d+.04-t)*30,0,1)
+def colchon(m,d):
+    "acorde suave de fondo, entra y sale despacio"
+    t=T(d); y=0
+    for de in(.996,1.0,1.005): F0=f(m)*de; y=y+np.sin(2*np.pi*F0*t)+.35*np.sin(4*np.pi*F0*t)+.12*np.sin(6*np.pi*F0*t)
+    return y/3*np.minimum(1,t/.8)*np.clip((d-t)/.9,0,1)
 class Mezcla:
     def __init__(s,dur): s.dur=dur; n=int((dur+4)*S); s.mus=np.zeros(n); s.fx=np.zeros(n); s.vo=np.zeros(n); s.duck=[]
     def _a(s,b,t,x,g): i=int(t*S); n=min(len(x),len(b)-i); b[i:i+n]+=x[:n]*g

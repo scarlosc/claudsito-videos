@@ -40,6 +40,13 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Fondos listos: sala, patio, puerta, boda, ficha, cocina, comedor, refri_in, tienda, calle, entrada. Utilería lista: refri, toper, toper_tia, bote, romeritos, telefono, chancla, reloj, jarron, mesa, insignia. Remates listos: duda, opcion, remate.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
+## Formato en prueba: PENSAMIENTOS DE TAMAL (historias que hacen pensar)
+Muestra: `episodios/filosofia-olla`. No producirlo en la tarea diaria hasta que el dueño apruebe la muestra.
+- 55 a 65 segundos, voz `filosofo`, música suave, planos de 2 a 4 segundos con silencios.
+- Receta: un objeto cotidiano mexicano, dos o tres chistes, una idea filosófica real contada en una frase, el giro hacia la vida del que mira, una imagen que emocione y una pregunta A/B sin respuesta correcta.
+- Una sola idea por video. Nada de frases motivacionales ni citas dudosas. Los datos históricos se verifican.
+- Rótulo de la serie al inicio y al final.
+
 ## Para crecer
 - Cada historia debe dar ganas de mandársela a alguien concreto (el primo, la tía, el que nunca regresa los tópers). Si no se te ocurre a quién se la mandarías, cambia la idea.
 - El texto de la publicación cierra con el voto A/B y, cuando quede natural, con una invitación a mandarlo a esa persona. Una sola invitación, sin rogar.
