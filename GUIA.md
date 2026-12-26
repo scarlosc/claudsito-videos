@@ -3,6 +3,29 @@
 Canal de humor familiar mexicano. Claudsito es un tamal con problemas muy humanos.
 Personajes: Claudsito, la tía Concha (concha rosa con lentes), el tío (jarrito con bigote), el primo del refri.
 
+## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia)
+Actualizado: 26 de diciembre de 2026.
+
+**Mezcla del dia.** Los dos videos del dia son de formatos distintos. Nunca dos dilemas el mismo dia.
+- Uno CORTO de 12 a 20 segundos: un chiste con remate. Es la prueba principal de esta semana.
+- Uno de HISTORIA: dilema de 25 a 35 s, reflexion, curiosidad o capitulo de serie. Las series largas (61 a 75 s) van maximo dos veces por semana.
+
+**Hacer mas**
+- Remate o giro fuerte antes del segundo 12. Lo mejor del video no puede esperar al final.
+- Premisa entendible en una frase y sin sonido. Ejemplo de estructura en auge: "En mi ___, todos ___, menos yo" y luego se ve el caso. Usarla con chistes, dibujos y frases propios, sin el audio ni las lineas de nadie.
+- Situaciones que uno le manda a alguien (el hermano menor, el primo, la tia).
+- Series con los mismos personajes, pero cada capitulo con historia, conflicto y final distintos.
+
+**Hacer menos**
+- La misma plantilla en todos: YouTube no paga canales con historias de plantilla o con muy poca variacion entre videos.
+- Dramas de frutas o comida con infidelidades y gritos: hay demasiados. Claudsito es humor de casa mexicana.
+- Introducciones, explicaciones y moralejas largas.
+
+**Textos por red**
+- Facebook: nada de "comenta A o B", "vota", "comparte" ni "mandaselo a". Meta lo trata como carnada de interaccion y baja a las paginas que lo repiten. Cerrar con una pregunta natural: "¿Tu que harias?". Ponerle a Facebook su propio texto.
+- En la voz del narrador, preferir "¿que harias tu?" a "comenta A o B": el mismo audio va a las cuatro redes.
+- Instagram, TikTok y YouTube: A/B si, cuando la historia lo pida; una sola invitacion.
+
 ## Reglas
 - Vertical 1080x1920, 30 fps. Gancho en los primeros 2 segundos. Final con pregunta o gag que invite a repetir.
 - Capítulos de serie: 61 a 75 s (TikTok pide más de un minuto para pagar). Gags sueltos: 25 a 40 s.
@@ -24,7 +47,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Claudsito es siempre el protagonista: el "tú" de la historia es él y sale en la mayoría de los planos. Los demás personajes giran a su alrededor.
 - 25 a 35 segundos. El narrador le habla al espectador de tú ("Rompiste el jarrón de tu abuela").
 - El problema se ve en el primer segundo. Un plano nuevo cada 1 a 2 segundos: 15 a 20 planos.
-- Estructura: metida de pata, por qué importa, un inocente paga, qué pierdes si hablas, qué pasa si callas, "¿qué haces?", A, B, "comenta A o B".
+- Estructura: metida de pata, por qué importa, un inocente paga, qué pierdes si hablas, qué pasa si callas, "¿qué haces?", A, B y cierre con una pregunta natural.
 - Las dos opciones deben costar algo. Si una es obvia, cambiar el guion.
 - Primeros planos con cejas y ojos exagerados, fondos con textura (`fondo`), luz y viñeta, cámara en movimiento (`cam`), barridos entre planos (`barrido`).
 - Subtítulos de 1 a 3 palabras en y=1430. Nunca tapar caras: revisar la hoja de cuadros.
@@ -33,7 +56,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Historias propias. No copiar guiones, personajes, dibujos ni la voz de otras cuentas.
 - Cada dilema se entiende solo; no depende de votos anteriores. Un capítulo 2 solo si el dueño dice qué opción ganó.
 - Voz: `dilema` en `motor/voces.py` (la 2: grave, cercana y con entonación). El dueño pidió que suene lo menos robótica posible: `guion_voz` graba 8 tomas por línea y elige la más viva; en la mezcla usar siempre `m.habla` (voz seca, sin eco), nunca `m.e` para voces. Si el dueño manda una grabación suya o de un servicio de voz, esa tiene prioridad.
-- Voz elegida por el dueño el 26 de diciembre: Isaac, de ElevenLabs (`SJwqr0n8lWUMmoDZMkDN`, modelo eleven_v4, una toma por línea). NO usarla en videos hasta que el dueño confirme que ya tiene un plan con licencia comercial y que el audio se puede bajar al taller. Mientras tanto se sigue con la voz 2 y sin contratar nada. Los personajes (abuela, abuelo, primo) conservan sus voces.
+- Voz del canal: el dueño quiere narrar a Claudsito con SU PROPIA VOZ (26 de diciembre). Mientras no mande grabaciones se usa la voz 2. Cuando mande una, tiene prioridad: se limpia, se corta por líneas y la animación se ajusta a ella. Nunca subir sus grabaciones a este repositorio, que es público. Plan B: Isaac, de ElevenLabs (`SJwqr0n8lWUMmoDZMkDN`), solo si el dueño contrata un plan con licencia comercial. Los personajes conservan sus voces.
 - Personajes: además de los de siempre, Bolillo (perro-pan), la abuela molcajete y el abuelo tejolote (sombrero y bigote).
 - Cuando hay ganadora real, la parte 2 abre con "Ganó la A/B" en grande, resume el problema en una frase y trae un giro nuevo. Ejemplo: `episodios/dilema-jarron-2`. En la historia del jarrón, el original de la boda lo rompió la abuela hace 20 años y el abuelo no sabe.
 
@@ -62,6 +85,12 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - El texto de la publicación cierra con el voto A/B y, cuando quede natural, con una invitación a mandarlo a esa persona. Una sola invitación, sin rogar.
 - El conflicto se entiende sin sonido en los primeros 2 segundos.
 - Medir sobre todo: tiempo promedio de reproducción, compartidos por alcance y seguidores ganados por video. Repetir el tema y el gancho de los mejores, no el chiste.
+
+## Ideas de cortos (12 a 20 s)
+- En mi vaporera, todos tienen relleno. Menos yo. (guion listo, espera la voz del dueño)
+- En mi casa, todos contestan el telefono fijo. Menos yo, que se que es la tia Concha.
+- En mi familia, todos bailan. Menos yo, que cuido las chamarras.
+- En esta mesa, todos ya acabaron. Menos yo, y mi abuela viene con mas.
 
 ## Ideas de dilemas
 - Encuentras 500 pesos en el suéter que te prestó tu primo, y él los anda buscando
