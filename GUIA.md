@@ -33,6 +33,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Historias propias. No copiar guiones, personajes, dibujos ni la voz de otras cuentas.
 - Cada dilema se entiende solo; no depende de votos anteriores. Un capítulo 2 solo si el dueño dice qué opción ganó.
 - Voz: `dilema` en `motor/voces.py` (la 2: grave, cercana y con entonación). El dueño pidió que suene lo menos robótica posible: `guion_voz` graba 8 tomas por línea y elige la más viva; en la mezcla usar siempre `m.habla` (voz seca, sin eco), nunca `m.e` para voces. Si el dueño manda una grabación suya o de un servicio de voz, esa tiene prioridad.
+- Voz elegida por el dueño el 26 de diciembre: Isaac, de ElevenLabs (`SJwqr0n8lWUMmoDZMkDN`, modelo eleven_v4, una toma por línea). NO usarla en videos hasta que el dueño confirme que ya tiene un plan con licencia comercial y que el audio se puede bajar al taller. Mientras tanto se sigue con la voz 2 y sin contratar nada. Los personajes (abuela, abuelo, primo) conservan sus voces.
 - Personajes: además de los de siempre, Bolillo (perro-pan), la abuela molcajete y el abuelo tejolote (sombrero y bigote).
 - Cuando hay ganadora real, la parte 2 abre con "Ganó la A/B" en grande, resume el problema en una frase y trae un giro nuevo. Ejemplo: `episodios/dilema-jarron-2`. En la historia del jarrón, el original de la boda lo rompió la abuela hace 20 años y el abuelo no sabe.
 
