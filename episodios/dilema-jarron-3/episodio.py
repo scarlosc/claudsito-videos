@@ -1,9 +1,9 @@
-"El jarron, final: que pasaba con A, que pasaba con B y un solo desenlace. El abuelo siempre lo supo."
+"El jarron, final: gano la A (la cubres). El abuelo siempre lo supo."
 import sys,os,math; D=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[D+'/../../motor',D]
 from cine import *
 import sonido as s
 from guion import G
-V,I,F,FIN=guion_voz(G,'/tmp/voz_jar3.pkl'); SUB=trozos_sub(G,I,F)
+V,I,F,FIN=guion_voz(G,'/tmp/voz_jarf.pkl'); SUB=trozos_sub(G,I,F)
 def at(i,f): return I[i]+(F[i]-I[i])*f
 def habla(t,i): return .35+.65*abs(math.sin(t*15)) if I[i]<=t<F[i] else 0
 # ---------------- utileria nueva
@@ -67,7 +67,9 @@ def k2(c,t,u,p): # lupa
     lupa(c,X,Y,205,.5,ojo)
 def k3(c,t,u,p): # A: la cubres
     c.save(); cam(c,1.0+.08*p,540,1100); fondo(c,'sala',4); tinte(c,'#ff9d57',.65); piso(c,540,1570,200); piso(c,190,1560,180); piso(c,890,1560,190)
-    abuela(c,175,1560,1.0,ojo='happy',mo='smile',hl=(40,-20),hr=(-10,-70)); abuelo(c,905,1560,1.08,look=(-.9,.1),cejas='enojo',mo='flat',hl=(-20,30),hr=(20,50)); x=mix(420,540,ss(rg(u,.1,.5))); tamal(c,x,1560,h=420,w=320,eye='sleep',mo='onda',cejas='pena',hl=(50,70),hr=(10,-190),step=math.sin(t*14)*(u<.5)); el(c,x,985+8*math.sin(t*4),92,20); c.set_line_width(15); c.set_source_rgba(*rgb('#ffd23c')); c.stroke(); c.restore(); marca(c,t,u,'A','LA CUBRES')
+    abuela(c,175,1560,1.0,ojo='happy',mo='smile',hl=(40,-20),hr=(-10,-70)); abuelo(c,905,1560,1.08,look=(-.9,.1),cejas='enojo',mo='flat',hl=(-20,30),hr=(20,50)); x=mix(420,540,ss(rg(u,.1,.5))); tamal(c,x,1560,h=420,w=320,eye='sleep',mo='onda',cejas='pena',hl=(50,70),hr=(10,-190),step=math.sin(t*14)*(u<.5)); el(c,x,985+8*math.sin(t*4),92,20); c.set_line_width(15); c.set_source_rgba(*rgb('#ffd23c')); c.stroke(); c.restore(); marca(c,t,u,'A','GANÓ LA A')
+    k=1-ss(rg(t,1.9,2.1))
+    if k>0: capa(c,k,lambda:(caja(c,210,96,660,124,62,'#ffffff',14,0,.05),text(c,'EL JARRÓN: FINAL',540,184,74,ROJO)))
 def k4(c,t,u,p): # fui yo
     m=habla(t,'c1'); c.save(); cam(c,1.8+.2*p,540,1200); fondo(c,'sala',9); tinte(c,'#ff9d57',.6); tamal(c,540,1600,h=480,w=350,legs=0,eye='brillo',ojos=1.2,look=(.5,-.4),mo='open' if m else 'onda',mop=.9*m,cejas='pena',hl=(60,-20),hr=(-60,-20)); vineta(c,'#2a0c02',.75,540,1200,240,760); c.restore(); esquina(c,'A')
 def k5(c,t,u,p): # cual de los dos
@@ -82,7 +84,9 @@ def k7(c,t,u,p): # B: la verdad
 def k8(c,t,u,p): # lo rompio mi abuela
     m=habla(t,'c2'); c.save(); cam(c,1.5+.15*p,500,1190,.02); fondo(c,'sala',9); tinte(c,'#6fd8cc',.6); abuela(c,160,1600,1.0,ojo='wide',look=(.9,.1),mo='dientes',cejas='alza',hl=(20,50),hr=(-40,-80)); tamal(c,610,1600,h=480,w=350,legs=0,eye='wide' if p>.5 else 'open',look=(.7,-.2),mo='open',mop=.9*m+.1,cejas='pena',hl=(-75,-50),hr=(-30,30)); vineta(c,'#022422',.7,540,1190,280,820); c.restore(); esquina(c,'B')
 def k9(c,t,u,p): # ya lo sabia, con cafe
-    m=habla(t,'v2'); b=ss(rg(t,F['v2']+.12,F['v2']+.4)); c.save(); cam(c,1.6+.15*p,540,1180); fondo(c,'sala',10); tinte(c,'#6fd8cc',.5); abuelo(c,540,1600,1.25,look=(.2,.1),ojo='open' if not b else 'sleep',mo='open' if m else 'flat',mop=.7*m,cejas=None,hl=(-20,60),hr=(mix(30,-75,b),mix(20,-22,b))); taza(c,mix(715,630,b),mix(1420,1365,b),1.15,t); vineta(c,'#022422',.7,540,1180,280,820); c.restore(); esquina(c,'B')
+    m=habla(t,'v2'); b=ss(rg(t,F['v2']+.12,F['v2']+.4)); c.save(); cam(c,1.6+.15*p,540,1180); fondo(c,'sala',10); tinte(c,'#e6b06a',.4); abuelo(c,540,1600,1.25,look=(.2,.1),ojo='open' if not b else 'sleep',mo='open' if m else 'flat',mop=.7*m,cejas=None,hl=(-20,60),hr=(mix(30,-75,b),mix(20,-22,b))); taza(c,mix(715,630,b),mix(1420,1365,b),1.15,t); vineta(c,'#2a0c02',.7,540,1180,280,820); c.restore()
+def k9b(c,t,u,p): # la abuela confiesa
+    m=habla(t,'w0'); c.save(); cam(c,1.45+.22*ss(p),560,1180,.015); fondo(c,'sala',9); tinte(c,'#c98aa8',.45); tamal(c,215,1640,h=430,w=325,legs=0,eye='wide',ojos=1.25,look=(.9,-.2),mo='o',mop=.7,cejas='alza',hl=(-20,40),hr=(20,60)); abuela(c,650,1640,1.22,ojo='brillo',look=(.5,-.2),mo='open' if m else 'flat',mop=.9*m+.1,cejas='pena',hl=(40,-60),hr=(-40,60)); vineta(c,'#1b0410',.7,560,1180,290,840); c.restore()
 def mitad(c,t,u,k):
     fondo(c,'sala',3); tinte(c,('#ff9d57','#6fd8cc')[k],.65); piso(c,300,1560,180); piso(c,790,1560,180); x=700+u*75; tamal(c,330+u*55,1560,h=400,w=310,eye='open' if k==0 else 'wide',look=(.9,-.1),mo='onda' if k==0 else 'o',mop=.5,cejas='pena' if k==0 else 'alza',hl=(-30,50),hr=(40,40),step=math.sin(t*12)); abuelo(c,x,1560,1.1,look=(.8,0),mo='flat',step=math.sin(t*11),rot=.03*math.sin(t*11),hl=(-40,40),hr=(60,20))
 def k10(c,t,u,p): # digas lo que digas
@@ -135,29 +139,27 @@ def k22(c,t,u,p): # se recarga y casi se rompe otra vez
     s2=u>.35; tamal(c,570+60*a,1640,h=430,w=325,eye='wide' if s2 else 'happy',ojos=1.3 if s2 else 1,look=(.9,-.4),mo='dientes' if s2 else 'smile',cejas='alza' if s2 else None,hl=(-60,-130) if s2 else (-30,50),hr=(120,-90) if s2 else (90,-60),rot=.12*a); vineta(c,'#1b0a10',.45)
     if s2:
         for k in range(5): an=-2.3+k*.4; line(c,[(950+190*math.cos(an),1080+190*math.sin(an)),(950+250*math.cos(an),1080+250*math.sin(an))],15,'#ffffff')
-PL=[(0,k1,''),(at('a1',.42),k2,'w'),(I['f1']-.1,k3,'w'),(I['c1']-.1,k4,''),(I['v1']-.1,k5,''),(F['v1']+.12,k6,''),(I['f2']-.1,k7,'w'),(I['c2']-.1,k8,''),(I['v2']-.1,k9,''),(I['b1']-.12,k10,'w'),(at('b1',.55),k11,''),(at('b2',.28),k12,'w'),(at('b2',.62),k13,''),(I['d1']-.12,k14,'w'),(at('d1',.44),k16,'w'),(at('d1',.7),k15,'w'),(I['w1']-.12,k17,'w'),(I['v3']-.1,k18,''),(I['e1']-.62,k19,'w'),(I['e1']+.35,k20,'w'),(I['g1']-.12,k21,'w'),(F['g1']+.3,k22,'')]
+PL=[(0,k3,''),(at('a1',.60),k2,'w'),(I['c1']-.1,k4,''),(I['v1']-.1,k5,''),(F['v1']+.12,k6,''),(I['w0']-.14,k9b,'w'),(I['v2']-.1,k9,''),(I['b2']-.12,k11,'w'),(I['b3']-.12,k12,'w'),(at('b3',.48),k13,''),(I['d1']-.12,k14,'w'),(at('d1',.40),k16,'w'),(at('d1',.68),k15,'w'),(I['w1']-.12,k17,'w'),(I['v3']-.1,k18,''),(I['e1']-.62,k19,'w'),(I['e1']+.35,k20,'w'),(I['g1']-.12,k21,'w'),(F['g1']+.3,k22,'')]
 CT,frame=montar(PL,FIN,SUB)
 def audio(out):
     m=s.Mezcla(FIN); [m.habla(I[i],V[i],1.1) for i in I]; [m.woosh(CT[k]) for k,x in enumerate(PL) if x[2]=='w']
-    m.golpe(0,1.3); m.metales(.02,(38,45,50),.8,.07); m.pizz(.5,CT[2],(50,53,57,56),.09,.24); m.m(CT[1]+.1,s.box(86,.8),.08)
-    m.pizz(CT[2],CT[3],(62,65,69,65),.08,.2); m.golpe(CT[4],.9)
-    m.golpe(CT[5],1.5); m.metales(CT[5],(63,66,69),.5,.07); x=CT[5]+.35
+    m.golpe(0,1.2); m.pizz(.1,CT[1],(62,65,69,65),.08,.2); m.metales(CT[1],(38,45,50),.8,.06); m.pizz(CT[1]+.3,CT[2],(50,53,57,56),.09,.24)
+    m.golpe(CT[3],.9); m.golpe(CT[4],1.5); m.metales(CT[4],(63,66,69),.5,.07); x=CT[4]+.35
     for q in range(3): m.e(x+q*.16,s.sl(3900,4100,.06),.03)
-    m.pizz(CT[6],CT[7],(64,67,71,67),.08,.2); m.golpe(CT[8],.8); m.e(F['v2']+.25,s.noise(.3,[900,3000],'band',5)*(1+np.sin(2*np.pi*28*s.T(.3))),.18)
-    x=CT[9]; j=0
-    while x<CT[10]: m.e(x,s.kick(),.35); m.m(x,s.mar((57,60)[j%2],.2),.1); x+=.27; j+=1
-    m.e(CT[10]+.1,s.sl(170,400,.45,'saw')*(1+.6*np.sign(np.sin(2*np.pi*19*s.T(.45)))),.05); m.cristal(CT[11]+.05,(72,76,79,84,88,91),.11); m.m(CT[11],s.colchon(60,CT[13]-CT[11]+.3),.07); m.m(CT[11],s.colchon(64,CT[13]-CT[11]+.3),.06)
-    a,b=CT[13],CT[16]
+    for n in(57,60,64): m.m(CT[5],s.colchon(n,CT[6]-CT[5]+.2),.06)
+    m.golpe(CT[6],.8); m.e(F['v2']+.25,s.noise(.3,[900,3000],'band',5)*(1+np.sin(2*np.pi*28*s.T(.3))),.18)
+    m.e(CT[7]+.1,s.sl(170,400,.45,'saw')*(1+.6*np.sign(np.sin(2*np.pi*19*s.T(.45)))),.05); m.cristal(CT[8]+.05,(72,76,79,84,88,91),.11); m.m(CT[8],s.colchon(60,CT[10]-CT[8]+.3),.07); m.m(CT[8],s.colchon(64,CT[10]-CT[8]+.3),.06)
+    a,b=CT[10],CT[13]
     for n in(57,60,64): m.m(a,s.colchon(n,b-a+.5),.075)
-    for j,n in enumerate((76,72,69,71,72,76,79,77,76,72)): 
+    for j,n in enumerate((76,72,69,71,72,76,79,77,76,72)):
         if a+j*.52<b: m.m(a+.1+j*.52,s.box(n,1.5),.10)
-    for n in(53,57,60): m.m(CT[16],s.colchon(n,CT[18]-CT[16]),.06)
+    for n in(53,57,60): m.m(CT[13],s.colchon(n,CT[15]-CT[13]),.06)
     m.e(F['v3']+.12,s.kick(),.7); m.m(F['v3']+.12,s.mar(84,.4),.16); m.m(F['v3']+.3,s.mar(79,.4),.16)
-    a=CT[18]; q=.24
-    m.melodia(a,q,[(72,1),(76,1),(79,1),(84,1),(83,1),(79,1),(76,1),(79,1),(81,1),(79,1),(77,1),(76,1),(74,1),(76,1),(77,1),(79,1),(84,1),(79,1),(76,1),(72,1),(74,1),(76,1),(74,1),(72,1),(76,1),(79,1),(84,1),(88,1)][:int((CT[21]-a)/q)],lambda n,d:s.box(n,1.0),.085)
+    a=CT[15]; q=.24
+    m.melodia(a,q,[(72,1),(76,1),(79,1),(84,1),(83,1),(79,1),(76,1),(79,1),(81,1),(79,1),(77,1),(76,1),(74,1),(76,1),(77,1),(79,1),(84,1),(79,1),(76,1),(72,1),(74,1),(76,1),(74,1),(72,1),(76,1),(79,1),(84,1),(88,1)][:int((CT[18]-a)/q)],lambda n,d:s.box(n,1.0),.085)
     x=a; j=0
-    while x<CT[21]-.1: m.m(x,s.tuba((48,55,53,55)[j%4],.3),.14); x+=.48; j+=1
-    m.e(CT[21]+.15,s.sl(300,700,.3,'saw'),.05); m.golpe(CT[21]+.36,1.2); m.metales(CT[21]+.36,(60,63,66,69),.5,.07)
-    for q in range(4): m.e(CT[21]+.55+q*.13,s.mar(91-q%2*3,.1),.16)
+    while x<CT[18]-.1: m.m(x,s.tuba((48,55,53,55)[j%4],.3),.14); x+=.48; j+=1
+    m.e(CT[18]+.15,s.sl(300,700,.3,'saw'),.05); m.golpe(CT[18]+.36,1.2); m.metales(CT[18]+.36,(60,63,66,69),.5,.07)
+    for q in range(4): m.e(CT[18]+.55+q*.13,s.mar(91-q%2*3,.1),.16)
     m.guarda(out)
 if __name__=='__main__': correr(sys.argv,PL,CT,FIN,frame,audio,'/tmp/j3.wav')

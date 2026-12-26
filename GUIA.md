@@ -3,11 +3,37 @@
 Canal de humor familiar mexicano. Claudsito es un tamal con problemas muy humanos.
 Personajes: Claudsito, la tía Concha (concha rosa con lentes), el tío (jarrito con bigote), el primo del refri.
 
-## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia)
+## Direccion del dueño (26 de diciembre; manda sobre TODO lo demas, tambien sobre el Radar)
+Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Claudsito con gancho y ocasionalmente una serie, para que no nos pase lo mismo" (tener muchas historias abiertas).
+- **Formato base: DATOS CURIOSOS con Claudsito.** Por lo menos uno de los dos videos de cada dia. Ver su receta abajo.
+- **El otro video del dia:** el final de serie que toque, un corto chistoso, una historia que termine en el mismo video, u otro dato curioso de tema y forma distintos.
+- **Series, solo de vez en cuando.** Una abierta a la vez y maximo dos partes. No abrir ninguna nueva mientras siga abierta El toper o La silla seis. Un dilema A/B que deje la historia en suspenso cuenta como serie.
+- Esta seccion solo cambia si el dueño lo pide.
+
+## Formato base: DATOS CURIOSOS CON CLAUDSITO
+- 15 a 35 segundos, estetica de `motor/cine.py`, voz `dilema`, un plano nuevo cada 1 a 2 segundos. Claudsito vive el dato: se mete en la cosa, le pasa a el o lo descubre por las malas. Nunca es un presentador que lee.
+- Gancho en los primeros 2 segundos: imagen absurda mas una frase que contradiga lo que uno cree ("El chile no quema: le miente a tu lengua"). Debe ser verdad tal como se dice, sin exagerar.
+- Orden: gancho, por que pasa en una o dos frases, un segundo dato todavia mas raro antes del segundo 15, remate chistoso y pregunta natural.
+- Un solo tema por video. Datos de la vida diaria mexicana primero: cocina, casa, cuerpo, animales, fiestas.
+- **Comprobar cada dato en dos fuentes serias** (universidad, museo, institucion, revista cientifica o prensa reconocida) y anotarlas en el guion.py del episodio. Si las fuentes no coinciden o el dato es leyenda, no se usa o se dice que es mito. Nada de consejos medicos ni retos peligrosos; si hay riesgo, el cuidado se dice en el video.
+- Variar la forma: por dentro de la cosa, contrarreloj, juicio, mapa, "lo que nadie te dijo de...", mito contra realidad. No repetir la misma plantilla dos dias seguidos.
+
+### Ideas de datos curiosos (comprobar antes de usar)
+- El bolillo para el susto: ¿sirve o es mito? (con Bolillo muy ofendido)
+- El chile no quema: engaña al sensor de calor de tu lengua. Y a los pajaros no les pica.
+- Por que la cebolla te hace llorar: Claudsito la corta y ella se defiende.
+- Dentro de una palomita: la gota de agua que la hace explotar.
+- Por que se te arrugan los dedos en el agua (no es que se remojen).
+- Por que se infla la tortilla en el comal: Claudsito adentro, como en un globo.
+- El olor a tierra mojada: tu nariz lo detecta en cantidades ridiculas.
+- Bostezos que se contagian, hasta a los perros. (con Bolillo)
+- Que tan viejo es el tamal: Claudsito busca a sus antepasados.
+
+## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
 Actualizado: 26 de diciembre de 2026.
 
 **Mezcla del dia.** Los dos videos del dia son de formatos distintos. Nunca dos dilemas el mismo dia (los del 26 ya estaban programados; no repetirlo).
-- Uno CORTO de 12 a 20 segundos: un chiste con remate. Es la prueba principal de esta semana. Arranca a mas tardar el 29 dic, 18:00. Si aun no hay voz del dueño, usar otro corto de la lista con la voz actual o sin narrador: la prueba no espera. Se decide con 4 cortos, por porcentaje visto y envios por alcance contra los dilemas.
+- Uno CORTO de 12 a 20 segundos: un dato curioso con Claudsito o un chiste con remate. Es la prueba principal de esta semana. Arranca a mas tardar el 29 dic, 18:00. Si aun no hay voz del dueño, usar otro corto de la lista con la voz actual o sin narrador: la prueba no espera. Se decide con 4 cortos, por porcentaje visto y envios por alcance contra los dilemas.
 - Uno de HISTORIA: dilema de 25 a 35 s, reflexion, curiosidad o capitulo de serie. Las series largas (61 a 75 s) van maximo dos veces por semana.
 
 **Hacer mas**
@@ -42,8 +68,9 @@ Actualizado: 26 de diciembre de 2026.
 - Siempre: hoja de cuadros, revisarla, corregir textos encimados y luego un solo render.
 - Los videos van en la raíz del repo; enlace: `https://raw.githubusercontent.com/scarlosc/claudsito-videos/main/ARCHIVO.mp4`
 
-## Formato principal: DILEMA A/B (elegido por el dueño el 24 de diciembre)
+## Formato DILEMA A/B (elegido por el dueño el 24 de diciembre)
 Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
+- Desde el 26 de diciembre ya no es el formato base: ahora lo son los datos curiosos. Los dilemas entran de vez en cuando.
 - TODOS los videos nuevos usan esta estética, incluidos gags y capítulos de serie.
 - Claudsito es siempre el protagonista: el "tú" de la historia es él y sale en la mayoría de los planos. Los demás personajes giran a su alrededor.
 - 25 a 35 segundos. El narrador le habla al espectador de tú ("Rompiste el jarrón de tu abuela").
@@ -63,7 +90,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 
 - Más ejemplos con esta estética: `episodios/recalentado-1b` y `episodios/toper-01b`. Para episodios nuevos usar `guion_voz`, `montar` y `correr` de `motor/cine.py`.
 - Fondos listos: sala, patio, puerta, boda, ficha, cocina, comedor, refri_in, tienda, calle, entrada. Utilería lista: refri, toper, toper_tia, bote, romeritos, telefono, chancla, reloj, jarron, mesa, insignia. Remates listos: duda, opcion, remate.
-- Ejemplo de FINAL de serie: `episodios/dilema-jarron-3` (A y B terminan en el mismo desenlace, sin decir que gano ninguna). Ahi hay utileria nueva: lupa, lampara de interrogatorio, taza de peltre, ropero, jarron pegado y Bolillo dormido adentro.
+- Ejemplos de FINAL de serie: `episodios/dilema-jarron-3` y `episodios/recalentado-final` (los dos siguen la A, que gano de verdad); piezas compartidas en `motor/finales.py`. En el del jarron hay utileria nueva: lupa, lampara de interrogatorio, taza de peltre, ropero, jarron pegado y Bolillo dormido adentro.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
 ## Formato en prueba: PENSAMIENTOS DE TAMAL (historias que hacen pensar)
@@ -110,18 +137,19 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 
 ## Cierres de series (pedido del dueño, 26 de diciembre)
 Hay que cerrar lo abierto y pasar a temas nuevos. Regla: ninguna historia pasa de dos partes; se repiten los personajes, no el problema.
-- Cada final dura 30 a 40 s, enseña que pasaba con A y que pasaba con B, y termina con un solo desenlace. Por eso NO hace falta saber que opcion gano, y no se dice que gano ninguna.
+- Cada final dura 30 a 40 s. Si `series.json` tiene ganadora real, abre con "Gano la A/B" y sigue esa opcion. Si no la tiene, enseña que pasaba con A y con B, termina con un solo desenlace y no dice que gano ninguna.
 - Los finales estan en el documento privado claude/plan-series.md del proyecto. Si no lo puedes leer, preguntale al dueño antes de escribirlos.
-- Orden: El jarron (28 dic, 12:00; HECHO: Dilema_el_jarron_final.mp4, por aprobar), El recalentado (29 dic, 12:00), El toper (30 dic, 12:00), La silla seis (5 ene, 18:00). El otro horario de cada dia es para un corto o un tema nuevo.
+- Orden: El jarron (28 dic, 12:00; HECHO: Dilema_el_jarron_final_A.mp4), El recalentado (29 dic, 12:00; HECHO: El_recalentado_final.mp4), El toper (30 dic, 12:00; guion y animacion ya escritos en `episodios/toper-final`, falta revisar la hoja y renderizar; enseña A y B, y si el dueño reporta ganadora se adapta), La silla seis (5 ene, 18:00). El otro horario de cada dia es para un corto o un tema nuevo.
 - La familia de Claudsito crece despues del 6 de enero. No presentar personajes nuevos de la familia antes, ni sin que el dueño apruebe nombres y diseño.
 - El personaje fragil (Bolillo) despierta ganas de defenderlo: maximo dos videos por semana, siempre termina a salvo, sin maltrato.
 
 ## Calendario de ideas
 - 26 dic: completo (12:00 El toper perdido, cap. 1; 18:00 El boton de Nochebuena)
 - 27 dic: completo (12:00 Las 12 uvas; 18:00 La silla seis, parte 1)
-- 28 dic: 12:00 final de El jarron (listo, por aprobar); 18:00 ocupado (Dentro de un cuete)
-- 29 dic: 12:00 final de El recalentado; 18:00 corto
-- 30 dic: 12:00 final de El toper; 18:00 tema nuevo
-- 31 dic: propositos de año nuevo contra la realidad; corto de fin de año
+- 28 dic: 12:00 final de El jarron (hecho); 18:00 ocupado (Dentro de un cuete)
+- 29 dic: 12:00 final de El recalentado (hecho); 18:00 dato curioso
+- 30 dic: 12:00 final de El toper; 18:00 dato curioso
+- 31 dic: 12:00 dato curioso de fin de año; 18:00 corto de propositos contra la realidad
+- 1 al 4 ene: un dato curioso al dia y un corto o historia que termine en el mismo video
 - 5 ene: 18:00 final de La silla seis
-- Despues: temas y dilemas nuevos, con la familia.
+- Despues: datos curiosos como base y, de vez en cuando, una serie nueva con la familia.

@@ -1,0 +1,15 @@
+# El recalentado, final. Gano la A (lo sacas): la reporto el dueño el 26 de diciembre.
+G=[('a1','narrador','Ganó la A. Sacas a tu primo del refri, con todo y cobija.',.25),
+('b1','narrador','Le das la mitad de tu buñuelo. Y él se come las dos.',.5),
+('c1','narrador','Pero al otro día, faltan los romeritos. Tres kilos.',.3),
+('c2','narrador','Esa noche te escondes, con una chancla.',.4),
+('c3','narrador','Tres de la mañana. El refri se abre… desde adentro.',.5),
+('d1','narrador','Es tu primo. Con cuchara.',.25),
+('v1','primo','¡Oye! ¡La luz!',.6),
+('v2','primo','Es que… a mí sí me gustan.',.55),
+('d2','narrador','Años sirviendo romeritos, y nadie los quería. Solo él.',.3),
+('d3','narrador','Y le daba pena decirlo.',.4),
+('v3','tia','¡Ay, mijo! ¿Te sirvo más?',.4),
+('e1','narrador','Y por primera vez en la historia, se acabó el recalentado.',.45),
+('f1','narrador','Para celebrar, abres el bote de helado.',.6),
+('f2','narrador','Son frijoles.',1.7)]
