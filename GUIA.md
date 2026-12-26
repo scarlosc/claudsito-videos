@@ -63,6 +63,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 
 - Más ejemplos con esta estética: `episodios/recalentado-1b` y `episodios/toper-01b`. Para episodios nuevos usar `guion_voz`, `montar` y `correr` de `motor/cine.py`.
 - Fondos listos: sala, patio, puerta, boda, ficha, cocina, comedor, refri_in, tienda, calle, entrada. Utilería lista: refri, toper, toper_tia, bote, romeritos, telefono, chancla, reloj, jarron, mesa, insignia. Remates listos: duda, opcion, remate.
+- Ejemplo de FINAL de serie: `episodios/dilema-jarron-3` (A y B terminan en el mismo desenlace, sin decir que gano ninguna). Ahi hay utileria nueva: lupa, lampara de interrogatorio, taza de peltre, ropero, jarron pegado y Bolillo dormido adentro.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
 ## Formato en prueba: PENSAMIENTOS DE TAMAL (historias que hacen pensar)
@@ -95,6 +96,10 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - En la rosca, todos parten sin miedo. Menos yo, que ya vi asomarse al muñeco. (del 2 al 5 de enero)
 - Mi lista de propositos: dia 1, enmarcada; dia 2, ya es servilleta. (31 dic o 1 ene)
 
+## Ideas de temas nuevos (30 dic en adelante)
+- El cajon donde todas las casas guardan cables: Claudsito entra por uno y encuentra una civilizacion.
+- El primer dia del año a las 7 de la mañana: la calle es solo de los perros y de Claudsito.
+
 ## Ideas de dilemas
 - Te salio el muñeco de la rosca y nadie te vio: lo escondes o confiesas y pones los tamales... siendo tamal (del 2 al 4 de enero, no el mismo dia que La silla seis)
 - Encuentras 500 pesos en el suéter que te prestó tu primo, y él los anda buscando
@@ -107,14 +112,14 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 Hay que cerrar lo abierto y pasar a temas nuevos. Regla: ninguna historia pasa de dos partes; se repiten los personajes, no el problema.
 - Cada final dura 30 a 40 s, enseña que pasaba con A y que pasaba con B, y termina con un solo desenlace. Por eso NO hace falta saber que opcion gano, y no se dice que gano ninguna.
 - Los finales estan en el documento privado claude/plan-series.md del proyecto. Si no lo puedes leer, preguntale al dueño antes de escribirlos.
-- Orden: El jarron (28 dic, 12:00), El recalentado (29 dic, 12:00), El toper (30 dic, 12:00), La silla seis (5 ene, 18:00). El otro horario de cada dia es para un corto o un tema nuevo.
+- Orden: El jarron (28 dic, 12:00; HECHO: Dilema_el_jarron_final.mp4, por aprobar), El recalentado (29 dic, 12:00), El toper (30 dic, 12:00), La silla seis (5 ene, 18:00). El otro horario de cada dia es para un corto o un tema nuevo.
 - La familia de Claudsito crece despues del 6 de enero. No presentar personajes nuevos de la familia antes, ni sin que el dueño apruebe nombres y diseño.
 - El personaje fragil (Bolillo) despierta ganas de defenderlo: maximo dos videos por semana, siempre termina a salvo, sin maltrato.
 
 ## Calendario de ideas
 - 26 dic: completo (12:00 El toper perdido, cap. 1; 18:00 El boton de Nochebuena)
 - 27 dic: completo (12:00 Las 12 uvas; 18:00 La silla seis, parte 1)
-- 28 dic: 12:00 final de El jarron; 18:00 ocupado (Dentro de un cuete)
+- 28 dic: 12:00 final de El jarron (listo, por aprobar); 18:00 ocupado (Dentro de un cuete)
 - 29 dic: 12:00 final de El recalentado; 18:00 corto
 - 30 dic: 12:00 final de El toper; 18:00 tema nuevo
 - 31 dic: propositos de año nuevo contra la realidad; corto de fin de año

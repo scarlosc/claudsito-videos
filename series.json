@@ -35,6 +35,12 @@
    "A": "Aprietas el botón y se quedan todos",
    "B": "Lo dejas pasar y aprovechas cada año",
    "ganadora": null
+  },
+  {
+   "video": "Dilema_el_jarron_final.mp4",
+   "continua": "Dilema_el_jarron_parte_2.mp4",
+   "final": true,
+   "nota": "Cierra la historia. Ensena A y B con un solo desenlace; no hay votacion."
   }
  ],
  "pensamientos_de_tamal": [

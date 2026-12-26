@@ -1,0 +1,15 @@
+# El jarron, final. Ensena que pasaba con A y con B; no dice que gano ninguna.
+G=[('a1','narrador','Dos jarrones rotos. Y tu abuelo quiere saber quién fue.',.2),
+('f1','narrador','Si cubres a tu abuela, te echas la culpa.',.15),
+('c1','claudsito','Fui yo, abuelo.',.3),
+('v1','abuelo','¿Cuál de los dos?',.95),
+('f2','narrador','Y si dices la verdad…',.15),
+('c2','claudsito','El de la boda, lo rompió mi abuela.',.3),
+('v2','abuelo','Eso ya lo sabía.',.75),
+('b1','narrador','Digas lo que digas, él abre el ropero.',.2),
+('b2','narrador','Y ahí está el jarrón de la boda. Pegado, pedacito por pedacito.',.3),
+('d1','narrador','Encontró los pedazos hace veinte años. Y se quedó callado, para no verla triste.',.35),
+('w1','abuela','¿Veinte años sin decirme nada?',.3),
+('v3','abuelo','Los mismos que tú.',.9),
+('e1','narrador','Y el jarrón, por fin, sirve para algo.',.7),
+('g1','narrador','Y en tu casa, ¿qué secreto saben todos, y nadie dice?',1.7)]
