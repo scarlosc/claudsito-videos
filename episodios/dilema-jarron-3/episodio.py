@@ -118,7 +118,7 @@ def k18(c,t,u,p): # los mismos que tu
 def corazon(c,x,y,k): c.save(); c.translate(x,y); c.scale(k,k); c.move_to(0,40); c.curve_to(-95,-30,-40,-100,0,-46); c.curve_to(40,-100,95,-30,0,40); fs(c,ROJO,14); c.restore()
 def k19(c,t,u,p): # abrazo
     cam(c,1.12+.1*p,540,1170); fondo(c,'sala',5); luz(c,540,1000,800,'#ffc86b',.25,'suma'); piso(c,540,1570,420); b=.025*math.sin(t*4); abuelo(c,370,1560,1.12,ojo='happy',mo='smile',rot=.10+b,hl=(-20,50),hr=(70,30)); abuela(c,740,1560,1.02,ojo='happy',mo='smile',rot=-.08+b,hl=(-60,-10),hr=(-20,50))
-    tamal(c,560,1660,h=330,w=275,eye='happy',mo='open',mop=.8,hl=(-70,-40),hr=(70,-40),rot=b*2)
+    tamal(c,560,1585,h=330,w=275,eye='happy',mo='open',mop=.8,hl=(-70,-40),hr=(70,-40),rot=b*2)
     for j in range(4): q=(t*.7+j/4)%1; corazon(c,300+j*160+20*math.sin(q*6+j),960-330*q,.5*math.sin(q*math.pi)+.01)
 def k20(c,t,u,p): # Bolillo duerme en el jarron
     cam(c,1.0+.22*ss(p),560,1010); fondo(c,'sala',4); tinte(c,'#5a5aa0',.55); luz(c,620,900,640,'#ffd27a',.35,'suma'); piso(c,620,1575,260); nido(c,620,1570,2.05,t); tamal(c,215,1590,h=390,w=300,eye='happy',mo='smile',look=(.8,-.4),hl=(-20,50),hr=(40,-120),rot=.05); zetas(c,760,780,t,1.1); vineta(c,'#0b0416',.55)
