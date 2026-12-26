@@ -6,12 +6,13 @@ Personajes: Claudsito, la tía Concha (concha rosa con lentes), el tío (jarrito
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia)
 Actualizado: 26 de diciembre de 2026.
 
-**Mezcla del dia.** Los dos videos del dia son de formatos distintos. Nunca dos dilemas el mismo dia.
-- Uno CORTO de 12 a 20 segundos: un chiste con remate. Es la prueba principal de esta semana.
+**Mezcla del dia.** Los dos videos del dia son de formatos distintos. Nunca dos dilemas el mismo dia (los del 26 ya estaban programados; no repetirlo).
+- Uno CORTO de 12 a 20 segundos: un chiste con remate. Es la prueba principal de esta semana. Arranca a mas tardar el 29 dic, 18:00. Si aun no hay voz del dueño, usar otro corto de la lista con la voz actual o sin narrador: la prueba no espera. Se decide con 4 cortos, por porcentaje visto y envios por alcance contra los dilemas.
 - Uno de HISTORIA: dilema de 25 a 35 s, reflexion, curiosidad o capitulo de serie. Las series largas (61 a 75 s) van maximo dos veces por semana.
 
 **Hacer mas**
 - Remate o giro fuerte antes del segundo 12. Lo mejor del video no puede esperar al final.
+- Primera imagen absurda que se entienda sola (alguien donde no deberia estar, un objeto fuera de lugar). Es pista, no regla.
 - Premisa entendible en una frase y sin sonido. Ejemplo de estructura en auge: "En mi ___, todos ___, menos yo" y luego se ve el caso. Usarla con chistes, dibujos y frases propios, sin el audio ni las lineas de nadie.
 - Situaciones que uno le manda a alguien (el hermano menor, el primo, la tia).
 - Series con los mismos personajes, pero cada capitulo con historia, conflicto y final distintos.
@@ -22,7 +23,7 @@ Actualizado: 26 de diciembre de 2026.
 - Introducciones, explicaciones y moralejas largas.
 
 **Textos por red**
-- Facebook: nada de "comenta A o B", "vota", "comparte" ni "mandaselo a". Meta lo trata como carnada de interaccion y baja a las paginas que lo repiten. Cerrar con una pregunta natural: "¿Tu que harias?". Ponerle a Facebook su propio texto.
+- Facebook: nada de "comenta A o B", "vota", "comparte" ni "mandaselo a". Meta lo trata como carnada de interaccion y baja a las paginas que lo repiten. Cerrar con una pregunta natural: "¿Tu que harias?". Ponerle a Facebook su propio texto. Tampoco "comenta tu numero".
 - En la voz del narrador, preferir "¿que harias tu?" a "comenta A o B": el mismo audio va a las cuatro redes.
 - Instagram, TikTok y YouTube: A/B si, cuando la historia lo pida; una sola invitacion.
 
@@ -91,8 +92,11 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - En mi casa, todos contestan el telefono fijo. Menos yo, que se que es la tia Concha.
 - En mi familia, todos bailan. Menos yo, que cuido las chamarras.
 - En esta mesa, todos ya acabaron. Menos yo, y mi abuela viene con mas.
+- En la rosca, todos parten sin miedo. Menos yo, que ya vi asomarse al muñeco. (del 2 al 5 de enero)
+- Mi lista de propositos: dia 1, enmarcada; dia 2, ya es servilleta. (31 dic o 1 ene)
 
 ## Ideas de dilemas
+- Te salio el muñeco de la rosca y nadie te vio: lo escondes o confiesas y pones los tamales... siendo tamal (del 2 al 4 de enero, no el mismo dia que La silla seis)
 - Encuentras 500 pesos en el suéter que te prestó tu primo, y él los anda buscando
 - Tu mejor amigo te pregunta si su canción está buena, y mañana la canta frente a todos
 - El tío te vende una serie de luces que tú sabes que truena
