@@ -99,12 +99,20 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - La tía Concha manda al chat familiar una foto tuya horrible, y todos te piden otra
 - Te dan cambio de más en la tiendita de la señora que siempre te fía
 
+## Cierres de series (pedido del dueño, 26 de diciembre)
+Hay que cerrar lo abierto y pasar a temas nuevos. Regla: ninguna historia pasa de dos partes; se repiten los personajes, no el problema.
+- Cada final dura 30 a 40 s, enseña que pasaba con A y que pasaba con B, y termina con un solo desenlace. Por eso NO hace falta saber que opcion gano, y no se dice que gano ninguna.
+- Los finales estan en el documento privado claude/plan-series.md del proyecto. Si no lo puedes leer, preguntale al dueño antes de escribirlos.
+- Orden: El jarron (28 dic, 12:00), El recalentado (29 dic, 12:00), El toper (30 dic, 12:00), La silla seis (5 ene, 18:00). El otro horario de cada dia es para un corto o un tema nuevo.
+- La familia de Claudsito crece despues del 6 de enero. No presentar personajes nuevos de la familia antes, ni sin que el dueño apruebe nombres y diseño.
+- El personaje fragil (Bolillo) despierta ganas de defenderlo: maximo dos videos por semana, siempre termina a salvo, sin maltrato.
+
 ## Calendario de ideas
-- 25 dic: completo (12:00 El jarrón, parte 2, 18:00 El recalentado, día 1)
-- 26 dic: completo (12:00 El tóper perdido, cap. 1, 18:00 El botón de Nochebuena). Pendiente de fecha: El recalentado, día 2 (la comida ya habla)
-- 27 dic: 18:00 ocupado (La silla seis, parte 1). Falta el de las 12:00: El tóper perdido, cap. 2 solo si el dueño ya dijo qué opción ganó; si no, un dilema nuevo
-- 28 dic: Día de los Inocentes: el tío jura que ya arregló la luz
-- 29 dic: Propósitos de año nuevo contra la realidad
-- 30 dic: El tóper perdido, cap. 3
-- 31 dic: Las 12 uvas, versión caos
-- Después: alternar serie A/B y gags; repetir lo que mejor retenga según métricas.
+- 26 dic: completo (12:00 El toper perdido, cap. 1; 18:00 El boton de Nochebuena)
+- 27 dic: completo (12:00 Las 12 uvas; 18:00 La silla seis, parte 1)
+- 28 dic: 12:00 final de El jarron; 18:00 ocupado (Dentro de un cuete)
+- 29 dic: 12:00 final de El recalentado; 18:00 corto
+- 30 dic: 12:00 final de El toper; 18:00 tema nuevo
+- 31 dic: propositos de año nuevo contra la realidad; corto de fin de año
+- 5 ene: 18:00 final de La silla seis
+- Despues: temas y dilemas nuevos, con la familia.
