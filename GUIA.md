@@ -20,10 +20,11 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 
 ### Ideas de datos curiosos (comprobar antes de usar)
 - El bolillo para el susto: ¿sirve o es mito? (con Bolillo muy ofendido)
-- El chile no quema: engaña al sensor de calor de tu lengua. Y a los pajaros no les pica.
 - Por que la cebolla te hace llorar: Claudsito la corta y ella se defiende.
 - Dentro de una palomita: la gota de agua que la hace explotar.
 - Por que se te arrugan los dedos en el agua (no es que se remojen).
+- Por que la menta se siente fria sin estarlo: otro mentiroso, primo del chile. (esperar unas dos semanas; comprobar)
+- Por que tu voz grabada te suena horrible: Claudsito oye su propio audio en el chat familiar. (comprobar)
 - Por que se infla la tortilla en el comal: Claudsito adentro, como en un globo.
 - El olor a tierra mojada: tu nariz lo detecta en cantidades ridiculas.
 - Bostezos que se contagian, hasta a los perros. (con Bolillo)
@@ -95,6 +96,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Más ejemplos con esta estética: `episodios/recalentado-1b` y `episodios/toper-01b`. Para episodios nuevos usar `guion_voz`, `montar` y `correr` de `motor/cine.py`.
 - Fondos listos: sala, patio, puerta, boda, ficha, cocina, comedor, refri_in, tienda, calle, entrada. Utilería lista: refri, toper, toper_tia, bote, romeritos, telefono, chancla, reloj, jarron, mesa, insignia. Remates listos: duda, opcion, remate.
 - Ejemplos de FINAL de serie: `episodios/dilema-jarron-3` y `episodios/recalentado-final` (los dos siguen la A, que gano de verdad); piezas compartidas en `motor/finales.py`. En el del jarron hay utileria nueva: lupa, lampara de interrogatorio, taza de peltre, ropero, jarron pegado y Bolillo dormido adentro.
+- Ejemplo de DATO CURIOSO: `episodios/dato-chile` (21 s, forma "los dos mentirosos", con el tio de culpable y cierre que enlaza con el inicio). Utileria nueva: fuego, chile, pajaro, lengua, salsa, termometro, casco de bombero, espuma. En `FR` se anclan los subtitulos a las pausas reales de la voz.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
 ## Formato en prueba: PENSAMIENTOS DE TAMAL (historias que hacen pensar)
@@ -152,7 +154,7 @@ Hay que cerrar lo abierto y pasar a temas nuevos. Regla: ninguna historia pasa d
 - 26 dic: completo (12:00 El toper perdido, cap. 1; 18:00 El boton de Nochebuena)
 - 27 dic: completo (12:00 Las 12 uvas; 18:00 La silla seis, parte 1)
 - 28 dic: 12:00 final de El jarron (hecho); 18:00 ocupado (Dentro de un cuete)
-- 29 dic: 12:00 final de El recalentado (hecho); 18:00 dato curioso
+- 29 dic: 12:00 final de El recalentado (hecho); 18:00 dato curioso del chile (hecho)
 - 30 dic: 12:00 final de El toper; 18:00 dato curioso
 - 31 dic: 12:00 dato curioso de fin de año; 18:00 corto de propositos contra la realidad
 - 1 al 4 ene: un dato curioso al dia y un corto o historia que termine en el mismo video
