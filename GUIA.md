@@ -41,7 +41,7 @@ Actualizado: 28 de diciembre de 2026.
 - Hoy salen los dos ultimos finales de serie (El toper y El recalentado). Con eso no queda ninguna serie publicada sin final.
 - Desde el 29 dic: datos curiosos y cortos de 15 a 25 segundos, un personaje por video y dos personajes distintos por dia.
 - Prueba principal: un dato por personaje (tio, Claudsito, tia Concha, abuela, primo y Bolillo). A las 48 horas de cada uno se comparan envios por alcance, porcentaje visto y seguidores. No declarar ganador antes del 5 de enero.
-- Lo siguiente por producir: rosca y Reyes para los horarios libres del 3 al 6 de enero.
+- Rosca: ya hay tres videos (4, 5 y 6 de enero). No hacer mas de rosca; en los demas horarios libres va otro tema.
 
 **Hacer mas**
 - Culpable con nombre: un familiar que todos tienen haciendo algo absurdo. Sigue siendo la pista mas fuerte de lo que la gente manda.
@@ -56,7 +56,7 @@ Actualizado: 28 de diciembre de 2026.
 - Dramas de frutas o comida con infidelidades y gritos. Ya hubo una cuenta grande de ese estilo cerrada por contenido de baja calidad.
 - Introducciones y moralejas largas. Marcas o personajes ajenos (abundan en las roscas de este año).
 
-**Ya hechos, no repetir:** 12 uvas, cuete, chile, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa de Bolillo, no partas esa rosca.
+**Ya hechos, no repetir:** 12 uvas, cuete, chile, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa de Bolillo, no partas esa rosca (4 ene, 18:00), la rosca bomba "¿Rojo o verde?" (5 ene, 18:00), Le toco a Bolillo (6 ene, 12:00).
 
 **Textos por red**
 - Facebook: texto propio, sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural.
@@ -71,6 +71,8 @@ Actualizado: 28 de diciembre de 2026.
 - Nunca decir que ganó una opción sin votos reales en `series.json`.
 
 ## Taller
+- `motor/familia.py`: el primo fuerte (`primazo`), muñeco, rosca, cuchillo, coladera, `portada()` (portada con rayos y titulo) y `voces_en()` (cada linea entra en su segundo). Ejemplos de corto casi sin palabras: `episodios/rosca-bomba` y `episodios/rosca-bolillo`.
+- Renderizar un video a la vez: dos al mismo tiempo se pisan los archivos temporales.
 - `motor/claudsito.py`: personajes, globos, textos, barra, `hoja()` (cuadros de revisión) y `video()` (render).
 - `motor/sonido.py`: instrumentos y mezcla. `motor/voces.py`: narrador y personajes (Supertonic 3; instrucciones de descarga adentro).
 - Ejemplos: `episodios/2026-12-25` (gag) y `episodios/toper-01` (serie con narrador y voto A/B).
@@ -134,7 +136,6 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - En la rosca, todos parten sin miedo. Menos yo, que ya vi asomarse al muñeco. (del 2 al 5 de enero)
 - Mi lista de propositos: dia 1, enmarcada; dia 2, ya es servilleta. (31 dic o 1 ene)
 - Un dia cualquiera de cada mes: doce momentos de Claudsito en 18 segundos, y el primo sale colado en todos. (30 o 31 dic)
-- La tia Concha parte la rosca en rebanadas transparentes para que no le salga el muñeco. (3 al 6 de enero)
 - El arbolito de Navidad que sigue puesto en febrero, y el tio jura que "ya mero lo quita". (desde el 7 de enero)
 
 ## Ideas de temas nuevos (30 dic en adelante)
@@ -142,7 +143,6 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - El primer dia del año a las 7 de la mañana: la calle es solo de los perros y de Claudsito.
 
 ## Ideas de dilemas
-- Te salio el muñeco de la rosca y nadie te vio: lo escondes o confiesas y pones los tamales... siendo tamal (del 2 al 4 de enero, no el mismo dia que La silla seis)
 - Encuentras 500 pesos en el suéter que te prestó tu primo, y él los anda buscando
 - Tu mejor amigo te pregunta si su canción está buena, y mañana la canta frente a todos
 - El tío te vende una serie de luces que tú sabes que truena
