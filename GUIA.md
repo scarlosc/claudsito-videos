@@ -33,30 +33,35 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Por que hay algo escondido en la rosca: de la haba al muñeco, con el tio tragandose la prueba. Solo historia de la costumbre, sin religion. (2 al 5 de enero)
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
-Actualizado: 27 de diciembre de 2026.
+Actualizado: 28 de diciembre de 2026.
 
-**Mezcla del dia.** Los dos videos del dia son de formatos distintos. Nunca dos dilemas el mismo dia.
-- Uno CORTO de 12 a 20 segundos: un dato curioso con Claudsito o un chiste con remate. Es la prueba principal. Arranca a mas tardar el 29 dic, 18:00, con la voz actual si no hay voz del dueño. Se decide con 4 cortos, a las 48 horas, por porcentaje visto y envios por alcance contra los dilemas.
-- Uno de HISTORIA: final de serie, historia que cierra en el mismo video o dato curioso mas largo (hasta 35 s). Las series largas (61 a 75 s) van maximo dos veces por semana.
+**Antes de escribir.** Lo mas nuevo que aprobo el dueño esta en el documento privado claude/marca-claudsito.md del proyecto (27 dic): cada video es de un familiar distinto, historia cerrada y nada de A/B. Si algo de esta guia lo contradice, vale ese documento. Lo ya programado se revisa en Metricool: el "Calendario de ideas" de abajo quedo viejo.
+
+**Mezcla del dia.**
+- Hoy salen los dos ultimos finales de serie (El toper y El recalentado). Con eso no queda ninguna serie publicada sin final.
+- Desde el 29 dic: datos curiosos y cortos de 15 a 25 segundos, un personaje por video y dos personajes distintos por dia.
+- Prueba principal: un dato por personaje (tio, Claudsito, tia Concha, abuela, primo y Bolillo). A las 48 horas de cada uno se comparan envios por alcance, porcentaje visto y seguidores. No declarar ganador antes del 5 de enero.
+- Lo siguiente por producir: rosca y Reyes para los horarios libres del 3 al 6 de enero.
 
 **Hacer mas**
-- Culpable con nombre: que el video retrate a un familiar que todos tienen (el primo, el tio, la tia) haciendo algo absurdo. Es la pista mas fuerte de la semana: eso es lo que la gente manda. Tambien en los datos curiosos: el dato le pasa a ese familiar o se descubre por su culpa.
-- Primera imagen absurda que se entienda sola y sin sonido (alguien donde no deberia estar).
-- Remate o giro fuerte antes del segundo 12. Lo mejor del video no puede esperar al final.
-- Estructura "En mi ___, todos ___, menos yo", con chistes, dibujos y frases propios.
-- Temporada: Año Nuevo hasta el 1 de enero; rosca y Reyes del 2 al 6 de enero.
+- Culpable con nombre: un familiar que todos tienen haciendo algo absurdo. Sigue siendo la pista mas fuerte de lo que la gente manda.
+- Primera imagen absurda que se entienda sola y sin sonido.
+- Remate o giro fuerte antes del segundo 12, y pocas palabras habladas.
+- Cerrar con una pregunta que señale a alguien ("¿quien hace esto en tu casa?"): sirve en las cuatro redes.
 
 **Hacer menos**
-- Historias de mas de 60 segundos sin un giro temprano: se ve casi lo mismo que en una corta.
-- La misma plantilla en todos: YouTube no paga canales con historias de plantilla o con muy poca variacion entre videos.
-- Dramas de frutas o comida con infidelidades y gritos. Claudsito es humor de casa mexicana.
-- Introducciones, explicaciones y moralejas largas. Marcas o personajes ajenos (abundan en las roscas de este año).
+- Dilemas A/B e historias que sigan en otro video. Atraen comentarios, pero casi nunca se mandan.
+- Historias de mas de 60 segundos sin un giro temprano.
+- La misma plantilla en todos: YouTube no paga canales con muy poca variacion entre videos.
+- Dramas de frutas o comida con infidelidades y gritos. Ya hubo una cuenta grande de ese estilo cerrada por contenido de baja calidad.
+- Introducciones y moralejas largas. Marcas o personajes ajenos (abundan en las roscas de este año).
+
+**Ya hechos, no repetir:** 12 uvas, cuete, chile, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa de Bolillo, no partas esa rosca.
 
 **Textos por red**
-- Facebook: texto propio, sin "comenta A o B", "comenta tu numero", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural.
-- En la voz del narrador, preferir "¿que harias tu?" a "comenta A o B": el mismo audio va a las cuatro redes.
-- Instagram, TikTok y YouTube: A/B si, cuando la historia lo pida; una sola invitacion.
-- Etiqueta de IA: dejarla puesta en Instagram y TikTok, como hasta ahora.
+- Facebook: texto propio, sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural.
+- Instagram, TikTok y YouTube: una sola invitacion, sin A/B.
+- Etiqueta de IA: dejarla puesta en Instagram y TikTok.
 
 ## Reglas
 - Vertical 1080x1920, 30 fps. Gancho en los primeros 2 segundos. Final con pregunta o gag que invite a repetir.
@@ -129,6 +134,8 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - En la rosca, todos parten sin miedo. Menos yo, que ya vi asomarse al muñeco. (del 2 al 5 de enero)
 - Mi lista de propositos: dia 1, enmarcada; dia 2, ya es servilleta. (31 dic o 1 ene)
 - Un dia cualquiera de cada mes: doce momentos de Claudsito en 18 segundos, y el primo sale colado en todos. (30 o 31 dic)
+- La tia Concha parte la rosca en rebanadas transparentes para que no le salga el muñeco. (3 al 6 de enero)
+- El arbolito de Navidad que sigue puesto en febrero, y el tio jura que "ya mero lo quita". (desde el 7 de enero)
 
 ## Ideas de temas nuevos (30 dic en adelante)
 - El cajon donde todas las casas guardan cables: Claudsito entra por uno y encuentra una civilizacion.
