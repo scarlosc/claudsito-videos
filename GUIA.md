@@ -51,7 +51,7 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Un pobre con nombre en una situacion que da pena ajena y se entiende en 3 segundos; numeros exactos; los likes le desbloquean cosas (metas alcanzables: 100, mil, 10 mil); si sigues la cuenta sales en la historia; el comentario con mas likes decide que pasa; fecha limite.
 - Ritmo: un corte cada segundo y medio, colores de dia, `kar` (palabra por palabra) y voz `animado` mas `motor/viva.py` (agranda las subidas y bajadas). Ejemplo: `episodios/memo-chambelan` (33 s).
 - Si se publica, HAY que cumplir la parte 2 con el comentario real. No inventar likes ni comentarios. En Facebook, texto propio sin pedir likes.
-- **La tarea diaria no lo publica por su cuenta:** falta que el dueño apruebe la muestra.
+- Aprobado por el dueño el 29 dic: Memo sale el domingo 3 de enero a las 18:00 en las cuatro redes. **La parte 2 debe salir el domingo 10 de enero** (la fiesta es "en siete dias"), con el comentario real que tenga mas likes y los likes reales. La tarea diaria no la publica sin su visto bueno.
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
 Actualizado: 29 de diciembre de 2026.
