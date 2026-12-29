@@ -110,6 +110,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Ejemplo de DATO CURIOSO: `episodios/dato-chile` (21 s, forma "los dos mentirosos", con el tio de culpable y cierre que enlaza con el inicio). Utileria nueva: fuego, chile, pajaro, lengua, salsa, termometro, casco de bombero, espuma. En `FR` se anclan los subtitulos a las pausas reales de la voz.
 - Ejemplo de CORTO DE ALBUM: `episodios/doce-fotos` (24 s; doce fotos de 1.1 s al ritmo de una cumbia, y en todas sale el primo). Utileria nueva: torta, cartera con polilla, ventilador, tina, paraguas, hamaca, sabana de fantasma, cobija del tigre, album con circulos. No repetir la forma de album en unas semanas.
 - `episodios/dato-tragado`: DESCARTADO por tetrico, no publicar ni imitar el tema; solo sirven su ritmo y sus piezas (19 s; se lo tragan vivo, cuenta regresiva de 6 segundos y final que regresa al inicio). Piezas nuevas: `boca`, `diente`, `tunel`, `tubo`, `estomago`, `acido`, `conteo`, `baba`.
+- Ejemplo de DATO CURIOSO CHISTOSO (idea del dueño: el cafe): `episodios/dato-cafe` (22 s, juego de las sillas dentro de la cabeza, remate con la tia Concha a las 3 de la mañana). Piezas nuevas: `ojon` (ojos enormes), `taza`, `silla`, `sue` (sueñito), `grano`, `cerebro`.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
 ## Formato en prueba: PENSAMIENTOS DE TAMAL (historias que hacen pensar)
