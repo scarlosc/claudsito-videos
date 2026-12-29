@@ -46,6 +46,13 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - GitHub no acepta mas de 100 MB: el archivo para publicar se recodifica a 1230 kbps en dos pasadas (unos 94 MB en 9 minutos).
 - Letreros: que no se encimen con el subtitulo (y=985 en horizontal; deja libre de 930 a 1040).
 
+## Formato de moda: EN ESTE PUEBLO TODOS... MENOS YO (visto el 29 de diciembre)
+- Animacion con una regla absurda y alguien que no la cumple. En YouTube en español habia ese dia cortos de 1 a 4.7 millones, uno de ellos con un dia de publicado, y largos de 30 minutos ("Nadie puede bañarse, excepto yo") de 3.5 a 6.6 millones.
+- Lo nuestro: Claudsito es el que no cumple, la regla sale de la casa mexicana (toper, tapa, chancla, tortillas) y hay un estribillo que se repite ("¿Y mi toper?"). El remate le da la vuelta y regresa al principio.
+- No usar el "huss", ni Roblox, ni historias, voces o personajes de otros.
+- Ejemplo: `episodios/en-este-pueblo-toper` (41 s; `tia` con seis colores, fondo `plaza`, `gallo`, `kar`). `motor/estira.py` alarga frases y hace cantar al gallo.
+- Las modas se acaban rapido: hacer dos o tres en la semana, medir a las 48 horas y dejarlo si no jala.
+
 ## Formato nuevo en prueba: AYUDA A... (pedido del dueño, 29 de diciembre)
 - Salio de un reel de referencia con mucha vista. Se usa la formula, nunca la historia, el personaje, el dibujo ni la voz de ese reel.
 - Un pobre con nombre en una situacion que da pena ajena y se entiende en 3 segundos; numeros exactos; los likes le desbloquean cosas (metas alcanzables: 100, mil, 10 mil); si sigues la cuenta sales en la historia; el comentario con mas likes decide que pasa; fecha limite.
