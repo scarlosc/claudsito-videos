@@ -123,11 +123,11 @@ def f7(c,t,u,p): d=D('f7'); cam(c,1.0-.08*p,960,540); flz(c,'vacio'); muro(c,t,r
 P_('f7',f7)
 def mesa(n=None,rs=None,pr=lambda t,u,p:1,z=(1.0,1.12),tn=None,manos_=True,al=None,extra=None):
     def f(c,t,u,p):
-        cam(c,mix(z[0],z[1],ss(p)),960,540,rot=.01*math.sin(t)); flz(c,'cocina',12); caja(c,LX,LY,LW,LH,0,'#a5532f',0,.12,.2); [line(c,[(LX,y),(LX+LW,y+10*math.sin(y))],6,'#8a4223') for y in range(-200,1300,150)]; (tinte(c,*tn) if tn else None); luz(c,960,480,900,'#fff0c8',.4,'suma'); serv(c,960,530,1.16,-.04,al(t,u,p) if al else vis(n),t,rs,pr(t,u,p)); 
+        cam(c,mix(z[0],z[1],ss(p)),960,540,rot=.01*math.sin(t)); flz(c,'cocina',12); caja(c,LX,LY,LW,LH,0,'#a5532f',0,.12,.2); [line(c,[(LX,y),(LX+LW,y+10*math.sin(y))],6,'#8a4223') for y in range(-200,1300,150)]; (tinte(c,*tn) if tn else None); luz(c,960,480,900,'#fff0c8',.4,'suma'); serv(c,960,462,1.0,-.04,al(t,u,p) if al else vis(n),t,rs,pr(t,u,p)); 
         if manos_: mano(c,1450,700,1,TU,520); line(c,[(1392,740),(1500,560)],26); line(c,[(1392,740),(1500,560)],13,'#ffc93c')
         vin(c,a=.55); (extra(c,t,u,p) if extra else None)
     return f
-P_('f8',mesa(11,pr=lambda t,u,p:rg(u,.8,9)*.55,extra=lambda c,t,u,p:tit(c,'LO QUE SÍ ME ACUERDO',960,90,96,'#ffd23c',back(rg(u,.2,.45)))))
+P_('f8',mesa(11,pr=lambda t,u,p:rg(u,.8,9)*.55,extra=lambda c,t,u,p:tit(c,'LO QUE SÍ ME ACUERDO',1610,300,50,'#ffd23c',back(rg(u,.2,.45)))))
 def f9(c,t,u,p):
     k=0 if p<.24 else 1 if p<.62 else 2; cam(c,1.05,960,540); flz(c,('noche','sala','calle')[k],8); v=u*2; [ (c.save(),c.translate(960,520),c.rotate(i*math.pi/8+t*.4),c.move_to(0,0),c.line_to(-80,1500),c.line_to(80,1500),c.close_path(),c.set_source_rgba(1,.85,.35,.16),c.fill(),c.restore()) for i in range(16)]
     if k==0: balon(c,960,520+30*math.sin(t*5),260,t*2)
@@ -205,7 +205,7 @@ P_('h17',E('sala',[(960,1200,1.5,TU,dict(eye='tired',mo='flat',look=(0,.3),hl=(-
 def h18(c,t,u,p):
     d=D('h18'); cam(c,1.02+.06*p,960,540); flz(c,'cine'); f=.92+.08*math.sin(t*31); luz(c,960,300,900,'#e8e0ff',.35*f,'suma'); c.save(); c.rectangle(309,-51,1302,662); c.clip(); c.set_source_rgba(*rgb('#1a1030')); c.paint()
     if u<d*.5: text(c,'¡Ya comienza!',960,300,130,'#ffffff')
-    else: text(c,'FIN',960,360,330,'#ffd23c')
+    else: text(c,'FIN',960,430,230,'#ffd23c')
     c.restore(); persona(c,960,1200,1.05,TU,espalda=True,piernas=False,hl=(-40,150),hr=(40,150)); caja(c,820,1010,280,300,50,'#c02a56',13); vin(c,a=.6); tit(c,'SABER EL FINAL TE QUITA LA PELÍCULA',960,110,88,'#ffffff',back(rg(u,d*.62,d*.75)))
 P_('h18',h18,'w')
 # --- punto 506
@@ -227,7 +227,7 @@ def i6(c,t,u,p):
         flz(c,'lab',14); tinte(c,*SEP); caja(c,160,170,1600,640,20,'#f4ead0',16,0,.08); q=rg(u,d*.30,d*.95); N_=220; f=lambda x,s: 60*math.sin(x*9)+90*math.sin(x*14.3+1)+50*math.sin(x*23+2)+(s*max(0,x-.35)**1.6*900*math.sin(x*17+.6))
         for s,cc in((0,'#2f6fd0'),(1,'#d8483a')): line(c,[(200+1520*i/N_,490+cl(f(i/N_,s),-280,280)) for i in range(max(2,int(N_*q)))],13,cc)
         text(c,'0.506127',330,270,64,'#2f6fd0'); text(c,'0.506',290,770,64,'#d8483a')
-    vin(c,a=.6); tit(c,'COMPLETAMENTE OTRO',960,920,120,'#ffd23c',back(rg(u,d*.84,d*.94)))
+    vin(c,a=.6); tit(c,'COMPLETAMENTE OTRO',960,872,84,'#ffd23c',back(rg(u,d*.84,d*.94)))
 P_('i6',i6)
 def mariposa(c,x,y,k,t):
     a=.35+.65*abs(math.sin(t*9)); c.save(); c.translate(x,y); c.rotate(.15*math.sin(t*2)); c.scale(k,k)
@@ -247,7 +247,7 @@ P_('i15',lambda c,t,u,p:(cam(c,1.05+.15*ss(p),960,620),bajo(c,t,False,False,None
 P_('i16',E('dia',[(lambda t,u,p:mix(200,1300,p),1100,1.25,TU,dict(eye='wide',look=(.8,0),mo='open',cejas='pena',hl=lambda t,u,p:(-60+80*math.sin(t*15),50),hr=lambda t,u,p:(60+80*math.sin(t*15),50),step=lambda t,u,p:math.sin(t*15),rot=.13,viento=-30))],bl=4,desp=lambda c,t,u,p:[line(c,[(mix(200,1300,p)-260-k*60,560+k*110),(mix(200,1300,p)-480-k*60,560+k*110)],12,'#ffffff') for k in range(4)]),'w')
 P_('i17',lambda c,t,u,p:(cam(c,1.25+.08*ss(p),1140,560),flz(c,'dia',3),puesto(c,1240,1010,1.05,t,TAQ,dict(eye=PARP(t,u,p),look=(-.6,.1),mo='open',mop=hab(t,u,p),hl=(-60,60),hr=(110,-60),cab=.06*math.sin(t*5))),persona(c,640,1090,1.1,TU,espalda=True,hl=(-40,150),hr=(40,150)),vin(c,a=.5)))
 def i18(c,t,u,p):
-    b=u>D('i18')*.5; cam(c,1,960,540); flz(c,'vacio'); luz(c,560,520,500,'#5fd0ff',.4,'suma'); luz(c,1360,520,500,'#ffd070',.4,'suma'); celular(c,560,500,.72,-.06,pant_fecha('AGO','2026','4:10')); tit(c,'✓' if False else 'SALVADO',560,910,100,'#7be05a',back(rg(u,.1,.35))); c.save(); a=1-ss(rg(u,D('i18')*.55,D('i18')*1.0)) if b else 1; c.push_group(); perro(c,1360,800,1.35,t,0,(-.5,0),'smile' if not b else 'sad','open'); g=c.pop_group(); c.set_source(g); c.paint_with_alpha(max(.12,a)); c.restore(); vin(c,a=.6); tit(c,'PERDIDO',1360,910,100,'#ff4f5e',back(rg(u,D('i18')*.55,D('i18')*.7)))
+    b=u>D('i18')*.5; cam(c,1,960,540); flz(c,'vacio'); luz(c,560,520,500,'#5fd0ff',.4,'suma'); luz(c,1360,520,500,'#ffd070',.4,'suma'); celular(c,560,500,.72,-.06,pant_fecha('AGO','2026','4:10')); tit(c,'✓' if False else 'SALVADO',560,872,96,'#7be05a',back(rg(u,.1,.35))); c.save(); a=1-ss(rg(u,D('i18')*.55,D('i18')*1.0)) if b else 1; c.push_group(); perro(c,1360,800,1.35,t,0,(-.5,0),'smile' if not b else 'sad','open'); g=c.pop_group(); c.set_source(g); c.paint_with_alpha(max(.12,a)); c.restore(); vin(c,a=.6); tit(c,'PERDIDO',1360,872,96,'#ff4f5e',back(rg(u,D('i18')*.55,D('i18')*.7)))
 P_('i18',i18)
 P_('i19',lambda c,t,u,p:(cam(c,1.15-.12*ss(p),960,640),flz(c,'calle',2),tinte(c,'#3a3a8a',.4),luz(c,1050,860,420,'#ffd070',.5,'suma'),perro(c,1020,1030,.95,t,0,(.7 if (t%4)<2 else -.7,-.2),'flat','open',.15),vin(c,a=.75)))
 # --- 9 de octubre
@@ -281,7 +281,7 @@ def pant_chat(t,u,p,d):
         k=back(rg(u,d*.72,d*.86))
         if k>0: c.save(); c.translate(96,306); c.scale(k,k); rr(c,-64,-50,128,100,24); c.set_source_rgba(*rgb('#d6f5c8')); c.fill(); caja(c,-34,-4,20,36,5,'#ffc93c',6); caja(c,-12,-6,44,40,12,'#ffc93c',6); tubo(c,[(-4,-4),(4,-34)],16,'#ffc93c',b=5); c.restore()
     return f
-P_('j13',lambda c,t,u,p:(cel_mano(c,t,pant_chat(t,u,p,D('j13')),k=1.22,y=570,bg='cuarto',z=1.0+.12*ss(p)),vin(c,a=.6),hud(c,'MARZO',u)))
+P_('j13',lambda c,t,u,p:(cel_mano(c,t,pant_chat(t,u,p,D('j13')),k=1.08,y=470,bg='cuarto',z=1.0+.12*ss(p)),vin(c,a=.6),hud(c,'MARZO',u)))
 P_('j14',E('cocina',[(560,1100,1.2,MAMAA,dict(eye='happy',look=(.8,0),mo='open',mop=hab,hl=(-60,130),hr=(210,-60),cr=(120,30))),(1330,1100,1.2,AMI2,dict(eye='open',look=(-.6,.1),mo='flat',cejas='pena',hl=(-40,150),hr=(40,150)))],bl=2,desp=lambda c,t,u,p:celular(c,880,560,.62,.05,lambda c:(c.set_source_rgba(*rgb('#6a3fd0')),c.paint(),text(c,'ADIVINO',0,-250,74,'#ffd23c'),persona(c,0,330,.9,TU,eye='happy',mo='open',hl=(-90,-60),hr=(90,-60)),text(c,'¡Mira, tu amigo!',0,330,40,'#ffffff')))))
 def j15(c,t,u,p):
     d=D('j15'); cam(c,1.0+.10*ss(p),960,540); flz(c,'calle',9); tinte(c,'#3a3a78',.5); persona(c,960,1270,1.75,TU,eye='open' if t%3>.12 else 'happy',look=(0,.35),mo='flat' if p<.7 else 'sad',cejas='pena',hl=(-40,150),hr=(40,150)); vin(c,a=.65)
@@ -329,7 +329,7 @@ def puerta(c,t,bg='noche'): caja(c,900,60,560,900,20,'#5a3418',18); c.save(); c.
 P_('k15',E('sala',[(480,1080,1.2,TU,dict(eye='wide',look=(.8,.6),mo='o',hl=(-40,150),hr=(40,150)))],bl=2,antes=lambda c,t,u,p:(puerta(c,t),perro(c,1180,985,.95,t,1,(-.6,-.4),'sad','open',.2)),z=(1.05,1.35),f=((960,560),(1050,700))))
 P_('k16',S((0,E('sala',[(700,1080,1.3,TU,dict(eye='open',look=(.4,.9),mo='smile',hl=(-40,150),hr=(40,150)))],bl=2,antes=lambda c,t,u,p:puerta(c,t),desp=lambda c,t,u,p:perro(c,mix(1180,1010,ss(rg(p,0,.4))),1085,.8,t,.5,(-.8,.7),'flat','open',.6),z=(1.25,1.4),f=(860,820))),(.5,E('sala',[(760,1080,1.2,TU,dict(eye='happy',mo='open',look=(-.4,.7),hl=(-40,150),hr=(40,150)))],bl=2,antes=lambda c,t,u,p:puerta(c,t),desp=lambda c,t,u,p:perro(c,mix(700,240,ss(p)),1090-14*abs(math.sin(t*10)),.85,t,0,(-.5,0),'open','happy',1.3)))))
 P_('k17',lambda c,t,u,p:(cam(c,1.12-.12*ss(p),960,560),flz(c,'azotea',1),fuegos(c,t*.7,((420,240,240),(1500,220,260))),persona(c,840,1010,1.15,TU,espalda=True,hl=(-40,150),hr=(150,60),cr=(110,110)),perro(c,1150,1010,.9,t,0,(-.4,-.6),'smile','open',1,-1),vin(c,a=.6)),'w')
-P_('l1',lambda c,t,u,p:(cam(c,1.0+.04*p,960,540),flz(c,'vacio'),luz(c,960,500,900,'#ffb070',.4,'suma'),polvo(c,t,50,'#ffe9b8',.7),calendario(c,560,470,1.45,'?','MI DÍA','2026',0,-.03+.02*math.sin(t*2)),persona(c,1380,1200,1.55,TU,eye=PARP(t,u,p),look=(0,0),mo='open',mop=hab(t,u,p),hl=(-150,-20),cl_=(-90,60),hr=(60,140)),vin(c,a=.55),tit(c,'ESCRÍBELO ABAJO',960,900,110,'#ffd23c',back(rg(u,D('l1')*.8,D('l1')*.88)))),'w')
+P_('l1',lambda c,t,u,p:(cam(c,1.0+.04*p,960,540),flz(c,'vacio'),luz(c,960,500,900,'#ffb070',.4,'suma'),polvo(c,t,50,'#ffe9b8',.7),calendario(c,560,470,1.45,'?','MI DÍA','2026',0,-.03+.02*math.sin(t*2)),persona(c,1380,1200,1.55,TU,eye=PARP(t,u,p),look=(0,0),mo='open',mop=hab(t,u,p),hl=(-150,-20),cl_=(-90,60),hr=(60,140)),vin(c,a=.55),tit(c,'ESCRÍBELO ABAJO',1330,110,110,'#ffd23c',back(rg(u,D('l1')*.8,D('l1')*.88)))),'w')
 P_('l2',lambda c,t,u,p:(cel_mano(c,t,pant_amigo(t,sub='está a un botón'),bg='azotea',z=1.0+.08*ss(p)),vin(c,a=.55)))
 P_('l3',lambda c,t,u,p:(cel_mano(c,t,pant_amigo(t,sub='está a un botón'),bg='azotea',z=1.08+.2*ss(p)),tinte(c,'#07050f',.35),vin(c,a=.6),tit(c,'MÁRCALE',960,210,280,'#ffd23c',back(rg(u,.02,.25)),-.03),tit(c,'¿Qué pasaría si…?',960,960,84,'#ffffff',back(rg(u,1.0,1.3)))))
 PL.sort(key=lambda z:z[0])
