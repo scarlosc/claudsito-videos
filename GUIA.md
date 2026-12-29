@@ -33,30 +33,32 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Por que hay algo escondido en la rosca: de la haba al muñeco, con el tio tragandose la prueba. Solo historia de la costumbre, sin religion. (2 al 5 de enero)
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
-Actualizado: 28 de diciembre de 2026.
+Actualizado: 29 de diciembre de 2026.
 
 **Antes de escribir.** Lo mas nuevo que aprobo el dueño esta en el documento privado claude/marca-claudsito.md del proyecto (27 dic): cada video es de un familiar distinto, historia cerrada y nada de A/B. Si algo de esta guia lo contradice, vale ese documento. Lo ya programado se revisa en Metricool: el "Calendario de ideas" de abajo quedo viejo.
 
 **Mezcla del dia.**
-- Hoy salen los dos ultimos finales de serie (El toper y El recalentado). Con eso no queda ninguna serie publicada sin final.
-- Desde el 29 dic: datos curiosos y cortos de 15 a 25 segundos, un personaje por video y dos personajes distintos por dia.
+- Ya salieron los finales de El jarron, El toper y El recalentado: no queda ninguna serie publicada sin final. El del recalentado no entro a YouTube por un limite de subidas; lo decide el dueño, no reprogramarlo por cuenta propia.
+- Datos curiosos y cortos de 15 a 25 segundos, un personaje por video y dos personajes distintos por dia.
+- Antes de producir, revisar en Metricool que lo de ayer quedo publicado en las cuatro redes. Si algo fallo, avisar al dueño.
 - Prueba principal: un dato por personaje (tio, Claudsito, tia Concha, abuela, primo y Bolillo). A las 48 horas de cada uno se comparan envios por alcance, porcentaje visto y seguidores. No declarar ganador antes del 5 de enero.
-- Rosca: ya hay tres videos (4, 5 y 6 de enero). No hacer mas de rosca; en los demas horarios libres va otro tema.
+- Rosca: ya hay tres videos (4, 5 y 6 de enero). No hacer mas de rosca; en los horarios libres va otro tema: 30 dic 18:00, "Un dia cualquiera de cada mes"; 1 ene 18:00, la respuesta automatica del tio.
 
 **Hacer mas**
 - Culpable con nombre: un familiar que todos tienen haciendo algo absurdo. Sigue siendo la pista mas fuerte de lo que la gente manda.
+- Reglas de casa que nadie explica y objetos sagrados de la tia (pista: el toper retiene bien). Un objeto por video.
 - Primera imagen absurda que se entienda sola y sin sonido.
 - Remate o giro fuerte antes del segundo 12, y pocas palabras habladas.
 - Cerrar con una pregunta que señale a alguien ("¿quien hace esto en tu casa?"): sirve en las cuatro redes.
 
 **Hacer menos**
-- Dilemas A/B e historias que sigan en otro video. Atraen comentarios, pero casi nunca se mandan.
+- Dilemas A/B e historias que sigan en otro video. Atraen comentarios, pero casi nunca se mandan. Tampoco arrancar resumiendo un video anterior.
 - Historias de mas de 60 segundos sin un giro temprano.
 - La misma plantilla en todos: YouTube no paga canales con muy poca variacion entre videos.
 - Dramas de frutas o comida con infidelidades y gritos. Ya hubo una cuenta grande de ese estilo cerrada por contenido de baja calidad.
 - Introducciones y moralejas largas. Marcas o personajes ajenos (abundan en las roscas de este año).
 
-**Ya hechos, no repetir:** 12 uvas, cuete, chile, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa de Bolillo, no partas esa rosca (4 ene, 18:00), la rosca bomba "¿Rojo o verde?" (5 ene, 18:00), Le toco a Bolillo (6 ene, 12:00).
+**Ya hechos, no repetir:** 12 uvas, chile, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa de Bolillo, no partas esa rosca (4 ene, 18:00), la rosca bomba "¿Rojo o verde?" (5 ene, 18:00), Le toco a Bolillo (6 ene, 12:00), como llego Bolillo (31 dic, 12:00), dentro de un cuete.
 
 **Textos por red**
 - Facebook: texto propio, sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural.
@@ -137,6 +139,9 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - Mi lista de propositos: dia 1, enmarcada; dia 2, ya es servilleta. (31 dic o 1 ene)
 - Un dia cualquiera de cada mes: doce momentos de Claudsito en 18 segundos, y el primo sale colado en todos. (30 o 31 dic)
 - El arbolito de Navidad que sigue puesto en febrero, y el tio jura que "ya mero lo quita". (desde el 7 de enero)
+- La respuesta automatica del tio: "Estoy fuera del comedor por recalentado. Regreso en febrero", y cada quien que le habla recibe el mismo letrero. (1 ene, 18:00)
+- Las toallas de las visitas: Claudsito se seca con una y se prende la alarma de la casa. La tia Concha aparece en dos segundos. (enero)
+- Lo que entendio Bolillo: arriba lo que le dicen ("¡bajate del sillon!"), abajo lo que el entendio ("me acaban de nombrar rey del sillon"). Sin voz de Bolillo, puro texto corto. (desde el 10 de enero, por su limite semanal)
 
 ## Ideas de temas nuevos (30 dic en adelante)
 - El cajon donde todas las casas guardan cables: Claudsito entra por uno y encuentra una civilizacion.
