@@ -46,7 +46,7 @@ Actualizado: 29 de diciembre de 2026.
 
 **Hacer mas**
 - Culpable con nombre: un familiar que todos tienen haciendo algo absurdo. Sigue siendo la pista mas fuerte de lo que la gente manda.
-- Reglas de casa que nadie explica y objetos sagrados de la tia (pista: el toper retiene bien). Un objeto por video.
+- Reglas de casa que nadie explica y objetos sagrados de la tia (el toper es, por mucho, lo que mejor ha funcionado: tia Concha mas un objeto de casa que todos conocen). Un objeto por video. Ya hecho: 47 topers, 0 tapas (`episodios/topers-sin-tapa`).
 - Primera imagen absurda que se entienda sola y sin sonido.
 - Remate o giro fuerte antes del segundo 12, y pocas palabras habladas.
 - Cerrar con una pregunta que señale a alguien ("¿quien hace esto en tu casa?"): sirve en las cuatro redes.
@@ -73,6 +73,7 @@ Actualizado: 29 de diciembre de 2026.
 - Nunca decir que ganó una opción sin votos reales en `series.json`.
 
 ## Taller
+- Primera imagen con texto de curiosidad y remate con culpable al final: ejemplo `episodios/topers-sin-tapa` (piezas `topo`, `tapa`, `pila`, `alacena`).
 - `motor/familia.py`: el primo fuerte (`primazo`), muñeco, rosca, cuchillo, coladera, `portada()` (portada con rayos y titulo) y `voces_en()` (cada linea entra en su segundo). Ejemplos de corto casi sin palabras: `episodios/rosca-bomba` y `episodios/rosca-bolillo`.
 - Renderizar un video a la vez: dos al mismo tiempo se pisan los archivos temporales.
 - `motor/claudsito.py`: personajes, globos, textos, barra, `hoja()` (cuadros de revisión) y `video()` (render).
