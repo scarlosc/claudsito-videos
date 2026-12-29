@@ -106,6 +106,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Fondos listos: sala, patio, puerta, boda, ficha, cocina, comedor, refri_in, tienda, calle, entrada. Utilería lista: refri, toper, toper_tia, bote, romeritos, telefono, chancla, reloj, jarron, mesa, insignia. Remates listos: duda, opcion, remate.
 - Ejemplos de FINAL de serie: `episodios/dilema-jarron-3` y `episodios/recalentado-final` (los dos siguen la A, que gano de verdad); piezas compartidas en `motor/finales.py`. En el del jarron hay utileria nueva: lupa, lampara de interrogatorio, taza de peltre, ropero, jarron pegado y Bolillo dormido adentro.
 - Ejemplo de DATO CURIOSO: `episodios/dato-chile` (21 s, forma "los dos mentirosos", con el tio de culpable y cierre que enlaza con el inicio). Utileria nueva: fuego, chile, pajaro, lengua, salsa, termometro, casco de bombero, espuma. En `FR` se anclan los subtitulos a las pausas reales de la voz.
+- Ejemplo de CORTO DE ALBUM: `episodios/doce-fotos` (24 s; doce fotos de 1.1 s al ritmo de una cumbia, y en todas sale el primo). Utileria nueva: torta, cartera con polilla, ventilador, tina, paraguas, hamaca, sabana de fantasma, cobija del tigre, album con circulos. No repetir la forma de album en unas semanas.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
 ## Formato en prueba: PENSAMIENTOS DE TAMAL (historias que hacen pensar)
@@ -137,7 +138,8 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - En esta mesa, todos ya acabaron. Menos yo, y mi abuela viene con mas.
 - En la rosca, todos parten sin miedo. Menos yo, que ya vi asomarse al muñeco. (del 2 al 5 de enero)
 - Mi lista de propositos: dia 1, enmarcada; dia 2, ya es servilleta. (31 dic o 1 ene)
-- Un dia cualquiera de cada mes: doce momentos de Claudsito en 18 segundos, y el primo sale colado en todos. (30 o 31 dic)
+- La alacena de noche: Claudsito baja por una galleta a oscuras y ahi ya estan todos, cada quien haciendose el dormido. (enero)
+- El grupo familiar a las 6 de la mañana: la tia Concha manda "buenos dias" y toda la casa vibra. (enero)
 - El arbolito de Navidad que sigue puesto en febrero, y el tio jura que "ya mero lo quita". (desde el 7 de enero)
 - La respuesta automatica del tio: "Estoy fuera del comedor por recalentado. Regreso en febrero", y cada quien que le habla recibe el mismo letrero. (1 ene, 18:00)
 - Las toallas de las visitas: Claudsito se seca con una y se prende la alarma de la casa. La tia Concha aparece en dos segundos. (enero)
