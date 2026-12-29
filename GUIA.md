@@ -8,7 +8,7 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - **Formato base: DATOS CURIOSOS con Claudsito.** Por lo menos uno de los dos videos de cada dia. Ver su receta abajo.
 - **El otro video del dia:** el final de serie que toque, un corto chistoso, una historia que termine en el mismo video, u otro dato curioso de tema y forma distintos.
 - **Series, solo de vez en cuando.** Una abierta a la vez y maximo dos partes. No abrir ninguna nueva mientras siga abierta El toper o La silla seis. Un dilema A/B que deje la historia en suspenso cuenta como serie.
-- **Que detenga el dedo (29 de diciembre, sus palabras: "tiene que ser algo que te atrape, que pare el scroll").** Descarto tres cortos (Doce fotos, ¿Rojo o verde?, Le toco a Bolillo) porque arrancaban tranquilos, con el personaje parado en la sala. El primer cuadro ya esta a la mitad del problema: peligro, tamaño absurdo o un lugar imposible, en primer plano y con movimiento. Ejemplo: `episodios/dato-tragado`. No usar la sala ni un personaje quieto como primera imagen.
+- **Que detenga el dedo (29 de diciembre, sus palabras: "tiene que ser algo que te atrape, que pare el scroll").** Descarto tres cortos (Doce fotos, ¿Rojo o verde?, Le toco a Bolillo) porque arrancaban tranquilos, con el personaje parado en la sala. El primer cuadro ya esta a la mitad del problema: algo absurdo, chistoso o de tamaño imposible, en primer plano y con movimiento. **Pero nunca tetrico:** ese mismo dia descarto "Te tragaron vivo" por eso. Nada de que se coman a Claudsito, visceras ni encierros; atrapar con risa o curiosidad, no con miedo. No usar la sala ni un personaje quieto como primera imagen.
 - Esta seccion solo cambia si el dueño lo pide.
 
 ## Formato base: DATOS CURIOSOS CON CLAUDSITO
@@ -109,7 +109,7 @@ Ejemplo a seguir: `episodios/dilema-jarron` con `motor/cine.py`.
 - Ejemplos de FINAL de serie: `episodios/dilema-jarron-3` y `episodios/recalentado-final` (los dos siguen la A, que gano de verdad); piezas compartidas en `motor/finales.py`. En el del jarron hay utileria nueva: lupa, lampara de interrogatorio, taza de peltre, ropero, jarron pegado y Bolillo dormido adentro.
 - Ejemplo de DATO CURIOSO: `episodios/dato-chile` (21 s, forma "los dos mentirosos", con el tio de culpable y cierre que enlaza con el inicio). Utileria nueva: fuego, chile, pajaro, lengua, salsa, termometro, casco de bombero, espuma. En `FR` se anclan los subtitulos a las pausas reales de la voz.
 - Ejemplo de CORTO DE ALBUM: `episodios/doce-fotos` (24 s; doce fotos de 1.1 s al ritmo de una cumbia, y en todas sale el primo). Utileria nueva: torta, cartera con polilla, ventilador, tina, paraguas, hamaca, sabana de fantasma, cobija del tigre, album con circulos. No repetir la forma de album en unas semanas.
-- Ejemplo de DATO CURIOSO EN PELIGRO: `episodios/dato-tragado` (19 s; se lo tragan vivo, cuenta regresiva de 6 segundos y final que regresa al inicio). Piezas nuevas: `boca`, `diente`, `tunel`, `tubo`, `estomago`, `acido`, `conteo`, `baba`.
+- `episodios/dato-tragado`: DESCARTADO por tetrico, no publicar ni imitar el tema; solo sirven su ritmo y sus piezas (19 s; se lo tragan vivo, cuenta regresiva de 6 segundos y final que regresa al inicio). Piezas nuevas: `boca`, `diente`, `tunel`, `tubo`, `estomago`, `acido`, `conteo`, `baba`.
 - No reutilizar los mismos chistes; sí se pueden reutilizar fondos y utilería.
 
 ## Formato en prueba: PENSAMIENTOS DE TAMAL (historias que hacen pensar)
