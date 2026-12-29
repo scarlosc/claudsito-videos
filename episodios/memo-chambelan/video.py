@@ -2,7 +2,7 @@
 import sys,os,pickle; os.environ['LARGO_VERT']='1'; A=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[A,A+'/../../motor']
 from largo import *
 from guion import G
-V=pickle.load(open('/tmp/voz_memo.pkl','rb')) if os.path.exists('/tmp/voz_memo.pkl') else {}
+V=pickle.load(open('/tmp/voz_memo_v.pkl','rb')) if os.path.exists('/tmp/voz_memo_v.pkl') else {}
 I={}; F={}; t_=.08
 for i,q,x,p in G: I[i]=t_; F[i]=t_+(len(V[i])/44100 if i in V else len(x)/19.5); t_=F[i]+p
 FIN=math.ceil(t_*30)/30; D=lambda i:F[i]-I[i]; AZ=random.Random(5)

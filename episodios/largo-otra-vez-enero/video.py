@@ -212,10 +212,10 @@ def p20(c,t,u,p):
 def p21(c,t,u,p):
     n=math.floor(u/.5); a=back(rg(u-n*.5,0,.14)); cam(c,1.25+.5*ss(p),960,540,rot=-.05+.05*p); flz(c,'cuarto',12); tinte(c,'#5a3a9a',.7); reloj(c,960,540,470,(n-1+a)*math.pi/30+.0,.42,3.70); flash(c,.0); vin(c,a=.85)
 PL=[(0,p1,''),(I['a2']-.06,p2,'w'),(I['a3']-.06,p3,'w'),(I['a4']-.08,p4,''),(I['a4']+(F['a4']-I['a4'])*.42,p5,''),(I['a5']-.06,p6,''),(I['b1']-.12,p7,'w'),(I['b2']-.08,p8,'w'),(I['b3']-.08,p9,''),(I['b4']-.08,p10,''),(I['c1']-.08,p11,'w'),(I['c2']-.05,p12,'w'),(I['c3']-.05,p13,'w'),(I['c4']-.08,p14,'w'),(I['d1']-.10,p15,''),(I['d2']-.08,p16,''),(I['d3']-.08,p17,''),(I['e1']-.10,p18,''),(I['e2']-.08,p19,''),(I['e3']-.08,p20,''),(I['e4']-.05,p21,'')]
-def audio(wav):
+def audio(wav,M0=None):
     from sonido import Mezcla,colchon,box,mar,tuba,kick,noise,sl,bell,brass
-    M=Mezcla(FIN); P={k.__name__:round(a*30)/30 for k,a in((f,a) for a,f,_ in PL)}
-    for i,*_ in G: M.habla(I[i],V[i],1.0)
+    M=M0 or Mezcla(FIN); P={k.__name__:round(a*30)/30 for k,a in((f,a) for a,f,_ in PL)}
+    if not M0: [M.habla(I[i],V[i],1.0) for i,*_ in G]
     # el año al reves: aire que se chupa, tictac acelerado
     z=noise(P['p4']+.02,[300,3800],'band',0); n=len(z); M.e(0,z*np.linspace(.15,1,n)**2*(1+.5*np.sin(np.linspace(0,60,n))),.17); M.e(0,sl(900,140,P['p2'],'saw'),.028)
     x=0
@@ -252,5 +252,5 @@ def audio(wav):
     for m in(38,50,57,62): M.m(P['p20'],colchon(m,FIN-P['p20']),.07)
     x=P['p21']
     while x<FIN-.05: M.e(x,mar(98,.09),.42); M.e(x+.25,mar(93,.07),.22); x+=.5
-    M.guarda(wav)
+    if not M0: M.guarda(wav)
 if __name__=='__main__': correr(sys.argv,PL,FIN,SUB,audio,'/tmp/l1.wav')
