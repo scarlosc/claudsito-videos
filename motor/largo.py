@@ -2,8 +2,10 @@
 Es otro mundo que el de Claudsito: aqui no sale el tamal. Uso: from largo import *"""
 import claudsito as K, cine
 from cine import *
-W,H=1920,1080; K.W,K.H=W,H; cine.W,cine.H=W,H
-LX,LY,LW,LH=-420,-320,2760,1720      # los fondos son mas grandes que el cuadro para mover la camara
+import os
+VERT=os.environ.get('LARGO_VERT')=='1'      # el episodio pone os.environ['LARGO_VERT']='1' ANTES de importar para 1080x1920
+W,H=(1080,1920) if VERT else (1920,1080); K.W,K.H=W,H; cine.W,cine.H=W,H; SX,SY=W//2,H//2
+LX,LY,LW,LH=(-420,-760,2760,2700) if VERT else (-420,-320,2760,1720)      # los fondos son mas grandes que el cuadro para mover la camara
 _lb={}
 def flz(c,nombre,blur=0):
     "pinta un fondo de FL (con grano), guardado en memoria"
@@ -13,20 +15,24 @@ def flz(c,nombre,blur=0):
         if blur: o=cv2.GaussianBlur(o,(0,0),blur)
         _lb[k]=cine._surf(o)
     c.set_source_surface(_lb[k],LX,LY); c.paint()
-def cam(c,z=1,x=960,y=540,rot=0,dx=0,dy=0): c.translate(960+dx,540+dy); c.rotate(rot); c.scale(z,z); c.translate(-x,-y)
-def vin(c,col='#07030f',a=.7,x=960,y=540,r0=430,r1=1230): vineta(c,col,a,x,y,r0,r1)
+def cam(c,z=1,x=960,y=540,rot=0,dx=0,dy=0): c.translate(SX+dx,SY+dy); c.rotate(rot); c.scale(z,z); c.translate(-x,-y)
+def vin(c,col='#07030f',a=.7,x=960,y=540,r0=430,r1=1230):
+    if VERT: c.save(); c.identity_matrix(); vineta(c,col,a,540,900,520,1330); c.restore()
+    else: vineta(c,col,a,x,y,r0,r1)
 def degr(c,st,x0=0,y0=LY,x1=0,y1=LY+LH): lin(c,x0,y0,x1,y1,st); c.paint()
 # ---------------- video y hoja horizontales
 def lienzo(): 
     s=C.ImageSurface(C.FORMAT_RGB24,W,H); c=C.Context(s); c.set_line_join(C.LINE_JOIN_ROUND); c.set_line_cap(C.LINE_CAP_ROUND); return s,c
 K.lienzo=lienzo
-def hoja(frame,ts,out,cols=4,w=640):
-    ims=[cv2.resize(K.shot(frame,t),(w,w*9//16),interpolation=cv2.INTER_AREA) for t in ts]
+def hoja(frame,ts,out,cols=None,w=None):
+    cols=cols or (8 if VERT else 4); w=w or (320 if VERT else 640); ims=[cv2.resize(K.shot(frame,t),(w,w*H//W),interpolation=cv2.INTER_AREA) for t in ts]
     while len(ims)%cols: ims.append(ims[0]*0)
     cv2.imwrite(out,cv2.cvtColor(np.vstack([np.hstack(ims[i:i+cols]) for i in range(0,len(ims),cols)]),cv2.COLOR_RGB2BGR))
 def subt(c,t,SUB,y=985,sz=62,col={'narrador':'#ffffff'}):
     for a,b,z,q in SUB:
         if a<=t<b:
+            if VERT:
+                sz=94; c.select_font_face('Lilita One'); c.set_font_size(sz); w=c.text_extents(z)[2]; sz*=min(1,900/w); c.save(); c.translate(540,1450); k=.84+.16*back(rg(t,a,a+.1)); c.scale(k,k); text(c,z,0,sz*.35,sz,col.get(q,'#ffd23c'),'#12060f',28); c.restore(); return
             c.save(); c.translate(960,y); k=.9+.1*back(rg(t,a,a+.1)); c.scale(k,k); text(c,z,0,sz*.35,sz,col.get(q,'#ffd23c'),'#12060f',18,font='Fredoka SemiBold'); c.restore(); return
 def trozos(G,I,F,maxc=36):
     "corta por frases y reparte cada una en partes parejas, sin palabras sueltas"
@@ -197,7 +203,7 @@ def _cuarto(q):
     caja(q,760,330,330,26,6,'#8a5a3a',10)
     for i,(w,h,col) in enumerate(((34,120,'#e0488f'),(28,96,'#ffc93c'),(40,132,'#3f7be0'),(30,108,'#35b56a'))): caja(q,782+i*46,330-h,w,h,4,col,8)
     balon(q,1030,290,42,.4)
-    q.rectangle(LX,860,LW,900); lin(q,0,860,0,1300,((0,'#5c3a63',1),(1,'#321d44',1))); q.fill(); line(q,[(LX,860),(LX+LW,860)],16,'#241238')
+    q.rectangle(LX,860,LW,1200); lin(q,0,860,0,1300,((0,'#5c3a63',1),(1,'#321d44',1))); q.fill(); line(q,[(LX,860),(LX+LW,860)],16,'#241238')
     luz(q,1455,300,900,'#ffb070',.35,'suma')
 def _cocina(q):
     degr(q,((0,'#f2b45c',1),(.55,'#e8954a',1),(1,'#b85f35',1)))
@@ -206,19 +212,19 @@ def _cocina(q):
     q.rectangle(LX,412,LW,470); q.set_source_rgba(.35,.1,.05,.12); q.fill()
     for x,w in((120,420),(560,360),(1330,470)): caja(q,x,-60,w,330,14,'#8f4a2c',13); line(q,[(x+w/2,-50),(x+w/2,262)],8); [ (el(q,x+w/2+s*26,150,11,11),fs(q,'#ffc93c',7)) for s in(-1,1)]
     _ventana(q,960,20,320,330,((0,'#ffd9a0',1),(1,'#fff3d0',1)),'#8f4a2c')
-    caja(q,LX,860,LW,60,8,'#fff1d6',12); caja(q,LX,920,LW,700,0,'#a5532f',12)
-    for i in range(9): x=LX+40+i*300; caja(q,x,960,260,460,14,'#bf6638',10)
+    caja(q,LX,860,LW,60,8,'#fff1d6',12); caja(q,LX,920,LW,1200,0,'#a5532f',12)
+    for i in range(9): x=LX+40+i*300; caja(q,x,960,260,900,14,'#bf6638',10)
     for i,(h,col) in enumerate(((150,'#e0488f'),(120,'#35b56a'),(170,'#3f7be0'))): caja(q,1420+i*110,860-h,84,h,18,col,11); caja(q,1412+i*110,860-h-26,100,34,10,'#fff1d6',9)
     luz(q,1120,200,900,'#fff0b0',.45,'suma')
 def _sala(q):
     degr(q,((0,'#7a2f4a',1),(.6,'#b0455a',1),(1,'#c9605c',1)))
     for i in range(26):
-        for j in range(12): x=LX+i*110+(55 if j%2 else 0); y=LY+j*104; q.save(); q.translate(x,y); q.rotate(math.pi/4); q.rectangle(-9,-9,18,18); q.set_source_rgba(1,.86,.6,.13); q.fill(); q.restore()
+        for j in range(16): x=LX+i*110+(55 if j%2 else 0); y=LY+j*104; q.save(); q.translate(x,y); q.rotate(math.pi/4); q.rectangle(-9,-9,18,18); q.set_source_rgba(1,.86,.6,.13); q.fill(); q.restore()
     for x,y,w,h,col in((250,70,210,260,'#ffe3a6'),(500,120,170,200,'#bfe6ff'),(1500,90,230,280,'#ffd0dc')): caja(q,x,y,w,h,8,'#c98a2b',13); caja(q,x+24,y+24,w-48,h-48,4,col,8); el(q,x+w/2,y+h*.45,w*.16,w*.16); fs(q,'#c98a5e',7); q.new_sub_path(); q.arc(x+w/2,y+h*.80,w*.24,math.pi,0); q.close_path(); fs(q,'#5235b0',7)
     cols=('#ffd23c','#ff4f5e','#5fd0ff','#7be05a')
     q.move_to(LX,30); [q.curve_to(LX+i*340+60,130,LX+i*340+280,130,LX+(i+1)*340,30) for i in range(9)]; q.set_line_width(9); q.set_source_rgba(*rgb('#1f6b45')); q.stroke()
     for i in range(54): u=(i%6+.5)/6; x=LX+(i//6)*340+u*340; y=30+75*4*u*(1-u); luz(q,x,y+14,60,cols[i%4],.5,'suma'); el(q,x,y+16,14,17); fs(q,cols[i%4],7)
-    q.rectangle(LX,850,LW,900); lin(q,0,850,0,1300,((0,'#7a3f2c',1),(1,'#42201c',1))); q.fill(); line(q,[(LX,850),(LX+LW,850)],16,'#3a1620')
+    q.rectangle(LX,850,LW,1200); lin(q,0,850,0,1300,((0,'#7a3f2c',1),(1,'#42201c',1))); q.fill(); line(q,[(LX,850),(LX+LW,850)],16,'#3a1620')
     el(q,960,1010,820,150); fs(q,'#e9a23b',12); el(q,960,1010,700,118); fs(q,'#c0392b',9); luz(q,960,300,1100,'#ffc878',.28,'suma')
 def _noche(q):
     degr(q,((0,'#0a0a2e',1),(.55,'#251f63',1),(.8,'#6b3a86',1),(1,'#c4608a',1))); r=random.Random(8)
@@ -226,7 +232,7 @@ def _noche(q):
     for col,b,s_ in(('#2a1f5c',740,3),('#17103a',850,9)):
         rr_=random.Random(s_); x=LX
         while x<LX+LW:
-            w=rr_.uniform(110,230); h=rr_.uniform(60,300); q.rectangle(x,b-h,w,900+h); fs(q,col,0)
+            w=rr_.uniform(110,230); h=rr_.uniform(60,300); q.rectangle(x,b-h,w,1300+h); fs(q,col,0)
             for i in range(int(w//44)):
                 for j in range(int((h+120)//54)):
                     if rr_.random()<.42: rr(q,x+16+i*44,b-h+22+j*54,20,28,4); q.set_source_rgba(1,.82,.45,.85 if b>800 else .45); q.fill()
@@ -242,7 +248,7 @@ def _calle(q):
             X=x+w*a; on=r.random()<.55; caja(q,X-42,y+90,84,120,8,'#ffd27a' if on else '#39406e',10); line(q,[(X,y+90),(X,y+210)],7)
             if on: luz(q,X,y+150,170,'#ffc860',.35,'suma')
         caja(q,x+w/2-52,660,104,162,10,'#5a2f22',11); el(q,x+w/2+32,744,7,7); fs(q,'#ffc93c',5); x+=w+8; i+=1
-    q.rectangle(LX,818,LW,60); fs(q,'#8a7f94',11); q.rectangle(LX,876,LW,700); lin(q,0,876,0,1250,((0,'#3a3558',1),(1,'#1d1a34',1))); q.fill()
+    q.rectangle(LX,818,LW,60); fs(q,'#8a7f94',11); q.rectangle(LX,876,LW,1200); lin(q,0,876,0,1250,((0,'#3a3558',1),(1,'#1d1a34',1))); q.fill()
     for i in range(12): X=LX+i*260; q.move_to(X,990); q.line_to(X+120,990); q.line_to(X+100,1012); q.line_to(X-24,1012); q.close_path(); q.set_source_rgba(1,.85,.45,.5); q.fill()
     for _ in range(26): X=r.uniform(LX,LX+LW); Y=r.uniform(900,1250); el(q,X,Y,r.uniform(60,190),r.uniform(6,14)); q.set_source_rgba(*rgb(r.choice(['#ffb070','#a77bff','#5fd0ff']),.16)); q.fill()
     tinte(q,'#8f8fd8',.42)
