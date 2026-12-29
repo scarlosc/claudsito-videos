@@ -9,6 +9,7 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - **El otro video del dia:** el final de serie que toque, un corto chistoso, una historia que termine en el mismo video, u otro dato curioso de tema y forma distintos.
 - **Series, solo de vez en cuando.** Una abierta a la vez y maximo dos partes. No abrir ninguna nueva mientras siga abierta El toper o La silla seis. Un dilema A/B que deje la historia en suspenso cuenta como serie.
 - **Que detenga el dedo (29 de diciembre, sus palabras: "tiene que ser algo que te atrape, que pare el scroll").** Descarto tres cortos (Doce fotos, ¿Rojo o verde?, Le toco a Bolillo) porque arrancaban tranquilos, con el personaje parado en la sala. El primer cuadro ya esta a la mitad del problema: algo absurdo, chistoso o de tamaño imposible, en primer plano y con movimiento. **Pero nunca tetrico:** ese mismo dia descarto "Te tragaron vivo" por eso. Nada de que se coman a Claudsito, visceras ni encierros; atrapar con risa o curiosidad, no con miedo. No usar la sala ni un personaje quieto como primera imagen.
+- **Cortos y largos son dos cosas distintas (29 de diciembre, sus palabras: "los videos largos van a tratar de que pasaria si, los videos cortos van a tratar de datos curiosos").** Los cortos siguen con Claudsito y datos curiosos. Los largos son para YouTube, horizontales, de 8 minutos o mas, sin Claudsito, con miniatura que enganche. Ver "Largos" abajo.
 - Esta seccion solo cambia si el dueño lo pide.
 
 ## Formato base: DATOS CURIOSOS CON CLAUDSITO
@@ -32,6 +33,14 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Que tan viejo es el tamal: Claudsito busca a sus antepasados.
 - Por que el recalentado sabe mejor al dia siguiente: el primo sigue en el refri y lo explica con la boca llena.
 - Por que hay algo escondido en la rosca: de la haba al muñeco, con el tio tragandose la prueba. Solo historia de la costumbre, sin religion. (2 al 5 de enero)
+
+## Largos: ¿QUE PASARIA SI...? (YouTube, 1920x1080, 8 minutos o mas)
+- Motor `motor/largo.py` (personas, sala, cocina, cuarto, calle, noche, vacio, utileria). Ejemplo completo: `episodios/largo-otra-vez-enero` (guion con escaleta, `video.py`, `miniatura.py`). Aqui no sale el tamal ni su familia.
+- Historia original en segunda persona ("tu"), una sola premisa imposible que cae en una vida normal: primero ventajas, luego la regla que cobra, luego algo que importa de verdad. Un giro cada 30 a 60 segundos y una pregunta abierta desde el primer minuto.
+- Primer cuadro ya a la mitad del problema. Un plano nuevo cada 2 a 4 segundos. Nada tetrico.
+- Los datos reales que aparezcan se comprueban en dos fuentes y se anotan en el guion.py. No copiar guiones de otros canales.
+- Miniatura: una cara grande asustada y una sola idea que se entienda en chico, con cuatro palabras o menos.
+- **La tarea diaria NO hace largos.** Se trabajan con el dueño: primero la miniatura y el primer minuto, y el resto cuando diga que si.
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
 Actualizado: 29 de diciembre de 2026.
