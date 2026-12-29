@@ -40,7 +40,18 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Primer cuadro ya a la mitad del problema. Un plano nuevo cada 2 a 4 segundos. Nada tetrico.
 - Los datos reales que aparezcan se comprueban en dos fuentes y se anotan en el guion.py. No copiar guiones de otros canales.
 - Miniatura: una cara grande asustada y una sola idea que se entienda en chico, con cuatro palabras o menos.
-- **La tarea diaria NO hace largos.** Se trabajan con el dueño: primero la miniatura y el primer minuto, y el resto cuando diga que si.
+- **La tarea diaria NO hace largos.** Se trabajan con el dueño.
+- Dos completos de ejemplo: `episodios/largo-dormir-un-ano/video.py` (de ahi salen E, S, Y, nota, espejo, coche, multitud) y `episodios/largo-otra-vez-enero/completo.py`.
+- Armar un largo tarda de 25 a 40 minutos: correrlo con nohup. Si se corta, `SIGUE=1 python3 .../video.py salida.mp4` aprovecha las escenas ya hechas (quedan como `_salida_N.mp4`). Cada salida usa sus propios archivos.
+- GitHub no acepta mas de 100 MB: el archivo para publicar se recodifica a 1230 kbps en dos pasadas (unos 94 MB en 9 minutos).
+- Letreros: que no se encimen con el subtitulo (y=985 en horizontal; deja libre de 930 a 1040).
+
+## Formato nuevo en prueba: AYUDA A... (pedido del dueño, 29 de diciembre)
+- Salio de un reel de referencia con mucha vista. Se usa la formula, nunca la historia, el personaje, el dibujo ni la voz de ese reel.
+- Un pobre con nombre en una situacion que da pena ajena y se entiende en 3 segundos; numeros exactos; los likes le desbloquean cosas (metas alcanzables: 100, mil, 10 mil); si sigues la cuenta sales en la historia; el comentario con mas likes decide que pasa; fecha limite.
+- Ritmo: un corte cada segundo y medio, colores de dia, `kar` (palabra por palabra) y voz `animado` mas `motor/viva.py` (agranda las subidas y bajadas). Ejemplo: `episodios/memo-chambelan` (33 s).
+- Si se publica, HAY que cumplir la parte 2 con el comentario real. No inventar likes ni comentarios. En Facebook, texto propio sin pedir likes.
+- **La tarea diaria no lo publica por su cuenta:** falta que el dueño apruebe la muestra.
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
 Actualizado: 29 de diciembre de 2026.
