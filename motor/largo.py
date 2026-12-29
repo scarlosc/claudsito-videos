@@ -83,8 +83,14 @@ def pelo_(c,P,hy,atras=False,viento=0):
         for (a,b,x,y) in((-176,-70,-128,-74),(-168,-150,-92,-118),(-96,-196,-34,-132),(-10,-214,26,-136),(82,-196,84,-118),(160,-150,124,-72),(172,-66,138,6)): c.curve_to(a+viento*.4,hy+b,a+viento,hy+b-6,x,hy+y)
         c.curve_to(112,hy-46,70,hy-70,34,hy-52); c.curve_to(16,hy-78,-30,hy-66,-46,hy-44); c.curve_to(-80,hy-66,-112,hy-40,-138,hy+6); c.close_path(); fs(c,col,12)
         for a in(-70,0,66): line(c,[(a,hy-112),(a+8,hy-88)],7,'#5a3c4c')
-    elif e in('chongo','largo'):
+    elif e in('chongo','largo','partido'):
         c.move_to(-138,hy+22); c.curve_to(-160,hy-110,-70,hy-142,0,hy-140); c.curve_to(70,hy-142,160,hy-110,138,hy+22); c.curve_to(112,hy-40,70,hy-70,20,hy-80); c.curve_to(-40,hy-50,-100,hy-44,-138,hy+22); c.close_path(); fs(c,col,12)
+    elif e=='rizado':
+        for i,(x,y,k_) in enumerate(((-128,-10,40),(-122,-62,46),(-84,-108,52),(-30,-132,56),(30,-132,56),(84,-108,52),(122,-62,46),(128,-10,40),(-60,-62,44),(0,-78,48),(60,-62,44))): el(c,x,hy+y,k_,k_); fs(c,col,11)
+        for x,y,k_ in((-84,-100,40),(-30,-120,44),(30,-120,44),(84,-100,40),(0,-92,44),(-100,-56,34),(100,-56,34)): el(c,x,hy+y,k_,k_); fs(c,col,0)
+        for x,y in((-70,-110),(0,-126),(66,-108)): c.new_sub_path(); c.arc(x,hy+y,17,3.4,5.6); c.set_line_width(7); c.set_source_rgba(*rgb(mezcla(col,'#ffffff',.28))); c.stroke()
+    elif e=='copete':
+        c.move_to(-138,hy+4); c.curve_to(-150,hy-90,-110,hy-130,-60,hy-128); c.curve_to(-40,hy-210,90,hy-236,150,hy-180); c.curve_to(190,hy-150,150,hy-110,132,hy-90); c.curve_to(146,hy-50,142,hy-20,138,hy+4); c.curve_to(120,hy-60,60,hy-84,0,hy-80); c.curve_to(-70,hy-78,-120,hy-50,-138,hy+4); c.close_path(); fs(c,col,12); line(c,[(-20,hy-150),(50,hy-186),(116,hy-168)],8,'#ffffff44' if False else mezcla(col,'#ffffff',.3))
     elif e=='gorra':
         for q in(-1,1): c.move_to(q*132,hy-34); c.line_to(q*138,hy+26); c.line_to(q*112,hy-20); c.close_path(); fs(c,col,9)
         g=lambda:(c.move_to(-138,hy-36),c.curve_to(-140,hy-150,-60,hy-158,0,hy-156),c.curve_to(60,hy-158,140,hy-150,138,hy-36),c.curve_to(60,hy-60,-60,hy-60,-138,hy-36),c.close_path()); g(); fs(c,P['gorra'],0); vol(c,g,0,hy-90,150,.3,.35); g(); fs(c,None,12)
@@ -102,6 +108,11 @@ def persona(c,x,y,k=1,P=TU,eye='open',look=(0,0),mo='smile',mop=1,cejas=None,hl=
     c.save(); c.translate(hx,0); c.translate(0,hy+110); c.rotate(cab); c.translate(0,-hy-110); pelo_(c,P,hy,True); c.restore()
     b=lambda:(c.move_to(-88,0),c.curve_to(-104,-60,-108,-130,-104,-190),c.curve_to(-96,-238,-60,-246,0,-246),c.curve_to(60,-246,96,-238,104,-190),c.curve_to(108,-130,104,-60,88,0),c.curve_to(50,14,-50,14,-88,0),c.close_path())
     b(); fs(c,P['ropa'],0); vol(c,b,0,-120,165,.22,.42,'#120a28'); c.save(); b(); c.clip(); c.rectangle(-130,-22,260,50); fs(c,P['ropa2'],8); c.restore(); b(); fs(c,None,12)
+    if P.get('traje') and not espalda:
+        c.move_to(-58,-244); c.line_to(0,-78); c.line_to(58,-244); c.close_path(); fs(c,'#ffffff',9); 
+        for q in(-1,1): c.move_to(q*60,-246); c.line_to(q*4,-74); c.line_to(q*64,-128); c.line_to(q*52,-160); c.line_to(q*84,-170); c.close_path(); fs(c,P['ropa2'],8)
+        for q in(-1,1): c.move_to(0,-212); c.line_to(q*46,-236); c.line_to(q*46,-188); c.close_path(); fs(c,P['traje'],8)
+        el(c,0,-212,12,13); fs(c,P['traje'],7); [ (el(c,0,y,6,6),fs(c,INK,0)) for y in(-164,-132)]
     if P.get('capucha') and not espalda:
         c.move_to(-60,-28); c.line_to(-46,-92); c.line_to(46,-92); c.line_to(60,-28); c.set_line_width(8); c.set_source_rgba(*rgb(P['ropa2'])); c.stroke()
         for q in(-1,1): line(c,[(q*24,-232),(q*28,-160)],8,'#ffffff')
@@ -109,6 +120,8 @@ def persona(c,x,y,k=1,P=TU,eye='open',look=(0,0),mo='smile',mop=1,cejas=None,hl=
     c.save(); c.translate(hx,0); c.translate(0,hy+110); c.rotate(cab); c.translate(0,-hy-110)
     for q in(-1,1): el(c,q*136,hy+14,26,32); fs(c,pi,10)
     h=lambda: el(c,0,hy,138,126); h(); fs(c,pi,0); vol(c,h,0,hy,150,.28,.34,'#5a1c10'); h(); fs(c,None,12)
+    if P.get('barba') and not espalda:
+        c.save(); h(); c.clip(); c.move_to(-160,hy+6); c.curve_to(-120,hy+40,-90,hy+44,-52,hy+50); c.curve_to(-20,hy+40,20,hy+40,52,hy+50); c.curve_to(90,hy+44,120,hy+40,160,hy+6); c.line_to(160,hy+160); c.line_to(-160,hy+160); c.close_path(); c.set_source_rgba(*rgb(P['barba'],P.get('barba_a',.9))); c.fill(); c.restore(); h(); fs(c,None,12)
     if P.get('aretes') and not espalda: [ (el(c,q*138,hy+58,15,15),fs(c,P['aretes'],8)) for q in(-1,1)]
     if espalda:
         go=P['estilo']=='gorra'; yb=hy+(26 if go else 62)
@@ -252,7 +265,38 @@ def _calle(q):
     for i in range(12): X=LX+i*260; q.move_to(X,990); q.line_to(X+120,990); q.line_to(X+100,1012); q.line_to(X-24,1012); q.close_path(); q.set_source_rgba(1,.85,.45,.5); q.fill()
     for _ in range(26): X=r.uniform(LX,LX+LW); Y=r.uniform(900,1250); el(q,X,Y,r.uniform(60,190),r.uniform(6,14)); q.set_source_rgba(*rgb(r.choice(['#ffb070','#a77bff','#5fd0ff']),.16)); q.fill()
     tinte(q,'#8f8fd8',.42)
-FL.update(cuarto=_cuarto,cocina=_cocina,sala=_sala,noche=_noche,vacio=_vacio,calle=_calle)
+def _bano(q):
+    degr(q,((0,'#8fd6cf',1),(1,'#5fa9b0',1)))
+    for j in range(16):
+        for i in range(24): x=LX+i*118; y=LY+j*118; rr(q,x+5,y+5,108,108,8); q.set_source_rgba(1,1,1,.20 if (i+j)%2 else .30); q.fill()
+    caja(q,LX,900,LW,80,8,'#f4efe6',13); caja(q,LX,980,LW,900,0,'#c98a5e',13)
+    el(q,960,905,300,40); fs(q,'#ffffff',13); el(q,960,900,230,24); fs(q,'#cfe3e8',8); line(q,[(960,880),(960,800),(960,800),(1010,800)],30); line(q,[(960,880),(960,800),(1010,800)],15,'#d9dbe8')
+    caja(q,1480,790,70,112,10,'#e0488f',11); line(q,[(1500,790),(1490,700)],16,'#5fb0ff'); line(q,[(1530,790),(1545,710)],16,'#ffc93c'); luz(q,960,200,1100,'#fff6d8',.35,'suma')
+def _azotea(q):
+    _noche(q); caja(q,LX,800,LW,60,6,'#7a5a8a',14); q.rectangle(LX,860,LW,1200); lin(q,0,860,0,1300,((0,'#5c4470',1),(1,'#2a1c40',1))); q.fill(); line(q,[(LX,862),(LX+LW,862)],14)
+    for i in range(30): x=LX+i*96; caja(q,x,740,20,64,4,'#7a5a8a',9)
+    caja(q,LX,716,LW,30,6,'#8f6ca0',12)
+    line(q,[(LX,150),(960,300),(LX+LW,120)],7,'#1a1030')
+    for i in range(24): u=i/23; x=LX+u*LW; y=(1-u)**2*150+2*u*(1-u)*450+u*u*120; luz(q,x,y+18,80,'#ffd27a',.55,'suma'); el(q,x,y+18,13,16); fs(q,'#ffe6a8',6)
+def _salon(q):
+    degr(q,((0,'#ffd0e6',1),(.6,'#ffb3d1',1),(1,'#ff9cc0',1)))
+    for i in range(30): x=LX+i*100; q.rectangle(x,LY,50,LH); q.set_source_rgba(1,1,1,.13); q.fill()
+    for i in range(9):
+        x=LX+i*340; q.move_to(x,LY); q.line_to(x,40); q.curve_to(x+70,190,x+270,190,x+340,40); q.line_to(x+340,LY); q.close_path(); fs(q,('#c22c7a','#e0488f')[i%2],12)
+        el(q,x,60,34,34); fs(q,'#ffc93c',10)
+    for i in range(12):
+        x=LX+60+i*235; y=430+36*math.sin(i*2.1)
+        for dx,dy,cc in((-34,0,'#ffc93c'),(34,-10,'#ffffff'),(0,-52,'#a77bff')): line(q,[(x+dx,y+dy+40),(x,y+260)],5,'#ffffff'); el(q,x+dx,y+dy,40,48); fs(q,cc,9); el(q,x+dx-12,y+dy-16,9,13); q.set_source_rgba(1,1,1,.7); q.fill()
+    for i in range(8):
+        x=LX+120+i*370; el(q,x,850,150,34); fs(q,'#ffffff',11); q.move_to(x-150,850); q.line_to(x-120,980); q.line_to(x+120,980); q.line_to(x+150,850); q.close_path(); fs(q,'#fff0f7',11); caja(q,x-16,780,32,66,10,'#ffc93c',8); el(q,x,766,40,30); fs(q,'#ff5a9a',8)
+    q.rectangle(LX,900,LW,1300); fs(q,'#fff7fb',14)
+    for j in range(9):
+        y0=900+j*j*13+j*36; y1=900+(j+1)**2*13+(j+1)*36
+        for i in range(-16,17):
+            if (i+j)%2: continue
+            f0,f1=.55+(y0-900)/900,.55+(y1-900)/900; q.move_to(960+i*150*f0,y0); q.line_to(960+(i+1)*150*f0,y0); q.line_to(960+(i+1)*150*f1,y1); q.line_to(960+i*150*f1,y1); q.close_path(); fs(q,'#ff8fbf',0)
+    line(q,[(LX,900),(LX+LW,900)],14); luz(q,960,500,1100,'#fff6c8',.35,'suma')
+FL.update(salon=_salon,bano=_bano,azotea=_azotea,cuarto=_cuarto,cocina=_cocina,sala=_sala,noche=_noche,vacio=_vacio,calle=_calle)
 def cama(c,x,y,k=1,col='#3f7be0'):
     "cama de lado, x,y = esquina inferior izquierda; la parte de enfrente se pinta con cobija()"
     c.save(); c.translate(x,y); c.scale(k,k); caja(c,-30,-330,60,340,16,'#8a4a2c',12); caja(c,0,-150,980,120,20,'#f3ecff',12); caja(c,40,-215,250,90,40,'#ffffff',12); caja(c,950,-230,50,240,14,'#8a4a2c',12); c.restore()
