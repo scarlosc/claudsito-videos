@@ -21,7 +21,7 @@ G=[
 ('e2','narrador','El día que tu mejor amigo te dejó de hablar.',.4),
 ('f1','narrador','Llega ese día… y pasa otra vez. Con otras palabras, pero pasa.',.35),
 ('f2','narrador','Entonces haces lo único que no habías hecho.',.25),
-('f3','narrador','Le hablas tú.',.75),
+('f3','narrador','Le hablas tú.',1.0),
 ('f4','narrador','Y resulta que para eso no hacía falta regresar el año.',.4),
 ('f5','narrador','¿A quién le vas a hablar hoy?',1.2),
 ]
