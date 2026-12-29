@@ -1,4 +1,8 @@
 import cairocffi as C, numpy as np, math, random, subprocess, sys, os, cv2
+_sc=C.Context.scale
+def _scale(self,sx=1,sy=None):      # cairo truena con escala 0 (globos que apenas nacen): nunca menos de .004
+    sy=sx if sy is None else sy; f=lambda v: math.copysign(max(abs(v),.004),v); _sc(self,f(sx),f(sy))
+C.Context.scale=_scale
 W,H,FPS=1080,1920,30
 INK='#2b1622'
 SOMBRA=True   # volumen en los personajes
@@ -266,12 +270,16 @@ def render(frame,a,b,out):
     for n in range(round(a*30),round(b*30)): p.stdin.write(shot(frame,n/30+1e-6).tobytes())
     p.stdin.close(); assert p.wait()==0; os.rename(T,out)
 def video(frame,cortes,wav,out):
-    "render por escenas en 2 procesos, une y agrega audio; cortes=[0,...,fin]"
-    from multiprocessing import Process
-    seg=list(zip(cortes,cortes[1:])); d=os.path.dirname(os.path.abspath(out)); fs_=[f'{d}/_seg{i}.mp4' for i in range(len(seg))]
-    def work(k):
-        for i in range(k,len(seg),2): render(frame,*seg[i],fs_[i])
-    ps=[Process(target=work,args=(k,)) for k in(0,1)]; [p.start() for p in ps]; [p.join() for p in ps]; assert all(p.exitcode==0 for p in ps)
-    open(d+'/_l.txt','w').write(''.join(f"file '{f}'\n" for f in fs_))
-    subprocess.check_call(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',d+'/_l.txt','-i',wav,'-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','44100','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out])
-    for f in fs_+[d+'/_l.txt']: os.remove(f)
+    "render por escenas en 2 procesos, une y agrega audio; cortes=[0,...,fin]. SIGUE=1 aprovecha las escenas que ya quedaron hechas"
+    from multiprocessing import Process,Value
+    seg=list(zip(cortes,cortes[1:])); d=os.path.dirname(os.path.abspath(out)); b_=os.path.basename(out)[:-4]; fs_=[f'{d}/_{b_}_{i}.mp4' for i in range(len(seg))]; sig=Value('i',0)
+    falta=[i for i in sorted(range(len(seg)),key=lambda i:seg[i][0]-seg[i][1]) if not(os.environ.get('SIGUE')=='1' and os.path.exists(fs_[i]))]
+    def work():
+        while 1:
+            with sig.get_lock(): n=sig.value; sig.value+=1
+            if n>=len(falta): return
+            render(frame,*seg[falta[n]],fs_[falta[n]])
+    ps=[Process(target=work) for _ in(0,1)]; [p.start() for p in ps]; [p.join() for p in ps]; assert all(p.exitcode==0 for p in ps)
+    L=d+f'/_{b_}_l.txt'; open(L,'w').write(''.join(f"file '{f}'\n" for f in fs_))
+    subprocess.check_call(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',L,'-i',wav,'-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','44100','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out])
+    for f in fs_+[L]: os.remove(f)
