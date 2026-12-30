@@ -61,37 +61,35 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Aprobado por el dueño el 29 dic: Memo sale el domingo 3 de enero a las 18:00 en las cuatro redes. **La parte 2 debe salir el domingo 10 de enero** (la fiesta es "en siete dias"), con el comentario real que tenga mas likes y los likes reales. La tarea diaria no la publica sin su visto bueno.
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
-Actualizado: 29 de diciembre de 2026.
+Actualizado: 30 de diciembre de 2026.
 
-**Antes de escribir.** Lo mas nuevo que aprobo el dueño esta en el documento privado claude/marca-claudsito.md del proyecto (27 dic): cada video es de un familiar distinto, historia cerrada y nada de A/B. Si algo de esta guia lo contradice, vale ese documento. Lo ya programado se revisa en Metricool: el "Calendario de ideas" de abajo quedo viejo.
+**Antes de escribir.** Leer en el proyecto claude/marca-claudsito.md (historia cerrada, un familiar por video, nada de A/B) y claude/videos-largos.md. Lo ya programado se revisa en Metricool: el "Calendario de ideas" de abajo quedo viejo.
 
 **Mezcla del dia.**
-- Ya salieron los finales de El jarron, El toper y El recalentado: no queda ninguna serie publicada sin final. El del recalentado no entro a YouTube por un limite de subidas; lo decide el dueño, no reprogramarlo por cuenta propia.
-- Datos curiosos y cortos de 15 a 25 segundos, un personaje por video y dos personajes distintos por dia.
-- Antes de producir, revisar en Metricool que lo de ayer quedo publicado en las cuatro redes. Si algo fallo, avisar al dueño.
-- Prueba principal: un dato por personaje (tio, Claudsito, tia Concha, abuela, primo y Bolillo). A las 48 horas de cada uno se comparan envios por alcance, porcentaje visto y seguidores. No declarar ganador antes del 5 de enero.
-- Rosca: ya hay tres videos (4, 5 y 6 de enero). No hacer mas de rosca; en los horarios libres va otro tema: 30 dic 18:00, "Un dia cualquiera de cada mes"; 1 ene 18:00, la respuesta automatica del tio.
+- Hoy y hasta el 2 de enero ya esta lleno: no agregar nada. Horarios sin video confirmado: 3 y 4 ene 12:00, y todo el 5 y el 6 de enero.
+- **YouTube:** las subidas de la tarde fallan por el limite diario de Metricool; las de las 12:00 si entran. En videos NUEVOS, programar YouTube aparte, a las 12:00 o antes, y avisar al dueño. Lo ya programado no se mueve sin su visto bueno.
+- Antes de producir, revisar que lo de ayer salio en las cuatro redes. Si algo fallo, avisar al dueño y pasarle el archivo; no resubir por cuenta propia (puede que ya lo haya subido a mano).
+- Prueba principal: un dato por personaje (tio, tia Concha, abuela, primo, Claudsito y Bolillo). Se compara a las 48 horas de cada uno. No declarar ganador antes del 5 de enero.
+- Rosca: solo queda "No partas esa rosca" (4 ene, 18:00). El dueño descarto las otras dos; no publicarlas ni hacer mas.
 
 **Hacer mas**
-- Culpable con nombre: un familiar que todos tienen haciendo algo absurdo. Sigue siendo la pista mas fuerte de lo que la gente manda.
-- Reglas de casa que nadie explica y objetos sagrados de la tia (el toper es, por mucho, lo que mejor ha funcionado: tia Concha mas un objeto de casa que todos conocen). Un objeto por video. Ya hecho: 47 topers, 0 tapas (`episodios/topers-sin-tapa`).
-- Primera imagen absurda que se entienda sola y sin sonido.
-- Remate o giro fuerte antes del segundo 12, y pocas palabras habladas.
-- Cerrar con una pregunta que señale a alguien ("¿quien hace esto en tu casa?"): sirve en las cuatro redes.
+- Pleito de familia con culpable y un objeto de casa que todos conocen. Es la pista mas fuerte (toper y jarron). Un objeto distinto por video; de topers ya hay suficientes.
+- Datos curiosos contados como chisme de familia, no como explicacion de un objeto.
+- Primer cuadro a la mitad del problema, absurdo y que se entienda sin sonido. Giro fuerte antes del segundo 12.
+- "En este pueblo todos... menos yo": la moda ya lleva un mes. Usarla esta semana con regla propia de casa mexicana, o dejarla pasar.
+- Cerrar con una pregunta que señale a alguien ("¿quien hace esto en tu casa?").
 
 **Hacer menos**
-- Dilemas A/B e historias que sigan en otro video. Atraen comentarios, pero casi nunca se mandan. Tampoco arrancar resumiendo un video anterior.
-- Historias de mas de 60 segundos sin un giro temprano.
-- La misma plantilla en todos: YouTube no paga canales con muy poca variacion entre videos.
-- Dramas de frutas o comida con infidelidades y gritos. Ya hubo una cuenta grande de ese estilo cerrada por contenido de baja calidad.
-- Introducciones y moralejas largas. Marcas o personajes ajenos (abundan en las roscas de este año).
+- Datos sueltos de un objeto sin pleito ni culpable (uvas, cuete): se quedan en lo normal o abajo.
+- Dilemas A/B, historias que siguen en otro video y arranques que resumen lo anterior.
+- Historias de mas de 60 segundos sin un giro temprano. Introducciones y moralejas largas.
+- La misma plantilla en todos. Dramas de comida con infidelidades y gritos. Marcas o personajes ajenos.
 
-**Ya hechos, no repetir:** 12 uvas, chile, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa de Bolillo, no partas esa rosca (4 ene, 18:00), la rosca bomba "¿Rojo o verde?" (5 ene, 18:00), Le toco a Bolillo (6 ene, 12:00), como llego Bolillo (31 dic, 12:00), dentro de un cuete.
+**Ya hechos, no repetir:** 12 uvas, deseos al pie de la letra, chile, cafe, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa y llegada de Bolillo, rosca, cuete, 47 topers, el toper del pueblo.
 
 **Textos por red**
 - Facebook: texto propio, sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural.
-- Instagram, TikTok y YouTube: una sola invitacion, sin A/B.
-- Etiqueta de IA: dejarla puesta en Instagram y TikTok.
+- Instagram, TikTok y YouTube: una sola invitacion, sin A/B. Etiqueta de IA puesta en Instagram y TikTok.
 
 ## Reglas
 - Vertical 1080x1920, 30 fps. Gancho en los primeros 2 segundos. Final con pregunta o gag que invite a repetir.
@@ -175,6 +173,9 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - La respuesta automatica del tio: "Estoy fuera del comedor por recalentado. Regreso en febrero", y cada quien que le habla recibe el mismo letrero. (1 ene, 18:00)
 - Las toallas de las visitas: Claudsito se seca con una y se prende la alarma de la casa. La tia Concha aparece en dos segundos. (enero)
 - Lo que entendio Bolillo: arriba lo que le dicen ("¡bajate del sillon!"), abajo lo que el entendio ("me acaban de nombrar rey del sillon"). Sin voz de Bolillo, puro texto corto. (desde el 10 de enero, por su limite semanal)
+- La bolsa de las bolsas: Claudsito jala una y salen todas, en avalancha. La tia Concha las cuenta y sabe cual falta. (enero)
+- La lata de galletas que trae hilos: Claudsito ya esta adentro, enredado, y la abuela jura que nunca hubo galletas. (enero)
+- En este pueblo nadie le quita el plastico al control remoto... menos yo. (solo si la moda sigue viva)
 
 ## Ideas de temas nuevos (30 dic en adelante)
 - El cajon donde todas las casas guardan cables: Claudsito entra por uno y encuentra una civilizacion.
