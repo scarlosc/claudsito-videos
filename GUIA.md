@@ -20,6 +20,13 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - **Cortos y largos son dos cosas distintas (29 de diciembre, sus palabras: "los videos largos van a tratar de que pasaria si, los videos cortos van a tratar de datos curiosos").** Los cortos siguen con Claudsito y datos curiosos. Los largos son para YouTube, horizontales, de 8 minutos o mas, sin Claudsito, con miniatura que enganche. Ver "Largos" abajo.
 - Esta seccion solo cambia si el dueño lo pide.
 
+## Metodo de variaciones (pedido del dueño, 31 de diciembre)
+- De un reel de referencia tomo el metodo, no la historia: ver que ganchos ya jalaron, hacer muchas variaciones, tirar las flojas y quedarse con las buenas.
+- Pasos: 1) mirar videos de 1 millon o mas y anotar solo la estructura; 2) escribir unos 12 arranques para el mismo video; 3) darles puntos de 0 a 2 en: pleito desde el cuadro 1, se entiende sin sonido, imagen absurda, deja una pregunta, sale Claudsito o un familiar; 4) animar los 2 o 3 mejores sobre un solo cuerpo; 5) el dueño elige.
+- Se publica UNA version. A las 48 horas se ve cuantos se van antes de 3 segundos. Si se va mas gente que en los demas, se prueba otro arranque una semana despues; si jala, se hacen mas con esa forma. No publicar las tres seguidas: es el mismo video.
+- Los puntos son criterio nuestro, no una prediccion de vistas.
+- Ejemplo: `episodios/toalla-visitas` (`VAR=A|B|C` elige el arranque; `voz.py` transcribe cada linea y descarta tomas mal dichas). Piezas nuevas: fondo `bano`, `toalla`, `laser`, `altar`, `colgado`, `sirena`, `vel`.
+
 ## Formato base: DATOS CURIOSOS CON CLAUDSITO
 - 15 a 35 segundos, estetica de `motor/cine.py`, voz `dilema`, un plano nuevo cada 1 a 2 segundos. Claudsito vive el dato: se mete en la cosa, le pasa a el o lo descubre por las malas. Nunca es un presentador que lee.
 - Gancho en los primeros 2 segundos: imagen absurda mas una frase que contradiga lo que uno cree ("El chile no quema: le miente a tu lengua"). Debe ser verdad tal como se dice, sin exagerar.
@@ -178,7 +185,6 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - El grupo familiar a las 6 de la mañana: la tia Concha manda "buenos dias" y toda la casa vibra. (enero)
 - El arbolito de Navidad que sigue puesto en febrero, y el tio jura que "ya mero lo quita". (desde el 7 de enero)
 - La respuesta automatica del tio: "Estoy fuera del comedor por recalentado. Regreso en febrero", y cada quien que le habla recibe el mismo letrero. (1 ene, 18:00)
-- Las toallas de las visitas: Claudsito se seca con una y se prende la alarma de la casa. La tia Concha aparece en dos segundos. (enero)
 - Lo que entendio Bolillo: arriba lo que le dicen ("¡bajate del sillon!"), abajo lo que el entendio ("me acaban de nombrar rey del sillon"). Sin voz de Bolillo, puro texto corto. (desde el 10 de enero, por su limite semanal)
 - La bolsa de las bolsas: Claudsito jala una y salen todas, en avalancha. La tia Concha las cuenta y sabe cual falta. (enero)
 - La lata de galletas que trae hilos: Claudsito ya esta adentro, enredado, y la abuela jura que nunca hubo galletas. (enero)

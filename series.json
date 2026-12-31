@@ -101,6 +101,16 @@
    "tema": "Un dia de cada mes y en todas las fotos sale el primo",
    "forma": "album",
    "nota": "DESCARTADO por el dueño el 29 de diciembre. No publicar."
+  },
+  {
+   "video": "La_toalla_B_laseres.mp4",
+   "variaciones": [
+    "La_toalla_A_regano.mp4",
+    "La_toalla_C_huida.mp4"
+   ],
+   "tema": "La toalla de las visitas que nadie puede usar",
+   "forma": "un cuerpo y tres arranques",
+   "nota": "Por aprobar: el dueño elige el arranque. Publicar solo uno."
   }
  ]
 }
