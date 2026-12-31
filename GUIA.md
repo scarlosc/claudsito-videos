@@ -61,35 +61,34 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Aprobado por el dueño el 29 dic: Memo sale el domingo 3 de enero a las 18:00 en las cuatro redes. **La parte 2 debe salir el domingo 10 de enero** (la fiesta es "en siete dias"), con el comentario real que tenga mas likes y los likes reales. La tarea diaria no la publica sin su visto bueno.
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
-Actualizado: 30 de diciembre de 2026.
+Actualizado: 31 de diciembre de 2026.
 
-**Antes de escribir.** Leer en el proyecto claude/marca-claudsito.md (historia cerrada, un familiar por video, nada de A/B) y claude/videos-largos.md. Lo ya programado se revisa en Metricool: el "Calendario de ideas" de abajo quedo viejo.
+**Antes de escribir o programar.** Leer en el proyecto claude/como-publicamos.md (limites del programador), claude/marca-claudsito.md (historia cerrada, un familiar por video, nada de A/B) y claude/videos-largos.md. Lo programado se revisa en Metricool: el "Calendario de ideas" de abajo quedo viejo.
 
 **Mezcla del dia.**
-- Hoy y hasta el 2 de enero ya esta lleno: no agregar nada. Horarios sin video confirmado: 3 y 4 ene 12:00, y todo el 5 y el 6 de enero.
-- **YouTube:** las subidas de la tarde fallan por el limite diario de Metricool; las de las 12:00 si entran. En videos NUEVOS, programar YouTube aparte, a las 12:00 o antes, y avisar al dueño. Lo ya programado no se mueve sin su visto bueno.
-- Antes de producir, revisar que lo de ayer salio en las cuatro redes. Si algo fallo, avisar al dueño y pasarle el archivo; no resubir por cuenta propia (puede que ya lo haya subido a mano).
-- Prueba principal: un dato por personaje (tio, tia Concha, abuela, primo, Claudsito y Bolillo). Se compara a las 48 horas de cada uno. No declarar ganador antes del 5 de enero.
-- Rosca: solo queda "No partas esa rosca" (4 ene, 18:00). El dueño descarto las otras dos; no publicarlas ni hacer mas.
+- Hoy no se programa nada: Metricool llego a su tope del mes y lo de hoy en el calendario no se espera que salga. El dueño ya tiene los archivos para subirlos a mano; no resubir ni mover nada.
+- Del 1 al 7 de enero las 12:00 estan ocupadas, y del 1 al 4 tambien las 18:00. Los lugares de enero son pocos: contar los que quedan antes de programar y no llenarlos por llenar. Apartar uno para la parte 2 de Memo (10 de enero) y los demas para repetir lo que gane.
+- **Un video = una sola publicacion con las cuatro redes.** Separar Facebook gasta doble. En videos nuevos, a las 12:00 o antes, porque YouTube suele fallar por la tarde.
+- Prueba principal: un dato por personaje (tio, tia Concha, abuela, primo, Claudsito y Bolillo). Se compara a las 48 horas de cada uno. No declarar ganador antes del 8 de enero, a las 12:00.
+- Rosca: solo queda "No partas esa rosca" (4 ene, 18:00). El dueño descarto las otras dos; no hacer mas.
 
 **Hacer mas**
 - Pleito de familia con culpable y un objeto de casa que todos conocen. Es la pista mas fuerte (toper y jarron). Un objeto distinto por video; de topers ya hay suficientes.
 - Datos curiosos contados como chisme de familia, no como explicacion de un objeto.
 - Primer cuadro a la mitad del problema, absurdo y que se entienda sin sonido. Giro fuerte antes del segundo 12.
-- "En este pueblo todos... menos yo": la moda ya lleva un mes. Usarla esta semana con regla propia de casa mexicana, o dejarla pasar.
-- Cerrar con una pregunta que señale a alguien ("¿quien hace esto en tu casa?").
+- Vida diaria de enero: frio, cartera vacia, el que se inscribe al gym y no va.
 
 **Hacer menos**
-- Datos sueltos de un objeto sin pleito ni culpable (uvas, cuete): se quedan en lo normal o abajo.
-- Dilemas A/B, historias que siguen en otro video y arranques que resumen lo anterior.
-- Historias de mas de 60 segundos sin un giro temprano. Introducciones y moralejas largas.
-- La misma plantilla en todos. Dramas de comida con infidelidades y gritos. Marcas o personajes ajenos.
+- Temas de Año Nuevo desde el 2 de enero: ya no producir uvas, deseos, cuetes ni resumen del año.
+- Datos sueltos de un objeto sin pleito ni culpable. Dilemas A/B, historias que siguen en otro video y arranques que resumen lo anterior.
+- Historias de mas de 60 segundos sin un giro temprano. Introducciones y moralejas largas. Dramas de comida con infidelidades y gritos. Marcas o personajes ajenos.
+- Otro "En este pueblo todos... menos yo" antes de leer a las 48 horas el del 4 de enero.
 
 **Ya hechos, no repetir:** 12 uvas, deseos al pie de la letra, chile, cafe, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa y llegada de Bolillo, rosca, cuete, 47 topers, el toper del pueblo.
 
 **Textos por red**
-- Facebook: texto propio, sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural.
-- Instagram, TikTok y YouTube: una sola invitacion, sin A/B. Etiqueta de IA puesta en Instagram y TikTok.
+- Como ahora va un solo texto para las cuatro redes, debe servir en Facebook: sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural que señale a alguien ("¿quien hace esto en tu casa?").
+- Etiqueta de IA puesta en Instagram y TikTok.
 
 ## Reglas
 - Vertical 1080x1920, 30 fps. Gancho en los primeros 2 segundos. Final con pregunta o gag que invite a repetir.
@@ -176,6 +175,9 @@ El dueño mandó una referencia el 24 de diciembre y pidió videos así. Muestra
 - La bolsa de las bolsas: Claudsito jala una y salen todas, en avalancha. La tia Concha las cuenta y sabe cual falta. (enero)
 - La lata de galletas que trae hilos: Claudsito ya esta adentro, enredado, y la abuela jura que nunca hubo galletas. (enero)
 - En este pueblo nadie le quita el plastico al control remoto... menos yo. (solo si la moda sigue viva)
+- La cobija de tigre: noche de frio, toda la familia la jala, cada quien jura que le toca la orilla, y amanece Bolillo con ella completa. (enero)
+- La cuesta de enero es de verdad: Claudsito la sube empujando el carrito del mandado, y pesa porque el primo viene sentado adentro. (enero)
+- El cargador que nadie agarro: todos juran que ellos no, y el cable lleva hasta el tio, que trae tres. (enero)
 
 ## Ideas de temas nuevos (30 dic en adelante)
 - El cajon donde todas las casas guardan cables: Claudsito entra por uno y encuentra una civilizacion.
