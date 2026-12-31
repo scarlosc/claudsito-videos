@@ -4,6 +4,13 @@ Canal de humor familiar mexicano. Claudsito es un tamal con problemas muy humano
 Personajes: Claudsito, la tía Concha (concha rosa con lentes), el tío (jarrito con bigote), el primo del refri.
 
 ## Direccion del dueño (26 de diciembre; manda sobre TODO lo demas, tambien sobre el Radar)
+
+Pedido del 31 de diciembre (lo mas nuevo, manda si choca con lo de abajo):
+- Cada video atrapa desde el segundo 1 con movimiento y curiosidad (nunca miedo por el protagonista) y no deja de moverse hasta el final.
+- Animacion dinamica, atrevida, divertida y amigable; para toda la familia. Datos veraces. La animacion y la voz son lo mas importante.
+- Como referencia solo canales o videos con 1 millon de vistas o mas. Se toma la estructura, nunca se copia.
+- Miniaturas de los largos: calidas, que parezcan hechas por una persona, con un "¿Que pasaria si...?" claro. Revisar tambien sus primeros segundos.
+- Analizar metricas siempre: que falla, que funciona y que se deja.
 Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Claudsito con gancho y ocasionalmente una serie, para que no nos pase lo mismo" (tener muchas historias abiertas).
 - **Formato base: DATOS CURIOSOS con Claudsito.** Por lo menos uno de los dos videos de cada dia. Ver su receta abajo.
 - **El otro video del dia:** el final de serie que toque, un corto chistoso, una historia que termine en el mismo video, u otro dato curioso de tema y forma distintos.
