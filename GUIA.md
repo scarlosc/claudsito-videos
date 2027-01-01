@@ -77,34 +77,36 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Aprobado por el dueño el 29 dic: Memo sale el domingo 3 de enero a las 18:00 en las cuatro redes. **La parte 2 debe salir el domingo 10 de enero** (la fiesta es "en siete dias"), con el comentario real que tenga mas likes y los likes reales. La tarea diaria no la publica sin su visto bueno.
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
-Actualizado: 31 de diciembre de 2026.
+Actualizado: 1 de enero de 2027.
 
 **Antes de escribir o programar.** Leer en el proyecto claude/como-publicamos.md (limites del programador), claude/marca-claudsito.md (historia cerrada, un familiar por video, nada de A/B) y claude/videos-largos.md. Lo programado se revisa en Metricool: el "Calendario de ideas" de abajo quedo viejo.
 
 **Mezcla del dia.**
-- Hoy no se programa nada: Metricool llego a su tope del mes y lo de hoy en el calendario no se espera que salga. El dueño ya tiene los archivos para subirlos a mano; no resubir ni mover nada.
-- Del 1 al 7 de enero las 12:00 estan ocupadas, y del 1 al 4 tambien las 18:00. Los lugares de enero son pocos: contar los que quedan antes de programar y no llenarlos por llenar. Apartar uno para la parte 2 de Memo (10 de enero) y los demas para repetir lo que gane.
-- **Un video = una sola publicacion con las cuatro redes.** Separar Facebook gasta doble. En videos nuevos, a las 12:00 o antes, porque YouTube suele fallar por la tarde.
-- Prueba principal: un dato por personaje (tio, tia Concha, abuela, primo, Claudsito y Bolillo). Se compara a las 48 horas de cada uno. No declarar ganador antes del 8 de enero, a las 12:00.
-- Rosca: solo queda "No partas esa rosca" (4 ene, 18:00). El dueño descarto las otras dos; no hacer mas.
+- Hoy salen "El sana, sana" (12:00) y "La toalla de las visitas" (18:00). Ya estan programados: no moverlos ni repetirlos. Revisar que el de las 12:00 salga en las cuatro redes; es el primero despues del tope del mes.
+- Del 1 al 5 de enero estan ocupadas las 12:00 y las 18:00; el 6 y el 7, las 12:00. Los lugares del mes son pocos: no llenarlos por llenar. Apartar uno para la parte 2 de Memo (10 de enero).
+- **Por producir, si toca hacer algo nuevo:** UN corto "¿Que pasaria si...?" de vida diaria, para el 6 o 7 de enero a las 18:00. Queda como borrador hasta que el dueño lo apruebe.
+- Un video = una sola publicacion con las cuatro redes. Estilo nuevo: 3D tipo plastilina, como episodios/prueba-3d-cafe.
+- Prueba principal: un dato por personaje. Se compara a las 48 horas de cada uno. No declarar ganador antes del 8 de enero, a las 12:00.
 
 **Hacer mas**
-- Pleito de familia con culpable y un objeto de casa que todos conocen. Es la pista mas fuerte (toper y jarron). Un objeto distinto por video; de topers ya hay suficientes.
-- Datos curiosos contados como chisme de familia, no como explicacion de un objeto.
-- Primer cuadro a la mitad del problema, absurdo y que se entienda sin sonido. Giro fuerte antes del segundo 12.
-- Vida diaria de enero: frio, cartera vacia, el que se inscribe al gym y no va.
+- Arranque como el de "Otra vez 1 de enero": personaje de cuerpo entero en pleno caos, cosas volando y tres imagenes distintas en los primeros 6 segundos. La premisa se entiende con la primera frase.
+- Historia que se resuelve en el mismo video y termina con algo que uno quiera hacer o decirle a alguien.
+- Pleito de familia con culpable y un objeto de casa que todos conocen. Un objeto distinto por video; de topers ya hay suficientes.
 
 **Hacer menos**
-- Temas de Año Nuevo desde el 2 de enero: ya no producir uvas, deseos, cuetes ni resumen del año.
-- Datos sueltos de un objeto sin pleito ni culpable. Dilemas A/B, historias que siguen en otro video y arranques que resumen lo anterior.
-- Historias de mas de 60 segundos sin un giro temprano. Introducciones y moralejas largas. Dramas de comida con infidelidades y gritos. Marcas o personajes ajenos.
-- Otro "En este pueblo todos... menos yo" antes de leer a las 48 horas el del 4 de enero.
+- Temas de Año Nuevo desde el 2 de enero. Datos sueltos de un objeto sin pleito ni culpable: el cuete fue el mas flojo.
+- Cortos que se quedan a medias y mandan al video largo para saber el final. El corto se cierra; el largo se enlaza aparte.
+- Dilemas A/B, arranques que resumen lo anterior, moralejas largas, marcas o personajes ajenos. Otro "En este pueblo" antes de leer el del 4 de enero. Mas rosca.
 
-**Ya hechos, no repetir:** 12 uvas, deseos al pie de la letra, chile, cafe, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa y llegada de Bolillo, rosca, cuete, 47 topers, el toper del pueblo.
+**Ya hechos, no repetir:** 12 uvas, deseos al pie de la letra, chile, cafe, tu voz en los audios, celular en arroz, sana sana, la pesa del primo, cara de culpa y llegada de Bolillo, rosca, cuete, 47 topers, el toper del pueblo, la toalla, dormir un año, otra vez 1 de enero.
 
 **Textos por red**
-- Como ahora va un solo texto para las cuatro redes, debe servir en Facebook: sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural que señale a alguien ("¿quien hace esto en tu casa?").
-- Etiqueta de IA puesta en Instagram y TikTok.
+- Un solo texto para las cuatro redes: sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural que señale a alguien. En YouTube, si la premisa es un "¿Que pasaria si...?", que el titulo empiece asi. Etiqueta de IA puesta en Instagram y TikTok.
+
+**Ideas nuevas**
+- ¿Que pasaria si todo lo perdido en tu casa regresara el mismo dia? Calcetines, plumas y tapas entran volando, y todo trae pistas del mismo culpable.
+- La tanda de la tia Concha: a Claudsito le toco el ultimo numero y persigue a la tia por toda la casa. (enero)
+- Dos de febrero: todos quieren tamales y Claudsito se disfraza de lo que sea. (28 de enero al 1 de febrero; sin religion ni rosca)
 
 ## Reglas
 - Vertical 1080x1920, 30 fps. Gancho en los primeros 2 segundos. Final con pregunta o gag que invite a repetir.
