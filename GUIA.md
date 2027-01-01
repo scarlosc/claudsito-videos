@@ -6,6 +6,7 @@ Personajes: Claudsito, la tía Concha (concha rosa con lentes), el tío (jarrito
 ## Direccion del dueño (26 de diciembre; manda sobre TODO lo demas, tambien sobre el Radar)
 
 Pedido del 31 de diciembre (lo mas nuevo, manda si choca con lo de abajo):
+- APROBADO (31 dic, noche): "justo asi quiero las animaciones". El estilo de episodios/prueba-3d-cafe es el estandar para los videos nuevos. En los largos: 3D al menos en el arranque y las escenas clave.
 - Le gusto la animacion 3D tipo plastilina (31 dic): usarla en los largos. Ve en Memo el personaje o formato con mas potencial. Ejemplo de codigo: episodios/prueba-3d-cafe.
 - Cada video atrapa desde el segundo 1 con movimiento y curiosidad (nunca miedo por el protagonista) y no deja de moverse hasta el final.
 - Animacion dinamica, atrevida, divertida y amigable; para toda la familia. Datos veraces. La animacion y la voz son lo mas importante.
