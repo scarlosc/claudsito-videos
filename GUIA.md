@@ -85,13 +85,14 @@ Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Clau
 - Aprobado por el dueño el 29 dic: Memo sale el domingo 3 de enero a las 18:00 en las cuatro redes. **La parte 2 debe salir el domingo 10 de enero** (la fiesta es "en siete dias"), con el comentario real que tenga mas likes y los likes reales. La tarea diaria no la publica sin su visto bueno.
 
 ## Radar: que hacemos ahora (lo actualiza cada mañana la tarea "Radar de canales"; manda sobre el resto de la guia, menos sobre "Direccion del dueño")
-Actualizado: 1 de enero de 2027.
+Actualizado: 2 de enero de 2027.
 
 **Antes de escribir o programar.** Leer en el proyecto claude/como-publicamos.md (limites del programador), claude/marca-claudsito.md (historia cerrada, un familiar por video, nada de A/B) y claude/videos-largos.md. Lo programado se revisa en Metricool: el "Calendario de ideas" de abajo quedo viejo.
 
 **Mezcla del dia.**
-- Hoy salen "El sana, sana" (12:00) y "La toalla de las visitas" (18:00). Ya estan programados: no moverlos ni repetirlos. Revisar que el de las 12:00 salga en las cuatro redes; es el primero despues del tope del mes.
-- Del 1 al 5 de enero estan ocupadas las 12:00 y las 18:00; el 6 y el 7, las 12:00. Los lugares del mes son pocos: no llenarlos por llenar. Apartar uno para la parte 2 de Memo (10 de enero).
+- Hoy salen "La pesa del primo" (12:00) y "Tu voz en los audios" (18:00). Ya estan programados: no moverlos ni repetirlos. Revisar que salgan en las cuatro redes: YouTube suele fallar por la tarde.
+- "La toalla de las visitas" no entro a YouTube. La sube el dueño a mano: recordarselo, no reprogramarla ni gastar otro lugar del mes.
+- Ocupado hasta el 7 de enero a las 12:00. Libres: 6 y 7, a las 18:00. Los lugares del mes son pocos: no llenarlos por llenar. Apartar uno para la parte 2 de Memo (10 de enero).
 - El corto "¿Que pasaria si...?" de vida diaria ya esta hecho y espera al dueño. No producir otro hasta leer como le va.
 - Un video = una sola publicacion con las cuatro redes. Estilo nuevo: 3D tipo plastilina, como episodios/prueba-3d-cafe.
 - Prueba principal: un dato por personaje. Se compara a las 48 horas de cada uno. No declarar ganador antes del 8 de enero, a las 12:00.
@@ -99,10 +100,10 @@ Actualizado: 1 de enero de 2027.
 **Hacer mas**
 - Arranque como el de "Otra vez 1 de enero": personaje de cuerpo entero en pleno caos, cosas volando y tres imagenes distintas en los primeros 6 segundos. La premisa se entiende con la primera frase.
 - Historia que se resuelve en el mismo video y termina con algo que uno quiera hacer o decirle a alguien.
-- Pleito de familia con culpable y un objeto de casa que todos conocen. Un objeto distinto por video; de topers ya hay suficientes.
+- Regla sagrada de la casa, como en la toalla: un objeto que nadie puede tocar, alguien lo toca y la tia explota. La regla se dice en la primera frase; despues, puro pleito en dialogos cortos y un remate. De 14 a 20 segundos. Es una pista, no una regla: un objeto distinto por video y no mas de uno por semana hasta confirmarlo.
 
 **Hacer menos**
-- Temas de Año Nuevo desde el 2 de enero. Datos sueltos de un objeto sin pleito ni culpable: el cuete fue el mas flojo.
+- Temas de Año Nuevo: ya se acabaron. Contar o enseñar muchos objetos sin que nadie se pelee (47 topers). Datos sueltos de un objeto sin pleito ni culpable: el cuete fue el mas flojo.
 - Cortos que se quedan a medias y mandan al video largo para saber el final. El corto se cierra; el largo se enlaza aparte.
 - Dilemas A/B, arranques que resumen lo anterior, moralejas largas, marcas o personajes ajenos. Otro "En este pueblo" antes de leer el del 4 de enero. Mas rosca.
 
@@ -113,6 +114,7 @@ Actualizado: 1 de enero de 2027.
 
 **Ideas nuevas**
 - HECHO, por aprobar (no repetir ni programar sin visto bueno): "Todo lo perdido vuelve hoy", `Todo_lo_perdido.mp4`. Trae al tio en 3D (`tio` en `episodios/qps-lo-perdido/escenas.py`), calcetines, control, tijeras, puerta y bolsa de hielo.
+- La vajilla buena: lleva años guardada para una ocasion especial y Claudsito sirve ahi su cereal. Mismo molde que la toalla, otro objeto. (proximo por proponer; con visto bueno del dueño)
 - La tanda de la tia Concha: a Claudsito le toco el ultimo numero y persigue a la tia por toda la casa. (enero)
 - Dos de febrero: todos quieren tamales y Claudsito se disfraza de lo que sea. (28 de enero al 1 de febrero; sin religion ni rosca)
 
