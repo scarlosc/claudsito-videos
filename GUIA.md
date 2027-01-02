@@ -13,6 +13,14 @@ Pedido del 31 de diciembre (lo mas nuevo, manda si choca con lo de abajo):
 - Como referencia solo canales o videos con 1 millon de vistas o mas. Se toma la estructura, nunca se copia.
 - Miniaturas de los largos: calidas, que parezcan hechas por una persona, con un "¿Que pasaria si...?" claro. Revisar tambien sus primeros segundos.
 - Analizar metricas siempre: que falla, que funciona y que se deja.
+- LA RETENCION ES LO PRIMERO (1 de enero de 2027, sus palabras: "lo primordial es tener la mejor retencion posible"). Antes de animar, cada guion pasa esta lista:
+  1. Cortos: 20 segundos como meta, no mas de 25. Si una linea se puede quitar y se entiende igual, se quita.
+  2. Cuadro 1 ya con el caos y con el titulo que dice la premisa.
+  3. Algo nuevo que ver cada 1 a 2 segundos. Cero silencios, salvo uno a proposito justo antes del remate.
+  4. Lo del final se ve desde el principio (la puerta, el objeto, el personaje) sin explicarlo.
+  5. El ultimo segundo conecta con el primero, para que se repita.
+  6. Largos: despues de prometer el problema, lo siguiente es accion. Nunca "primero, calma" ni pensar o recordar en voz alta: ahi se fue la gente en "Otra vez 1 de enero". La primera prueba de la premisa sale antes del minuto 1.
+  Ejemplo: `episodios/qps-lo-perdido`.
 Sus palabras: "Dale cierre a ambas y de mientras haremos datos curiosos con Claudsito con gancho y ocasionalmente una serie, para que no nos pase lo mismo" (tener muchas historias abiertas).
 - **Formato base: DATOS CURIOSOS con Claudsito.** Por lo menos uno de los dos videos de cada dia. Ver su receta abajo.
 - **El otro video del dia:** el final de serie que toque, un corto chistoso, una historia que termine en el mismo video, u otro dato curioso de tema y forma distintos.
@@ -84,7 +92,7 @@ Actualizado: 1 de enero de 2027.
 **Mezcla del dia.**
 - Hoy salen "El sana, sana" (12:00) y "La toalla de las visitas" (18:00). Ya estan programados: no moverlos ni repetirlos. Revisar que el de las 12:00 salga en las cuatro redes; es el primero despues del tope del mes.
 - Del 1 al 5 de enero estan ocupadas las 12:00 y las 18:00; el 6 y el 7, las 12:00. Los lugares del mes son pocos: no llenarlos por llenar. Apartar uno para la parte 2 de Memo (10 de enero).
-- **Por producir, si toca hacer algo nuevo:** UN corto "¿Que pasaria si...?" de vida diaria, para el 6 o 7 de enero a las 18:00. Queda como borrador hasta que el dueño lo apruebe.
+- El corto "¿Que pasaria si...?" de vida diaria ya esta hecho y espera al dueño. No producir otro hasta leer como le va.
 - Un video = una sola publicacion con las cuatro redes. Estilo nuevo: 3D tipo plastilina, como episodios/prueba-3d-cafe.
 - Prueba principal: un dato por personaje. Se compara a las 48 horas de cada uno. No declarar ganador antes del 8 de enero, a las 12:00.
 
@@ -104,7 +112,7 @@ Actualizado: 1 de enero de 2027.
 - Un solo texto para las cuatro redes: sin "comenta", "vota", "comparte" ni "mandaselo a". Cerrar con una pregunta natural que señale a alguien. En YouTube, si la premisa es un "¿Que pasaria si...?", que el titulo empiece asi. Etiqueta de IA puesta en Instagram y TikTok.
 
 **Ideas nuevas**
-- ¿Que pasaria si todo lo perdido en tu casa regresara el mismo dia? Calcetines, plumas y tapas entran volando, y todo trae pistas del mismo culpable.
+- HECHO, por aprobar (no repetir ni programar sin visto bueno): "Todo lo perdido vuelve hoy", `Todo_lo_perdido.mp4`. Trae al tio en 3D (`tio` en `episodios/qps-lo-perdido/escenas.py`), calcetines, control, tijeras, puerta y bolsa de hielo.
 - La tanda de la tia Concha: a Claudsito le toco el ultimo numero y persigue a la tia por toda la casa. (enero)
 - Dos de febrero: todos quieren tamales y Claudsito se disfraza de lo que sea. (28 de enero al 1 de febrero; sin religion ni rosca)
 

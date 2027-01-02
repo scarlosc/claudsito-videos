@@ -21,7 +21,7 @@ def persona(loc,ropa,pierna,piel='#b9774c',pelo='corto',pc='#2a1410',look=(0,0),
     for q in(-1,1):
         lente(g,(q*.115,-.255,1.12),.09,look,1,P('blanco'),parp=Pi); bola(g,(q*.21,fy(q*.21,.99)+.012,.99),.042,clay('chapa','#d9654f'),(1.2,.3,.7),(0,0,q*.6))
     bola(g,(0,fy(0,1.02),1.02),.028,Pi); boca(g,fy,.94,mo,.11); cejas(g,fy,.115,1.245,ce,.065,m=H,gr=.014)
-    if pelo=='copete':
+    if pelo in('copete','bigote'):
         for q in(-1,1): tubo(g,curva_cara(fy,0,.985,[(0,.005),(q*.07,.0),(q*.13,.025)],.03),.018,H)
     for q,h in((-1,hl),(1,hr)): brazo(g,(q*.19,-.02,.68),h,r=.048,rm=.066,mb=R,mm=Pi,codo=.08)
     return g
@@ -127,6 +127,6 @@ def escena2(t):
         v=t-31.13; base(t)
         memo((0,0,.05*abs(s(v*6))),(s(v*3)*.3,.1),'smile','alza',(-.62,-.2,.75+.08*s(v*6)),(.62,-.2,.75-.08*s(v*6)),(0,.06*s(v*3),0),1,1.1)
         cam_(3.9-.8*ss(v/1.8),-.25+.3*ss(v/1.8),1.2,(0,0,1.02),42,1.8)
-os.makedirs('f',exist_ok=True)
+if __name__=="__main__": os.makedirs('f',exist_ok=True)
 for n in [int(x) for x in sys.argv[1:]]:
     escena2(n/FPS); render(os.path.abspath('f/%03d.png'%n),432,768,10)
